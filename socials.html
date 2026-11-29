@@ -80,34 +80,34 @@
 <script src="week.js"></script>
 <script>
 var ACCTS = [
-  { id:'realtor', name:'@alexa.realtor', job:'Seller leads in Monroe County. Every post points to one door.' },
-  { id:'myash', name:'@its.myash', job:'Followers and the cigar brand. Stories carry cigar + lifestyle while Nell\'s is closed. No real estate CTA.' },
-  { id:'fnr', name:'@fillerandroast', job:'Online coffee sales. Every post sends people to the shop.' }
+  { id:'realtor', name:'@alexa.realtor', job:'ROAST v12: grow followers, convert them into clients. Pocono seller listings first.' },
+  { id:'myash', name:'@its.myash', job:'Followers and the cigar brand. Stories carry cigar + lifestyle while Nell\'s is closed. No real estate CTA.' }
 ];
 /* Platform order + the one rule to remember on each */
 var PLATS = {
   realtor: [
-    ['ig','Instagram Reels & Posts','One keyword per piece (VALUE · NET · BRIDGE · PAYMENT) + license block.'],
-    ['stories','Instagram Stories','Sticker first, then DM everyone who responds.'],
-    ['youtube','YouTube','Full AEO description on every upload.'],
-    ['tiktok','TikTok','Native caption. Never paste the IG one.'],
+    ['ig','Instagram Reels','30–90 sec. Hook in 2 seconds. Original argument, never the TikTok one.'],
+    ['stories','Instagram Stories','Reshare only. Not a content channel.'],
+    ['youtube','YouTube','Shorts = the IG reel. Long-form 2x/week (1 local, 1 DR). Full AEO description.'],
+    ['tiktok','TikTok','30 sec max. Original argument. Native caption.'],
     ['blog','Blog · The Pocono Ledger','Written first. Everything market adapts it.'],
     ['gbp','Google Business','No hashtags, real photo, license block.'],
     ['nextdoor','Nextdoor','Neighborly. No pitch, no keyword, no hashtags.'],
     ['linkedin','LinkedIn','Operator read, not a repost.'],
+    ['x','X · @PoconoLexi','280 characters. One sourced argument. Proposed is never law.'],
+    ['threads','Threads','500 characters. A conversation, not an ad. Never the X post.'],
     ['fbbiz','Facebook Business',''],
     ['fbpersonal','Personal Facebook','EN + ES, written fresh.'],
     ['insider','The Pocono Insider (email)','Thursday afternoon. Community first, real estate light.'],
     ['outreach','Farm / sphere sends','Direct texts and emails. Not public.']
   ],
-  myash: [['stories','Instagram Stories','Cigar and lifestyle. No lounge invites until February.'],['ig','Instagram',''],['tiktok','TikTok','One point, no intro.'],['youtube','YouTube','']],
-  fnr: [['ig','Instagram','Once a week. No faces, no license block.']]
+  myash: [['stories','Instagram Stories','Cigar and lifestyle. No lounge invites until February.'],['ig','Instagram',''],['tiktok','TikTok','One point, no intro.'],['youtube','YouTube','']]
 };
 
 /* Use explicit fields from week.js when present; otherwise infer from the task. */
 function acctOf(t){
   if (t.acct) return t.acct;
-  if (t.tag === 'coffee') return 'fnr';
+  if (t.tag === 'coffee') return null;
   if (t.tag === 'cigar') return 'myash';
   if (t.tag === 'status' && !/farm|sphere/i.test(t.t)) return null;
   if (/decision|admin|read/i.test(t.when)) return null;
@@ -122,6 +122,8 @@ function platsOf(t){
   if (/Nextdoor/i.test(t.when)) p.push('nextdoor');
   if (/GBP/i.test(t.when)) p.push('gbp');
   if (/LinkedIn/i.test(t.when)) p.push('linkedin');
+  if (/\bX\b|PoconoLexi|Twitter/.test(t.when)) p.push('x');
+  if (/Threads/i.test(t.when)) p.push('threads');
   if (/FB Business/i.test(t.when)) p.push('fbbiz');
   if (/Personal FB/i.test(t.when)) p.push('fbpersonal');
   if (/\bIG\b|Instagram/i.test(t.when)) p.push('ig');
@@ -150,10 +152,10 @@ if (typeof WEEK === 'undefined'){
   document.getElementById('label').textContent = 'This week, by account · ' + WEEK.label;
 
   /* Flatten: every (task × platform) for each account */
-  var items = { realtor: [], myash: [], fnr: [] };
+  var items = { realtor: [], myash: [] };
   WEEK.days.forEach(function(d){
     d.tasks.forEach(function(t, i){
-      var a = acctOf(t); if (!a) return;
+      var a = acctOf(t); if (!a || !items[a]) return;
       var ps = platsOf(t);
       ps.forEach(function(p){ items[a].push({ d:d, t:t, id:d.id + ':' + i, plat:p, others: ps.filter(function(x){ return x !== p; }) }); });
     });
