@@ -6,10 +6,9 @@ Live site: https://itsmyash.github.io/content-checklist/
 
 | Page | What it's for |
 |---|---|
-| `index.html` | Redirects to the Weekly Scroll (the site's landing page) |
 | `system.html` | **System.** The one-screen v9 operating rules |
 | `socials.html` | **Socials.** This week's posts by account (@alexa.realtor · @its.myash · @fillerandroast), grouped by platform |
-| `scroll.html` | **Weekly Scroll.** The approved slate with scripts and captions. It reads `week.js` |
+| `index.html` | **Weekly Scroll** (landing page). The approved slate with scripts and captions. It reads `week.js` |
 | `research.html` | **Research.** The 5 weekly Thursday Perplexity prompts plus on-demand seller tools |
 | `pipeline.html` | **Seller Pipeline.** Monday pull, signal scoring, outreach log. Private to the browser |
 | `leads.html` | Old Home page ("Leads in. Listings out."), removed from the menu. Kept only for the lead log and Backup export/import |
