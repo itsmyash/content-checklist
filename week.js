@@ -23,7 +23,7 @@ var WEEK = {
           ]
         },
         {
-          "t": "Before Monday: load Metricool + update bio link",
+          "t": "Before Monday: schedule Mon–Wed posts + update bio link",
           "tag": "status",
           "when": "Status",
           "platforms": [],
@@ -31,7 +31,7 @@ var WEEK = {
             {
               "label": "Brief",
               "kind": "text",
-              "text": "Load Mon–Wed posts from the Metricool list in the packet. Update the IG bio link to this week's offer: \"Selling a Pocono home or rental? Get a pricing review built from comps\" → VALUE form."
+              "text": "Schedule Mon–Wed posts from the packet's Scheduling list (section 21), one tool at a time: Meta Business Suite, TikTok, YouTube Studio, LinkedIn, then X and Threads. Update the IG bio link to this week's offer: \"Selling a Pocono home or rental? Get a pricing review built from comps\" → VALUE form."
             }
           ]
         }
@@ -1035,7 +1035,7 @@ var WEEK = {
             {
               "label": "Brief",
               "kind": "text",
-              "text": "Film YouTube S07 with the township STR page screen recording. Load Thu–Sat posts into Metricool. Freddie Mac publishes Dec 10. Note the new rate for next week."
+              "text": "Film YouTube S07 with the township STR page screen recording. Schedule Thu–Sat posts from the Scheduling list (section 21). Freddie Mac publishes Dec 10. Note the new rate for next week."
             }
           ]
         },
