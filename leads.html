@@ -63,7 +63,6 @@
   <a class="l" href="socials.html">Socials</a>
   <a class="l" href="index.html">Weekly Scroll</a>
   <a class="l" href="research.html">Research</a>
-  <a class="l" href="pipeline.html">Seller Pipeline</a>
 </div></nav>
 
 <main class="wrap">
@@ -302,7 +301,7 @@ function renderScore(){
     ['Speed to lead', med === null ? '–' : med + ' min', mins.length ? 'Median of ' + mins.length + ' leads. Goal: under 5.' : 'Add "minutes to first reply" when you log a lead.'],
     ['Pipeline value', money(m.pipe), 'Est. commission on active + pending.'],
     ['Under contract', Number(m.uc) || 0, ''],
-    ['Outreach touches', mo.length + ' + ' + (Number(m.sphere) || 0) + ' sphere', 'Auto from Seller Pipeline · sphere entered by you.'],
+    ['Outreach touches', mo.length + ' + ' + (Number(m.sphere) || 0) + ' sphere', 'Auto from the outreach log · sphere entered by you.'],
     ['Reviews', (Number(m.revgot) || 0) + ' of ' + (Number(m.revask) || 0), 'Received of requested.'],
     ['Insider subscribers', m.insider ? Number(m.insider).toLocaleString('en-US') : '–', (function(){ var p = (sc[mShift(mCur, -1)] || {}).insider; return p && m.insider ? (m.insider - p >= 0 ? '+' : '') + (m.insider - p) + ' vs last month' : 'Total on the list.'; })()],
     ['Leads by door', ['DM','Value','Insider','Call'].map(function(d){ return ml.filter(function(l){ return l.door === d; }).length; }).join(' · '), 'DM · Value · Insider · Call'],

@@ -10,7 +10,6 @@ Live site: https://itsmyash.github.io/content-checklist/
 | `socials.html` | **Socials.** This week's posts by account (@alexa.realtor · @its.myash · @fillerandroast), grouped by platform |
 | `index.html` | **Weekly Scroll** (landing page). The approved slate with scripts and captions. It reads `week.js` |
 | `research.html` | **Research.** The 5 weekly Thursday Perplexity prompts plus on-demand seller tools |
-| `pipeline.html` | **Seller Pipeline.** Monday pull, signal scoring, outreach log. Private to the browser |
 | `leads.html` | Old Home page ("Leads in. Listings out."), removed from the menu. Kept only for the lead log and Backup export/import |
 
 ## Weekly update
@@ -25,7 +24,6 @@ Each post task should carry `acct` (`realtor` / `myash` / `fnr`) and `platforms`
 
 **Checkboxes (`roast:<week>`) and the monthly scorecard sync across devices** through Supabase (project "Content Tracker", table `checklist_state`). A badge in the bottom-right corner shows "Synced" or "Offline". The database only accepts those keys.
 
-**The lead log and Seller Pipeline stay on each device only** (localStorage), because this repo and its key are public. Use the Backup section on `leads.html` (not in the menu) to export or import them.
+**The lead log stays on each device only** (localStorage), because this repo and its key are public. Use the Backup section on `leads.html` (not in the menu) to export or import them.
 
 Free Supabase projects pause after about a week without use. If the badge says "Offline" for a while, restore the project in the Supabase dashboard.
-The pipeline reads the same storage key as the old dashboard (`myash_ops_v6`), so existing entries carry over in the same browser.

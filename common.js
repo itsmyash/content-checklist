@@ -3,7 +3,7 @@ var R = (function(){
   function get(k, fallback){ try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : fallback; } catch(e){ return fallback; } }
   function set(k, v){ try { var s = JSON.stringify(v); localStorage.setItem(k, s); cloudPush(k, s); return true; } catch(e){ return false; } }
   /* Cloud sync (Supabase): checkboxes (roast:<week>) and the monthly scorecard sync across devices.
-     Lead log and Seller Pipeline stay on this device only. This repo is public, so private data never syncs. */
+     Lead log stays on this device only. This repo is public, so private data never syncs. */
   var SB_URL = 'https://gzqgeehcvmgstznkyfnw.supabase.co/rest/v1/checklist_state';
   var SB_KEY = 'sb_publishable_LU8vcdqazISUz4ntCs2-9A_BOY7oAsb';
   function syncs(k){ return k.indexOf('roast:') === 0 || k === 'roast_scorecard_v9'; }
