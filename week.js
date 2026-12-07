@@ -319,12 +319,12 @@ var WEEK = {
             {
               "label": "Hook (0–2 sec)",
               "kind": "text",
-              "text": "If you're selling an Airbnb in Jackson Township, your buyer can't rent it the day they close."
+              "text": "That rental income you're pricing into your Jackson Township house? The permit dies at closing."
             },
             {
               "label": "Script",
               "kind": "text",
-              "text": "If you're selling an Airbnb in Jackson Township, your buyer can't rent it the day they close.\n\nSince October 1st, Jackson's short-term rental ordinance says your permit ends when the house sells. Your buyer has to apply as a brand-new applicant. And in the R-1 district, short-term rentals aren't allowed unless the zoning code says otherwise.\n\nSo here's the problem. If your price is built on your rental income, you're asking a buyer to pay for something they might not be able to get.\n\nMy take? Price it as a home first. Your rental history is a bonus you can document, not a promise you can sell.\n\nBefore you list: get a written zoning determination from the township. Pull your permit, inspection, and insurance records. And keep income projections out of the marketing until you know where the permit stands.\n\nSell what the buyer can actually use on day one."
+              "text": "That rental income you're pricing into your Jackson Township house? The permit dies at closing.\n\nSince October 1st, Jackson's short-term rental ordinance says your permit ends when the house sells. Your buyer has to apply as a brand-new applicant. And in the R-1 district, short-term rentals aren't allowed unless the zoning code says otherwise.\n\nSo here's the problem. If your price is built on your rental income, you're asking a buyer to pay for something they might not be able to get.\n\nMy take? Price it as a home first. Your rental history is a bonus you can document, not a promise you can sell.\n\nBefore you list: get a written zoning determination from the township. Pull your permit, inspection, and insurance records. And keep income projections out of the marketing until you know where the permit stands.\n\nSell what the buyer can actually use on day one."
             },
             {
               "label": "Shot list",
@@ -948,12 +948,12 @@ var WEEK = {
             {
               "label": "Spoken hook",
               "kind": "text",
-              "text": "Before you fall in love with that creek view, check this map."
+              "text": "That creek view could come with a flood insurance bill your lender won't let you skip. Check this map first."
             },
             {
               "label": "Script",
               "kind": "text",
-              "text": "Before you fall in love with that creek view, check this map.\n\nIt's FEMA's Flood Map Service Center. It's free. Type in the address.\n\nIf the house is in a high-risk flood zone and you're getting a federally backed mortgage, your lender can require flood insurance.\n\nThat changes your monthly payment. Know before you offer, not after."
+              "text": "That creek view could come with a flood insurance bill your lender won't let you skip. Check this map first.\n\nIt's FEMA's Flood Map Service Center. It's free. Type in the address.\n\nIf the house is in a high-risk flood zone and you're getting a federally backed mortgage, your lender can require flood insurance.\n\nThat changes your monthly payment. Know before you offer, not after."
             },
             {
               "label": "On-screen text",
@@ -1471,12 +1471,12 @@ var WEEK = {
             {
               "label": "Spoken hook",
               "kind": "text",
-              "text": "Bought a home in Monroe County this year? One form by March 1 can lower your school tax."
+              "text": "Bought a home in Monroe County this year and haven't filed this one form? You're paying more school tax than you have to. Deadline's March 1."
             },
             {
               "label": "Script",
               "kind": "text",
-              "text": "Bought a home in Monroe County this year? One form by March 1 can lower your school tax.\n\nIt's the homestead exclusion. If it's your primary residence, you apply to the county assessment office.\n\nIt's not automatic. If you didn't file, you didn't get it.\n\nNot sure? Call the assessment office and ask."
+              "text": "Bought a home in Monroe County this year and haven't filed this one form? You're paying more school tax than you have to. Deadline's March 1.\n\nIt's the homestead exclusion. If it's your primary residence, you apply to the county assessment office.\n\nIt's not automatic. If you didn't file, you didn't get it.\n\nNot sure? Call the assessment office and ask."
             },
             {
               "label": "On-screen text",
