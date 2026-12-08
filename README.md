@@ -1,15 +1,15 @@
 # ROAST // content-checklist
 
-Alexa Sanchez's weekly content operating system (v9), built around Pocono seller leads.
+Alexa Sanchez's weekly content operating system (ROAST v13): search, engagement and the Pocono Insider/Ledger first, aiming for 6 closings a month.
 
 Live site: https://itsmyash.github.io/content-checklist/
 
 | Page | What it's for |
 |---|---|
-| `system.html` | **System.** The one-screen v9 operating rules |
+| `system.html` | **System.** The one-screen v13 operating rules |
 | `socials.html` | **Socials.** This week's posts by account (@alexa.realtor · @its.myash · @fillerandroast), grouped by platform |
 | `index.html` | **Weekly Scroll** (landing page). The approved slate with scripts and captions. It reads `week.js` |
-| `research.html` | **Research.** The 5 weekly Thursday Perplexity prompts plus on-demand seller tools |
+| `research.html` | **Research.** The 6 Sunday Perplexity prompts (01 Development Watch, 05 Civic Watch) plus on-demand seller tools |
 | `leads.html` | Old Home page ("Leads in. Listings out."), removed from the menu. Kept only for the lead log and Backup export/import |
 
 ## Weekly update
