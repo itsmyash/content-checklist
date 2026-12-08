@@ -195,7 +195,7 @@ var WEEK = {
             {
               "label": "License and contact block (paste at end)",
               "kind": "text",
-              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 108, East Stroudsburg, PA 18301 · alexa.realtor"
+              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 107, East Stroudsburg, PA 18301 · alexa.realtor"
             }
           ]
         },
@@ -467,7 +467,7 @@ var WEEK = {
             {
               "label": "Author block",
               "kind": "text",
-              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 108, East Stroudsburg, PA 18301. This article is general information, not legal advice. Rules change, so confirm with the township before you buy, sell or rent."
+              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 107, East Stroudsburg, PA 18301. This article is general information, not legal advice. Rules change, so confirm with the township before you buy, sell or rent."
             },
             {
               "label": "Schema",
@@ -871,7 +871,7 @@ var WEEK = {
             {
               "label": "License and contact block (paste at end)",
               "kind": "text",
-              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 108, East Stroudsburg, PA 18301 · alexa.realtor"
+              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 107, East Stroudsburg, PA 18301 · alexa.realtor"
             }
           ]
         },
@@ -1076,7 +1076,7 @@ var WEEK = {
             {
               "label": "Author block",
               "kind": "text",
-              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 108, East Stroudsburg, PA 18301. General information, not tax advice. Confirm details with the Monroe County Assessment Office."
+              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 107, East Stroudsburg, PA 18301. General information, not tax advice. Confirm details with the Monroe County Assessment Office."
             },
             {
               "label": "Verification",
@@ -1445,7 +1445,7 @@ var WEEK = {
             {
               "label": "License and contact block (paste at end)",
               "kind": "text",
-              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 108, East Stroudsburg, PA 18301 · alexa.realtor"
+              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 107, East Stroudsburg, PA 18301 · alexa.realtor"
             }
           ]
         },
@@ -1652,7 +1652,7 @@ var WEEK = {
             {
               "label": "Author block",
               "kind": "text",
-              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 108, East Stroudsburg, PA 18301. General information, not legal advice."
+              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 107, East Stroudsburg, PA 18301. General information, not legal advice."
             },
             {
               "label": "Originality note",
