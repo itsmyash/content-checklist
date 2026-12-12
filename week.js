@@ -1,16 +1,16 @@
 var WEEK = {
-  "weekOf": "2026-12-06",
-  "label": "Dec 6–12, 2026",
-  "thesis": "In Jackson Township, a short-term rental permit ends when the house sells, so Pocono sellers should price a rented home as a home and confirm zoning in writing before they list. On the DR side, the citizenship file starts with a US birth certificate: order it from the official source, not the first site that looks official.",
+  "weekOf": "2026-12-13",
+  "label": "Dec 13–19, 2026",
+  "thesis": "Every Monroe County owner gets a tentative value letter around January. It isn't a tax bill (state law makes the reassessment revenue-neutral first) and it isn't a list price, so owners should check the data and sellers should price from comps. On the DR side, step one is a long-form birth certificate with an apostille from your birth state.",
   "days": [
     {
       "id": "sun",
       "day": "Sun",
-      "date": "Dec 6",
+      "date": "Dec 13",
       "sub": "Research + Stage 1/2 + packet. Nothing publishes.",
       "tasks": [
         {
-          "t": "Run research, review, ROAST Stage 1 and 2, packet (done)",
+          "t": "Research, Stage 1 and 2, packet (done)",
           "tag": "status",
           "when": "Status",
           "platforms": [],
@@ -18,12 +18,12 @@ var WEEK = {
             {
               "label": "Brief",
               "kind": "text",
-              "text": "Six Perplexity reports received. Metricool 30-day baseline logged (5,286 followers, IG flat at about 4,837). October PMAR verified. Slate approved with 8 swaps. Stage 2 complete: 32 of 33 pieces ready, X Wed held for the Fed decision."
+              "text": "Six reports plus the ChatGPT Search Pulse received. Analytics reviewed: the YouTube reassessment Short got 877 views on day one; IG 4,105 views (60.8% non-followers); TikTok 2.5K views (+240%). Slate approved Dec 12 with Search Pulse reels merged. Stage 2 complete: 38 assignments; budget-dependent items held for the Dec 16 recording."
             }
           ]
         },
         {
-          "t": "Before Monday: schedule Mon–Wed posts + update bio link",
+          "t": "Before Monday: schedule Mon–Wed posts, bio link, filming A + B",
           "tag": "status",
           "when": "Status",
           "platforms": [],
@@ -31,7 +31,20 @@ var WEEK = {
             {
               "label": "Brief",
               "kind": "text",
-              "text": "Schedule Mon–Wed posts from the packet's Scheduling list (section 21), one tool at a time: Meta Business Suite, TikTok, YouTube Studio, LinkedIn, then X and Threads. Update the IG bio link to this week's offer: \"Selling a Pocono home or rental? Get a pricing review built from comps\" → VALUE form."
+              "text": "Schedule Mon–Wed posts from the packet's scheduling list. Update the IG bio link to: \"Selling in 2027? Get a pricing review built from real comps\" → VALUE. Session A (Pocono): IG-1, IG-2, IG-3, TT-1 to TT-4. Session B (DR): IG-4, IG-5, YT-1. Confirm your birthplace before Session B (the fee lines assume NYC)."
+            }
+          ]
+        },
+        {
+          "t": "Comment Kit for the week",
+          "tag": "status",
+          "when": "Status",
+          "platforms": [],
+          "blocks": [
+            {
+              "label": "Brief",
+              "kind": "text",
+              "text": "Talking points are in packet section 14. Rephrase every time; no links unless asked."
             }
           ]
         }
@@ -40,11 +53,11 @@ var WEEK = {
     {
       "id": "mon",
       "day": "Mon",
-      "date": "Dec 7",
-      "sub": "Jackson seller reel · Fed week FB · homestead GBP · filming A + B",
+      "date": "Dec 14",
+      "sub": "Seller list-price reel · 90-day checklist blog · data center zoning · Jackson meetings",
       "tasks": [
         {
-          "t": "Filming sessions A (Pocono) + B (DR)",
+          "t": "Call Jackson Township for the Dec 10 minutes",
           "tag": "status",
           "when": "Status",
           "platforms": [],
@@ -52,12 +65,103 @@ var WEEK = {
             {
               "label": "Brief",
               "kind": "text",
-              "text": "Session A: IG S15 → IG V02 → TikTok S02 → TikTok L02 → TikTok S08. Session B: IG D01 → IG D02 → TikTok D03 → YouTube D05 talking points. Two takes of every hook. Cover documents and house numbers."
+              "text": "Ask the office for the Dec 10 business meeting minutes (or a draft). If you get them, send them over for a Civic Watch brief."
             }
           ]
         },
         {
-          "t": "W1207-S16: Before you market rental income in Jackson Township",
+          "t": "W51-26B: Selling Your Pocono Home in 2027? Your 90-Day Checklist",
+          "tag": "RE",
+          "when": "7:00 AM · alexa.realtor blog",
+          "acct": "realtor",
+          "platforms": [
+            "blog"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Publish",
+              "kind": "text",
+              "text": "Mon Dec 14"
+            },
+            {
+              "label": "Primary keyword",
+              "kind": "text",
+              "text": "preparing to sell a house in the Poconos"
+            },
+            {
+              "label": "Secondary / local",
+              "kind": "text",
+              "text": "Monroe County home sellers; preparing a house for sale; Pocono listing agent; selling a house in East Stroudsburg; Monroe County transfer tax"
+            },
+            {
+              "label": "Search intent",
+              "kind": "text",
+              "text": "informational, moving toward hiring an agent"
+            },
+            {
+              "label": "SEO title (≤60)",
+              "kind": "text",
+              "text": "Selling Your Pocono Home in 2027: A 90-Day Checklist"
+            },
+            {
+              "label": "Meta (≤155)",
+              "kind": "text",
+              "text": "Planning to sell in the Poconos in 2027? What to do 90, 60 and 30 days before listing: pricing, records, repairs and what you'll actually net."
+            },
+            {
+              "label": "Slug",
+              "kind": "text",
+              "text": "poconos-home-selling-checklist-2027"
+            },
+            {
+              "label": "H1",
+              "kind": "text",
+              "text": "Selling Your Pocono Home in 2027? Your 90-Day Checklist"
+            },
+            {
+              "label": "Full article",
+              "kind": "text",
+              "text": "Start about 90 days before you list. Spend the first month on pricing reality and paperwork: recent comparable sales, septic and well records, permits, HOA documents and a net-proceeds estimate. Use the second month for repairs that affect safety, water or major systems. Use the last 30 days for presentation, disclosures and a final pricing decision.\n\nWhy 90 days and not 30?\nMost of the delays I see in Monroe County aren't about paint colors. They're about paperwork nobody went looking for until a buyer asked: a septic record from 2011, a permit that was never closed, an HOA resale certificate that takes weeks. Ninety days gives you time to find those things before they cost you a buyer.\n\nWhat should I do 90 to 60 days before listing?\n- Get a comparable-sales review, not an online estimate. Algorithms miss what matters here: lake rights, a finished basement, a road that doesn't get plowed. Ask for sold comps from the last six months, close to your home.\n- Don't price off your reassessment letter. Monroe County's tentative value letters arrive around January 2027. That number is a mass-appraisal estimate for tax purposes. It isn't what a buyer will pay.\n- Pull your records:\n  - deed and survey\n  - septic pumping and inspection records\n  - well water tests\n  - permits for any additions, decks or finished basements\n  - HOA governing documents and dues statements\n  - any STR permit and its renewal history\n- Run a net-proceeds estimate. Start with your likely sale price, then subtract:\n  - your mortgage payoff\n  - your share of the realty transfer tax (in Monroe County it's 1% state plus 1% local, customarily split between buyer and seller, but negotiable in the agreement)\n  - commission (negotiable)\n  - settlement and title charges\n  - any concessions you expect to give\n\nWhat repairs are worth making before I sell?\nFix what a home inspector will flag as a safety, water or system problem: roof leaks, active moisture in the basement, electrical hazards, a heating system that isn't working right. Buyers and their lenders care about those. Large cosmetic remodels rarely return what they cost, so get pricing advice before you renovate anything.\n\nWhat should I do 60 to 30 days before listing?\n- Schedule repairs and keep the receipts. Buyers like seeing them.\n- If your home has a septic system, talk with your agent about an inspection before you list, so a surprise doesn't surface in the middle of the sale.\n- Declutter by room. Store what you won't use before the move.\n- Winter listing? Plan snow and ice removal for showings, and keep the heat on in unused rooms to protect pipes.\n\nWhat should I do in the final 30 days?\n- Complete Pennsylvania's Seller's Property Disclosure Statement honestly and completely.\n- Set the price using the most recent comps, not the ones from three months ago.\n- Get photo-ready: clean, bright, and every light working.\n- Decide how you'll handle showings and offers before the first one arrives.\n\nShould I sell before I buy my next home?\nIt depends on your equity, your financing and how much risk you can carry. A lender conversation before you list tells you whether you can buy first, need to sell first, or can line both up with the right contract terms.\n\nFAQs\n- How long does it take to sell a house in the Poconos? It varies by price point, condition and season. Ask your agent for the current days on market for homes like yours.\n- Who pays the transfer tax in Monroe County? By custom the 2% total is split, with buyer and seller paying 1% each. The agreement of sale can change that.\n- Do I need a septic inspection to sell? Requirements can depend on your municipality and the buyer's lender. Ask early, and keep your pumping records ready.\n- Is my reassessment value what my house is worth? No. It's a tax-assessment estimate. Market value comes from comparable sales.\n- When should I call an agent? About 90 days out. Early advice prevents expensive mistakes."
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "Planning to sell in 2027? Book a seller prep consultation and we'll build your 90-day plan together: calendly.com/realtoralexa/client-consult.\n(Lead magnet \"90-day seller prep checklist\" is HELD until the PDF is built. Don't link it yet.)"
+            },
+            {
+              "label": "Internal links",
+              "kind": "text",
+              "text": "Pocono Ledger Civic Watch, December; Ledger STR Rules tracker; Insider sign-up"
+            },
+            {
+              "label": "External links",
+              "kind": "text",
+              "text": "pa.gov realty transfer tax page; Monroe County Recorder of Deeds"
+            },
+            {
+              "label": "Featured image",
+              "kind": "text",
+              "text": "a real photo of a Pocono home exterior in winter light (Alexa's own photo or an authorized listing)"
+            },
+            {
+              "label": "Alt text",
+              "kind": "text",
+              "text": "\"Two-story Pocono home with a snow-dusted front yard\""
+            },
+            {
+              "label": "Schema",
+              "kind": "text",
+              "text": "FAQPage (optional, only if get.realtor supports it)\n\nFooter (equal size):\n\nAlexa Sanchez, Realtor® | PA License #RS326383 | (570) 688-8147  \nSmart Way America Realty | (570) 371-5173  \nThe Pocono Insider and the Pocono Ledger are published by Alexa Sanchez, a licensed Pennsylvania Realtor with Smart Way America Realty.\n\nPublished Dec 14, 2026"
+            }
+          ]
+        },
+        {
+          "t": "W51-14: Monroe County is writing its data center rulebook",
           "tag": "RE",
           "when": "8:30 AM · LinkedIn",
           "acct": "realtor",
@@ -71,34 +175,34 @@ var WEEK = {
               "text": "Copy complete"
             },
             {
-              "label": "Brief",
+              "label": "Audience",
               "kind": "text",
-              "text": "Audience: Pocono listing agents, brokers, closing attorneys, lenders · Format: text post · Key takeaway: In Jackson, rental income isn't a transferable feature, so it can't be marketed as one."
+              "text": "developers, lenders, agents, municipal professionals"
             },
             {
               "label": "Post",
               "kind": "text",
-              "text": "A note for agents listing short-term rentals in Jackson Township, Monroe County.\n\nOrdinance 2026-100, adopted Oct. 1, ends the STR permit when the property transfers. The buyer applies as a new applicant. STRs are prohibited in R-1 unless the zoning chapter allows them, and a lapsed or revoked nonconforming permit can't be reinstated. Advertising a unit without a permit is itself a listed violation.\n\nThat changes how these listings should be built.\n\n1. Get a written zoning determination from the township before the listing goes live.\n2. Pull the permit status, inspection records and insurance proof.\n3. Keep income projections out of marketing and remarks until permit eligibility for a buyer is confirmed.\n4. Price from residential comps. Document rental history as history, not as a promise.\n5. Have counsel review disclosure and agreement-of-sale language.\n\nOther Monroe townships have different rules. Pocono Township, for example, allows transient rentals only in its Commercial and Recreational districts. STR legality is a parcel-level question, and it needs to be answered before the photos go up."
+              "text": "> Monroe County is writing its data center rulebook in real time. Three different approaches are on the table:\n  >\n  > 1. Case-by-case conditional use (Smithfield). A proposed Smithfield Gateway project shows two buildings of about 125,000 sq ft each plus a substation. The conditional-use hearing opened in October and the record remains open.\n  > 2. A pre-mapped overlay (Tobyhanna). About 520 acres near Glacial Till/Tarheel Quarry, with setback, closed-loop water and 70 dB noise standards per the county's tracker.\n  > 3. Text amendments (Coolbaugh, Paradise). Both are proposed and would make data centers a conditional use.\n  >\n  > For anyone underwriting land or advising buyers near commercial zoning, the difference matters. An overlay tells you where the use is expected. Conditional use tells you the fight happens at every hearing.\n  >\n  > The tax-base upside and the neighbor costs are being negotiated in these ordinances now, not after construction.\n  >\n  > Sources: Pocono Record; county data center tracker; WFMZ (Dec 9). Status: proposed or in review unless noted."
+            },
+            {
+              "label": "Key takeaway",
+              "kind": "text",
+              "text": "overlay vs conditional use sets where the risk sits"
             },
             {
               "label": "Keywords",
               "kind": "text",
-              "text": "Jackson Township STR ordinance, short-term rental listing, Monroe County real estate, listing agent compliance"
+              "text": "data center zoning Pennsylvania, Monroe County land use"
             },
             {
               "label": "CTA",
               "kind": "text",
-              "text": "None. Professional readers can reply or DM."
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "Jackson Township Ordinance 2026-100 (township STR page); Fact-Check Ledger (Pocono Township, Sept 20)."
+              "text": "none"
             }
           ]
         },
         {
-          "t": "W1207-M09: Fed week, what will and won't change",
+          "t": "W51-14: Three townships are writing data center rules right now",
           "tag": "RE",
           "when": "9:00 AM · Facebook Business Page",
           "acct": "realtor",
@@ -112,44 +216,49 @@ var WEEK = {
               "text": "Copy complete"
             },
             {
-              "label": "Brief",
+              "label": "Argument",
               "kind": "text",
-              "text": "Argument: The Fed meets Dec 8–9, and a hike is widely expected, but the Fed doesn't set mortgage rates. A Pocono buyer should watch the weekly benchmark, not the headline. · Format: text + a photo of you at your desk · Job: Grow"
+              "text": "Three townships are writing data center rules now. The details decide what neighbors live next to."
+            },
+            {
+              "label": "Hold note",
+              "kind": "text",
+              "text": "PARTIAL (secondary sources). The wording stays at \"proposed\" and \"approved overlay.\""
             },
             {
               "label": "Copy",
               "kind": "text",
-              "text": "Fed week, Pocono edition.\n\nThe Federal Reserve meets Tuesday and Wednesday, and markets widely expect a quarter-point increase to its benchmark rate. You'll see a lot of headlines saying mortgage rates are about to jump.\n\nHere's what's actually true. The Fed sets the federal funds rate, which is what banks charge each other overnight. Thirty-year mortgage rates follow the 10-year Treasury and the bond market, and a lot of this week's expected move is already baked in. Freddie Mac's national average for a 30-year fixed was 7.21% on Dec. 3, the same as the week before.\n\nWhat that means if you're buying here: your rate comes from your lender, your credit, your down payment and your lock, not from Wednesday's announcement. If you're under contract, ask your lender today whether you're locked and when that lock expires.\n\nI'll post the numbers after the decision."
+              "text": "> Data centers are coming up at township meetings across Monroe County, and the rules are being written right now.\n  >\n  > Here's where things stand, based on county and news reports:\n  > • Smithfield: a proposed Smithfield Gateway project shows two data center buildings, each about 125,000 square feet, plus a power substation. The conditional-use hearing opened in October and the record was left open. No decision yet.\n  > • Tobyhanna: supervisors approved an overlay district of about 520 acres near Glacial Till/Tarheel Quarry. The county's tracker lists setback, closed-loop water and 70-decibel noise requirements.\n  > • Coolbaugh and Paradise: both have proposals that would make data centers a conditional use.\n  >\n  > Why it matters if you own nearby: conditional use means a public hearing, and noise, water and setback limits get decided before anything is built. If you live near commercial or industrial-zoned land, those meetings are where your input counts.\n  >\n  > I'll keep tracking these in the Pocono Ledger. Free every Thursday: poconoinsider.beehiiv.com"
             },
             {
               "label": "Visual",
               "kind": "text",
-              "text": "You at your desk with a coffee and a laptop. Real photo, no overlay."
+              "text": "your own photo of a Monroe County township building or a public road near a commercial zone (no private property)"
             },
             {
               "label": "Local context",
               "kind": "text",
-              "text": "National rates; there's no Monroe-specific rate data. Labeled as national."
+              "text": "Smithfield, Tobyhanna, Coolbaugh, Paradise"
             },
             {
               "label": "Discussion opportunity",
               "kind": "text",
-              "text": "Answer lock questions in the comments with general information only."
+              "text": "reply with meeting dates when residents ask"
             },
             {
               "label": "CTA",
               "kind": "text",
-              "text": "None."
+              "text": "Insider"
             },
             {
               "label": "Sources",
               "kind": "text",
-              "text": "Freddie Mac PMMS (Dec 3); the Fed meeting date and expected move (report 05: MarketWatch, Fortune). Recheck the Freddie Mac figure Monday morning."
+              "text": "Pocono Record; CitizenPortal (Oct 29 hearing); county data center tracker; WFMZ (Dec 9)"
             }
           ]
         },
         {
-          "t": "W1207-S09: How to apply for the homestead exclusion in Monroe County",
+          "t": "W51-02: Reassessment letters around January 2027",
           "tag": "RE",
           "when": "10:00 AM · Google Business Profile",
           "acct": "realtor",
@@ -165,42 +274,32 @@ var WEEK = {
             {
               "label": "Post",
               "kind": "text",
-              "text": "Bought a home in Monroe County this year? You may be able to lower your school property tax with the homestead exclusion.\n\nWho qualifies: owners whose Monroe County home is their primary residence.\nHow to apply: file the homestead application with the Monroe County Assessment Office.\nDeadline: March 1.\nIt's not automatic. If you haven't filed, you haven't received it.\n\nNot sure if you filed when you closed? Contact the assessment office to check your status."
+              "text": "Monroe County reassessment: tentative value letters around January 2027.\nEvery property in Monroe County is being revalued. Tyler Technologies, the county's reassessment firm, says tentative value letters go to all owners around January 2027, with informal reviews January through May by appointment. Check your property details on the letter and note the printed deadline. A higher value doesn't automatically mean a higher tax bill.\nAlexa Sanchez, Realtor® · PA License #RS326383 · Smart Way America Realty"
             },
             {
               "label": "Image",
               "kind": "text",
-              "text": "A real photo of a Monroe County home exterior (yours or with permission), no house number, no overlay."
+              "text": "your real photo of the Monroe County Administrative Center"
             },
             {
-              "label": "Local search terms",
+              "label": "Local terms",
               "kind": "text",
-              "text": "homestead exclusion Monroe County PA, lower school taxes Monroe County, new homeowner property tax Poconos"
+              "text": "Monroe County PA, reassessment, Stroudsburg, East Stroudsburg"
             },
             {
-              "label": "Homeowner question answered",
+              "label": "Question answered",
               "kind": "text",
-              "text": "\"How do I lower my school property tax in Monroe County?\""
+              "text": "\"When will I get my reassessment letter?\""
             },
             {
-              "label": "CTA / link",
+              "label": "Link",
               "kind": "text",
-              "text": "\"Learn more\" → the Ledger 2 article on alexa.realtor once it's live (until then, alexa.realtor)."
-            },
-            {
-              "label": "Verification",
-              "kind": "text",
-              "text": "March 1 deadline and primary-residence rule confirmed with the county (report 02)."
-            },
-            {
-              "label": "License and contact block (paste at end)",
-              "kind": "text",
-              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 107, East Stroudsburg, PA 18301 · alexa.realtor"
+              "text": "Learn more → empower.tylertech.com/Monroe-County-PA.html"
             }
           ]
         },
         {
-          "t": "W1207-S02: The permit doesn't come with the house",
+          "t": "W51-26: Your house isn't ready to sell just because you are",
           "tag": "RE",
           "when": "12:00 PM · TikTok",
           "acct": "realtor",
@@ -214,64 +313,74 @@ var WEEK = {
               "text": "Copy complete"
             },
             {
-              "label": "Brief",
+              "label": "Argument",
               "kind": "text",
-              "text": "Argument: Buying a Jackson Township house to run as an Airbnb? The seller's permit ends at sale. You apply as a new applicant, and in R-1 you may not be allowed at all. · Audience: STR buyers and investors · Search intent: \"can I buy an Airbnb in the Poconos\", \"Jackson Township short term rental permit\" · Duration: 25–28 sec · Job: Grow (shock piece)"
+              "text": "Don't spend on renovations until you know your comps, your must-fix list and your net."
             },
             {
-              "label": "Spoken hook",
+              "label": "Audience",
               "kind": "text",
-              "text": "Buying an Airbnb in Jackson Township? The permit doesn't come with the house."
+              "text": "homeowners planning a 2027 sale · Search intent: \"how to prepare house to sell Poconos\""
             },
             {
-              "label": "Script",
+              "label": "Hook (spoken)",
               "kind": "text",
-              "text": "Buying an Airbnb in Jackson Township? The permit doesn't come with the house.\n\nUnder Jackson's ordinance, the permit ends when the property sells. You apply as a brand-new applicant.\n\nAnd if the house is in the R-1 district, short-term rentals aren't allowed unless the zoning code says so.\n\nSo before you offer, ask the township one question: can I rent this, and can I get that in writing?"
+              "text": "\"Your house isn't ready to sell just because you are.\""
+            },
+            {
+              "label": "Script (≈28 sec)",
+              "kind": "text",
+              "text": "> Your house isn't ready to sell just because you are.\n  > Before you spend a dollar on renovations, do three things.\n  > One: look at what homes like yours actually sold for. Nearby. Recently.\n  > Two: make a list of what an inspector would flag. Roof, water, heat, electrical. Fix those first.\n  > Three: figure out what you'll actually walk away with after the payoff, transfer tax and costs.\n  > Then decide if that new kitchen even makes sense."
+            },
+            {
+              "label": "Duration",
+              "kind": "text",
+              "text": "28 sec"
             },
             {
               "label": "On-screen text",
               "kind": "text",
-              "text": "\"THE PERMIT DOESN'T TRANSFER\" → \"You apply as NEW\" → \"R-1 = not allowed\" → \"Get it in writing\""
+              "text": "\"SELLING IN 2027? START NOW\" · \"1 COMPS\" · \"2 MUST-FIX\" · \"3 YOUR NET\""
             },
             {
-              "label": "Visual direction",
+              "label": "Visual",
               "kind": "text",
-              "text": "Straight to camera, tight framing, a quick cut on each beat. Optional green screen over the township STR page."
+              "text": "walking through your own living room; three-finger count gestures"
             },
             {
               "label": "Shot list",
               "kind": "text",
-              "text": "(1) Face, hook. (2) Green screen of the township page. (3) Face, the question."
+              "text": "walking open → three quick cuts, one per step → face-to-camera close"
             },
             {
-              "label": "Editing and pacing",
+              "label": "Editing",
               "kind": "text",
-              "text": "Cut every 4–5 seconds, with no pause before the hook. Captions burned in."
+              "text": "jump cuts every 2–3 seconds; captions burned in"
             },
             {
               "label": "Caption",
               "kind": "text",
-              "text": "Buying a Pocono Airbnb in Jackson Township? The rental permit ends at sale and the buyer applies as new. Check zoning before you offer. #PoconoAirbnb #ShortTermRental #JacksonTownship #PoconoRealEstate #STRInvesting"
+              "text": "Selling in the Poconos in 2027? Three steps before you renovate: comps, must-fix repairs and your real net. #PoconoRealEstate #SellingAHome #MonroeCountyPA #HomeSellerTips #Poconos"
             },
             {
-              "label": "Spoken and on-screen keywords",
+              "label": "Spoken + on-screen keywords",
               "kind": "text",
-              "text": "Jackson Township, Airbnb, short-term rental permit, Poconos"
+              "text": "selling in 2027, comps, net proceeds"
             },
             {
               "label": "CTA",
               "kind": "text",
-              "text": "None (follow)."
+              "text": "none"
             },
             {
-              "label": "Sources",
+              "label": "Source",
               "kind": "text",
-              "text": "Jackson Township Ordinance 2026-100; Fact-Check Ledger."
+              "text": "evergreen"
             }
           ]
         },
         {
-          "t": "W1207-M06: The benchmark, dated",
+          "t": "W51-13: Smithfield Gateway is still a proposal",
           "tag": "RE",
           "when": "12:30 PM · X",
           "acct": "realtor",
@@ -285,19 +394,19 @@ var WEEK = {
               "text": "Copy complete"
             },
             {
-              "label": "Post (230 characters)",
+              "label": "Post",
               "kind": "text",
-              "text": "Freddie Mac's 30-yr average: 7.21% on Dec 3, same as the week before, vs 6.19% a year ago. That's a national weekly survey, not a quote. The Fed meets Dec 8–9, but your rate still comes from your lender, your credit and your lock."
+              "text": "Smithfield Gateway data center: still a proposal. Plans show 2 buildings (~125,000 sq ft each) + a substation. The conditional-use hearing opened Oct 29, and the record was left open. No approval yet. Next hearing date: watch Smithfield's agendas."
             },
             {
-              "label": "Brief",
+              "label": "Source",
               "kind": "text",
-              "text": "Source: Freddie Mac PMMS, Dec 3, 2026 · Audience: Buyers and market followers · Takeaway: Quote the dated benchmark, not the headline."
+              "text": "Pocono Record; CitizenPortal · Audience: homeowners, local watchers · Takeaway: proposed, not approved"
             }
           ]
         },
         {
-          "t": "W1207-S15: Selling a Jackson rental? Price it as a home.",
+          "t": "W51-01: Your reassessment letter isn't your list price",
           "tag": "RE",
           "when": "4:00 PM · Instagram Reel + YouTube Short",
           "acct": "realtor",
@@ -312,919 +421,94 @@ var WEEK = {
               "text": "Copy complete"
             },
             {
-              "label": "Brief",
+              "label": "Working title",
               "kind": "text",
-              "text": "Argument: In Jackson Township, a rental permit ends at sale, so a listing priced on rental income is priced on something the buyer can't use on day one. · Audience: Pocono STR owners thinking of selling · Format: talking head, 60–75 sec · Job: Convert"
+              "text": "Your reassessment letter isn't your list price"
+            },
+            {
+              "label": "Core argument",
+              "kind": "text",
+              "text": "The tentative value is a mass-appraisal tax number. Pricing a 2027 sale off it costs sellers either money or time."
+            },
+            {
+              "label": "Audience",
+              "kind": "text",
+              "text": "Pocono homeowners selling in the next 6–18 months"
+            },
+            {
+              "label": "Format",
+              "kind": "text",
+              "text": "talking head, kitchen counter, envelope as a prop · Duration: 60–70 sec"
             },
             {
               "label": "Hook (0–2 sec)",
               "kind": "text",
-              "text": "That rental income you're pricing into your Jackson Township house? The permit dies at closing."
+              "text": "\"That reassessment letter coming in January? Do not price your house off it.\""
             },
             {
               "label": "Script",
               "kind": "text",
-              "text": "That rental income you're pricing into your Jackson Township house? The permit dies at closing.\n\nSince October 1st, Jackson's short-term rental ordinance says your permit ends when the house sells. Your buyer has to apply as a brand-new applicant. And in the R-1 district, short-term rentals aren't allowed unless the zoning code says otherwise.\n\nSo here's the problem. If your price is built on your rental income, you're asking a buyer to pay for something they might not be able to get.\n\nMy take? Price it as a home first. Your rental history is a bonus you can document, not a promise you can sell.\n\nBefore you list: get a written zoning determination from the township. Pull your permit, inspection, and insurance records. And keep income projections out of the marketing until you know where the permit stands.\n\nSell what the buyer can actually use on day one."
-            },
-            {
-              "label": "Shot list",
-              "kind": "text",
-              "text": "(1) Tight on your face for the hook. (2) Medium shot, office. (3) B-roll: screen recording of the Jackson Township STR page, scrolling (no personal data). (4) B-roll: a generic Pocono street with no identifiable house numbers. (5) Close on your face for the last line."
+              "text": "That reassessment letter coming in January? Do not price your house off it.\nLast week I told you the date. Now here's what the letter doesn't mean.\nMonroe County hired a firm to revalue every property at once. That's mass appraisal. Data plus formulas, applied to a hundred thousand homes.\nIt doesn't know your kitchen is new. It doesn't know your road floods. It doesn't know your lake rights.\nSo two things happen. Some sellers see a high number and list too high, and the house sits. Others see a low number and leave money on the table.\nYour list price comes from what homes like yours actually sold for. Recently. Close by.\nThe letter is for taxes. And even there, a higher number doesn't automatically mean a higher bill. That's a whole other video.\nSelling in 2027? DM me VALUE and I'll pull the real comps for your house."
             },
             {
               "label": "On-screen text",
               "kind": "text",
-              "text": "\"PERMIT ENDS AT SALE\" → \"Buyer applies as NEW\" → \"R-1: not allowed\" → \"1. Zoning determination 2. Records 3. No income promises\""
+              "text": "- 0s \"YOUR REASSESSMENT LETTER ≠ YOUR LIST PRICE\"\n  - 15s \"Mass appraisal = formulas, not your house\"\n  - 35s \"Too high → it sits · Too low → you lose money\"\n  - 50s \"Price = recent nearby sales\"\n  - 58s \"DM VALUE\""
+            },
+            {
+              "label": "Shot list",
+              "kind": "text",
+              "text": "1. Medium shot holding a blank envelope\n  2. Close-up tapping the envelope\n  3. Cutaway: Alexa's own exterior B-roll of a Pocono street\n  4. Back to medium for the CTA"
             },
             {
               "label": "Cover",
               "kind": "text",
-              "text": "\"YOUR AIRBNB DOESN'T SELL WITH IT\" in neon green, tilted, over your face."
+              "text": "\"DON'T PRICE OFF THIS LETTER\" in neon green, tilted, over Alexa holding the envelope"
             },
             {
               "label": "Caption",
               "kind": "text",
-              "text": "Selling a short-term rental in Jackson Township? Under Ordinance 2026-100 (adopted Oct 1, 2026), the rental permit ends when the property is sold, and the buyer has to apply as a new applicant. STRs are also prohibited in the R-1 district unless the zoning code allows them. If your price leans on rental income, it leans on something your buyer may not get. Price it as a home, document the rental history, and get a written zoning determination before you list. Other townships have different rules, so check yours.\n\nDM me VALUE and I'll put together a pricing review that prices it as a home and shows what the rental history is worth. It's a pricing opinion, not an appraisal."
+              "text": "Monroe County reassessment letters arrive around January 2027. They're built for taxes, not for selling. If you're listing in 2027, price from recent comparable sales near you. DM VALUE and I'll pull them for your home. (A comps review isn't an appraisal.)"
             },
             {
               "label": "Hashtags",
               "kind": "text",
-              "text": "#PoconoRealEstate #JacksonTownship #ShortTermRental #MonroeCountyPA #SellingAHome"
+              "text": "#MonroeCountyPA #PoconoRealEstate #SellingAHome #PropertyTax #PoconoMountains"
             },
             {
               "label": "Alt text",
               "kind": "text",
-              "text": "Alexa explaining that Jackson Township short-term rental permits end when a property is sold."
+              "text": "\"Alexa holds an envelope in a kitchen and explains why a reassessment letter isn't a home's list price.\""
             },
             {
               "label": "Keywords",
               "kind": "text",
-              "text": "Jackson Township short term rental, selling an Airbnb in the Poconos, STR permit transfer, Monroe County PA"
+              "text": "Monroe County reassessment, tentative value, list price, selling in the Poconos"
             },
             {
               "label": "CTA",
               "kind": "text",
-              "text": "DM VALUE."
+              "text": "DM VALUE"
             },
             {
               "label": "Sources",
               "kind": "text",
-              "text": "Jackson Township Ordinance 2026-100 (township STR page); Fact-Check Ledger, verified Oct 12, 2026."
+              "text": "Tyler FAQ; county release"
             },
             {
               "label": "Production",
               "kind": "text",
-              "text": "Session A. A screen recording of the township STR page."
+              "text": "Session A. You need a blank envelope only, never a real letter or address."
             },
             {
-              "label": "YouTube Short",
+              "label": "YouTube Short note",
               "kind": "text",
-              "text": "Same reel. Title: \"Selling an Airbnb in Jackson Township? Watch this first.\""
+              "text": "Upload the same cut. Title: \"Monroe County reassessment letter: don't price your house off it #shorts\". Pin a comment linking the Dec 12 Short: \"Missed the date? Watch this first.\""
             }
           ]
         },
         {
-          "t": "W1207-S04: Advertising it can be the violation",
-          "tag": "RE",
-          "when": "7:30 PM · Threads",
-          "acct": "realtor",
-          "platforms": [
-            "threads"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Post",
-              "kind": "text",
-              "text": "Something in Jackson Township's new short-term rental rules that surprised people: you don't have to rent the place to be in violation. Advertising or offering a unit without a permit is on the list too. So is letting your insurance proof lapse. If your Airbnb listing is live and your permit isn't, that's already a problem. Other townships have their own rules, but in Jackson the listing itself counts."
-            },
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Audience: Pocono STR owners · Takeaway: In Jackson, a live listing without a permit is itself a violation. · Verification: Jackson Township Ordinance 2026-100 (township STR page, report 02 \"curable violations\" list). Confirmed."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tue",
-      "day": "Tue",
-      "date": "Dec 8",
-      "sub": "DR Ep 1 at 4 PM · Ledger 1 (Jackson STR) · VA assumable",
-      "tasks": [
-        {
-          "t": "Daily 30-minute routine",
-          "tag": "status",
-          "when": "Status",
-          "platforms": [],
-          "blocks": [
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Reply to comments within an hour of the 4 PM reel. Answer VALUE, NET, PAYMENT, BRIDGE DMs the same day and log the source post. Add real questions to the Question Bank tab."
-            }
-          ]
-        },
-        {
-          "t": "Ledger — Selling a Short-Term Rental in Jackson Township, PA: Pricing, Disclosure and the Permit (2026)",
-          "tag": "RE",
-          "when": "7:00 AM · Pocono Ledger (blog)",
-          "acct": "realtor",
-          "platforms": [
-            "blog"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Details",
-              "kind": "text",
-              "text": "Primary keyword: selling a short-term rental in Jackson Township PA\nSecondary and local keywords: Jackson Township short term rental ordinance; Poconos Airbnb permit transfer; Monroe County STR rules; selling an Airbnb in the Poconos\nSearch intent: Informational, then transactional: an STR owner deciding whether and how to sell\nSEO title (58): Selling a Short-Term Rental in Jackson Township, PA (2026)\nMeta description (152): Jackson Township's 2026 ordinance ends the rental permit at sale. Here's how Pocono sellers should price, disclose and market a home that's been rented.\nURL slug: /selling-short-term-rental-jackson-township-pa\nPublication date: Tue, Dec 8, 2026\nFeatured image: Your own photo of a Pocono home in winter, no house number\nAlt text: A Pocono Mountains home in winter in Monroe County, Pennsylvania"
-            },
-            {
-              "label": "Full article",
-              "kind": "text",
-              "text": "H1: Selling a Short-Term Rental in Jackson Township, PA: Pricing, Disclosure and the Permit (2026)\n\nOpening answer\n\nIf you sell a short-term rental in Jackson Township, the rental permit doesn't go with the house. Under Ordinance 2026-100, adopted Oct. 1, 2026, the permit ends at transfer and the buyer must apply as a new applicant. Price the home as a home, document the rental history, and confirm zoning in writing before you list.\n\nWhat changed in Jackson Township's short-term rental rules?\n\nJackson Township adopted Ordinance No. 2026-100 on Oct. 1, 2026, restating its short-term rental rules. For sellers, the key points are:\n\n- A permit is required for any rental under 30 days, before you rent or even offer the unit.\n- R-1 is off-limits. Short-term rentals are prohibited in the R-1 district unless the zoning chapter expressly allows them.\n- Older rentals may continue. A rental lawfully established on or before Jan. 27, 2023 may continue as a nonconforming use.\n- The permit ends at sale. A buyer must apply as a new applicant.\n- Lapses are permanent for nonconforming permits. A nonconforming permit that lapses or is revoked can't be reinstated.\n- Renew early. Renewals must be filed at least 30 days before expiration.\n- Advertising counts. Advertising or offering a unit without a permit, or letting insurance proof lapse, is a listed violation.\n\nWhy does the permit rule change your price?\n\nA lot of short-term rental listings lean on income: gross bookings, occupancy, a projected return. In Jackson, that income belongs to your permit, and your permit ends at sale. The buyer has to qualify on their own, and in some districts they may not be able to get a permit at all.\n\nIf your price is built on rental income, you're asking a buyer to pay for something they may not be able to use on the day they close. Many will discount for that risk, and some financing and appraisal paths will value the property as a residence regardless.\n\nMy approach is to price the property from residential comparable sales first. Rental history can still matter. A well-run rental often shows condition, furnishings and demand, but present it as documented history, not a promise.\n\nWhat should you do before you list?\n\n1. Get a written zoning determination from Jackson Township stating the parcel's district and whether short-term rental use is permitted for a new owner.\n2. Pull your records: permit status and dates, inspection results, and proof of insurance.\n3. Check whether you're nonconforming. If your rental predates Jan. 27, 2023, know your status and keep the permit current through closing.\n4. Keep income projections out of marketing until permit eligibility for a buyer is confirmed. Advertising rules apply to you as the owner, too.\n5. Ask a real estate attorney how to word the disclosure and agreement of sale around rental use.\n6. Decide whether to keep renting while listed. Bookings that run past closing need to be resolved, and your permit and insurance must stay valid while you rent.\n\nWho is most affected?\n\nOwners of homes in or near R-1, owners whose pricing depends on rental income, and owners of pre-2023 rentals that continue as nonconforming uses. Buyers planning to rent are affected too. They should confirm their own eligibility before making an offer.\n\nDo other Monroe County townships work the same way?\n\nNo. Short-term rental rules are set township by township, and they're being amended. Pocono Township, for example, permits transient rentals only in its Commercial and Recreational zoning districts. Always confirm the rules for the specific parcel with that township.\n\nFrequently asked questions\n\nDoes a Jackson Township STR permit transfer to the buyer? No. Under Ordinance 2026-100, the permit ends at transfer and the buyer must apply as a new applicant.\n\nCan I sell my Jackson Township home as an Airbnb? You can sell a home that has been rented, but the buyer's ability to rent depends on zoning and their own permit. Market it as a home and document the rental history.\n\nAre short-term rentals allowed in Jackson's R-1 district? They're prohibited in R-1 unless the zoning chapter expressly allows them.\n\nWhat happens if my nonconforming rental permit lapses? Under the ordinance, a lapsed or revoked nonconforming permit can't be reinstated. Renew at least 30 days before it expires.\n\nShould I include rental income in my listing? Not until permit eligibility for a buyer is confirmed. Talk with your agent and a real estate attorney about how to present rental history.\n\nThinking about selling a home that's been rented?\n\nI'll put together a pricing review that values your Pocono home as a home and shows what its rental history is worth. It's a pricing opinion, not an appraisal. Message me through alexa.realtor or DM VALUE on Instagram."
-            },
-            {
-              "label": "Suggested internal links",
-              "kind": "text",
-              "text": "the Monroe County homestead exclusion article (Ledger 2); the Pocono Airbnb rules YouTube video (S07); the flood disclosure article (Ledger 3)."
-            },
-            {
-              "label": "External source links",
-              "kind": "text",
-              "text": "Jackson Township short-term rentals (https://jacksontwp-pa.gov/shorttermrentals); Monroe County planning (STR model ordinance)."
-            },
-            {
-              "label": "Author block",
-              "kind": "text",
-              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 107, East Stroudsburg, PA 18301. This article is general information, not legal advice. Rules change, so confirm with the township before you buy, sell or rent."
-            },
-            {
-              "label": "Schema",
-              "kind": "text",
-              "text": "Optional FAQPage markup for the five FAQs. get.realtor may not support custom schema, so skip it if the platform won't take it."
-            }
-          ]
-        },
-        {
-          "t": "W1207-V07: Your VA loan may be assumable",
-          "tag": "RE",
-          "when": "9:00 AM · Facebook Business Page",
-          "acct": "realtor",
-          "platforms": [
-            "fbbiz"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Argument: A Pocono seller with a VA loan at a rate below today's may be able to let a qualified buyer take over that loan, which can make the house more attractive. It comes with entitlement trade-offs worth understanding first. · Format: text + photo · Job: Convert"
-            },
-            {
-              "label": "Copy",
-              "kind": "text",
-              "text": "Selling a Pocono home with a VA loan? Your loan might be one of your best selling points.\n\nVA loans can be assumable. That means a qualified buyer may be able to take over your existing loan, including your interest rate, instead of getting a new one. With 30-year rates above 7%, a lower rate that comes with the house can get a buyer's attention.\n\nWhat to know before you advertise it:\n\n• The buyer has to qualify, and the lender and VA approve the assumption.\n• There's a VA funding fee on assumptions, currently 0.5% of the loan balance.\n• Unless the buyer is an eligible veteran who substitutes their own entitlement, your VA entitlement can stay tied to that loan. That can affect your ability to use a VA loan for your next home.\n• The buyer usually pays the difference between your loan balance and the price, in cash or with second financing.\n\nYou may have seen that Congress is considering higher VA assumption fees. That's a proposal, not law.\n\nIf you're thinking about selling and have a VA loan, call your servicer first and ask whether your loan is assumable and what their process looks like. Then let's talk about whether it helps your sale."
-            },
-            {
-              "label": "Visual",
-              "kind": "text",
-              "text": "A real photo of a Pocono front porch (your own, no house number), or you on a showing."
-            },
-            {
-              "label": "Local context",
-              "kind": "text",
-              "text": "Monroe veteran sellers; rates above 7% nationally."
-            },
-            {
-              "label": "Discussion opportunity",
-              "kind": "text",
-              "text": "\"Has anyone here taken over a VA loan?\" in the comments, only if it comes up naturally."
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "\"If you have a VA loan and are thinking of selling, message me and we'll look at whether an assumption helps.\""
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "VA assumption rules and the 0.5% assumption funding fee (VA funding fee page); the pending fee bill (report 04, House-passed, not law). Check before posting: the current 0.5% assumption fee on VA.gov."
-            }
-          ]
-        },
-        {
-          "t": "W1207-D03: Ask for this letter before your apostille",
-          "tag": "RE",
-          "when": "12:00 PM · TikTok",
-          "acct": "realtor",
-          "platforms": [
-            "tiktok"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Argument: If you were born in NYC and need your birth certificate apostilled, order the long form with a Letter of Exemplification. The County Clerk needs both. · Audience: NYC-born diaspora · Search intent: \"how to apostille NYC birth certificate\" · Duration: 25–30 sec · Job: Grow"
-            },
-            {
-              "label": "Spoken hook",
-              "kind": "text",
-              "text": "Born in New York City and need an apostille? Ask for this letter or you'll be ordering twice."
-            },
-            {
-              "label": "Script",
-              "kind": "text",
-              "text": "Born in New York City and need an apostille? Ask for this letter or you'll be ordering twice.\n\nWhen you order your long-form birth certificate from the city, ask for a Letter of Exemplification.\n\nThen take both to the New York County Clerk. That's a three-dollar fee.\n\nThen it goes to the New York Department of State for the apostille.\n\nLong form. Letter. Clerk. State. In that order."
-            },
-            {
-              "label": "On-screen text",
-              "kind": "text",
-              "text": "\"BORN IN NYC?\" → \"1. Long form + Letter of Exemplification\" → \"2. NY County Clerk ($3)\" → \"3. NY Dept. of State\""
-            },
-            {
-              "label": "Visual direction",
-              "kind": "text",
-              "text": "Count the steps on your fingers. Hold the long-form certificate (personal details covered)."
-            },
-            {
-              "label": "Shot list",
-              "kind": "text",
-              "text": "(1) Face, hook. (2) Document close-up, details blurred. (3) Face, the four-step recap."
-            },
-            {
-              "label": "Editing and pacing",
-              "kind": "text",
-              "text": "Fast. Number each step on screen as you say it."
-            },
-            {
-              "label": "Caption",
-              "kind": "text",
-              "text": "NYC-born and need an apostille for Dominican citizenship (or anywhere)? Order the long form with a Letter of Exemplification, then the County Clerk, then the NY Department of State. #DominicanCitizenship #Apostille #NYCBirthCertificate #DominicanDiaspora #MyRoadToTheDR"
-            },
-            {
-              "label": "Spoken and on-screen keywords",
-              "kind": "text",
-              "text": "apostille, NYC birth certificate, Letter of Exemplification, Dominican citizenship"
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "None (follow)."
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "nyc.gov apostille steps; NY Department of State; NYC 311."
-            }
-          ]
-        },
-        {
-          "t": "W1207-D01: My Road to the DR, Episode 1",
-          "tag": "RE",
-          "when": "4:00 PM · Instagram Reel + YouTube Short",
-          "acct": "realtor",
-          "platforms": [
-            "ig",
-            "youtube"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete — Check before posting: run report 03 Part 2 on the descent and residency wording."
-            },
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Argument: If a parent is Dominican, you may already be Dominican by descent. You'd be proving it, not applying for it, and that's a different path from residency or investment. · Audience: Dominican diaspora in the US · Format: talking head, 75–90 sec · Job: Grow"
-            },
-            {
-              "label": "Hook (0–2 sec)",
-              "kind": "text",
-              "text": "If one of your parents is Dominican, you might already be Dominican. You just don't have the paperwork."
-            },
-            {
-              "label": "Script",
-              "kind": "text",
-              "text": "If one of your parents is Dominican, you might already be Dominican. You just don't have the paperwork.\n\nI'm moving to the Dominican Republic in about three years, and I'm documenting every real step, with receipts.\n\nFirst thing I had to figure out: which door I'm walking through.\n\nDoor one: nationality by descent. Under the Dominican constitution, a child of a Dominican mother or father is Dominican. You're not applying to become Dominican. You're proving you already are.\n\nDoor two: residency. That's for people without Dominican parents who want to live there legally. Different process, different documents, different timeline.\n\nDoor three: investment. There's an investment-based path for people putting serious money into the country.\n\nI was born in New York to Dominican parents. I'm door one.\n\nAnd step one, my birth certificate, cost me $177.30. Next episode, I'll show you why it should've cost about twenty-four."
-            },
-            {
-              "label": "Shot list",
-              "kind": "text",
-              "text": "(1) Tight on your face for the hook. (2) Medium shot with the receipt on the table. (3) Hold up three fingers for the doors. (4) B-roll: a family photo you're comfortable sharing, or a Bronx street. (5) Close on the receipt for $177.30."
-            },
-            {
-              "label": "On-screen text",
-              "kind": "text",
-              "text": "\"YOU MIGHT ALREADY BE DOMINICAN\" → \"Door 1: Descent\" → \"Door 2: Residency\" → \"Door 3: Investment\" → \"Step 1 cost me $177.30\" → \"My Road to the DR · Ep. 1\""
-            },
-            {
-              "label": "Cover",
-              "kind": "text",
-              "text": "\"YOU MIGHT ALREADY BE DOMINICAN\" in neon green, tilted, over your face."
-            },
-            {
-              "label": "Caption",
-              "kind": "text",
-              "text": "Episode 1 of My Road to the DR. I'm moving to the Dominican Republic in about three years, and I'm sharing every real step with real receipts. If one of your parents is Dominican, you may already be Dominican by descent. You'd be proving it, not applying for it. Residency and investment are separate paths for everyone else. Step one cost me $177.30, and Episode 2 shows why it shouldn't have.\n\nFollow along so you don't miss Episode 2."
-            },
-            {
-              "label": "Hashtags",
-              "kind": "text",
-              "text": "#MyRoadToTheDR #DominicanDiaspora #DominicanRepublic #DualCitizenship #DominicanYork"
-            },
-            {
-              "label": "Alt text",
-              "kind": "text",
-              "text": "Alexa speaking to the camera with a receipt on the table, and text reading \"You might already be Dominican.\""
-            },
-            {
-              "label": "Keywords",
-              "kind": "text",
-              "text": "Dominican citizenship by descent, Dominican dual citizenship, moving to the Dominican Republic"
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "Follow the series."
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "Dominican constitution (nationality by descent). Your receipt for $177.30. Check before posting: report 03 Part 2 on the descent and residency wording."
-            },
-            {
-              "label": "Production",
-              "kind": "text",
-              "text": "Session B. The receipt and any family photo you approve."
-            },
-            {
-              "label": "YouTube Short",
-              "kind": "text",
-              "text": "Same reel. Title: \"You Might Already Be Dominican (My Road to the DR, Ep. 1).\""
-            }
-          ]
-        },
-        {
-          "t": "W1207-D04: $177.30 for a $23.30 document",
-          "tag": "RE",
-          "when": "7:30 PM · Threads",
-          "acct": "realtor",
-          "platforms": [
-            "threads"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Post",
-              "kind": "text",
-              "text": "I paid $177.30 for my birth certificate. The government's part was $23.30. The rest went to a website that looked official and wasn't. I needed the long form for my Dominican citizenship file and ordered it through a site I thought was the official one. If you were born in NYC, the Health Department or VitalChek is the official route. I'm telling on myself so you don't do the same thing."
-            },
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Audience: Dominican diaspora, anyone ordering vital records · Takeaway: Check the URL before you pay for a vital record. · Verification: Your receipt; nyc.gov (VitalChek is the only authorized vendor). Confirmed."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wed",
-      "day": "Wed",
-      "date": "Dec 9",
-      "sub": "Flood-law timeline · Act 67 · Landmark · Fed decision (X held)",
-      "tasks": [
-        {
-          "t": "Fed decision watch (2 PM ET)",
-          "tag": "status",
-          "when": "Status",
-          "platforms": [],
-          "blocks": [
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "After the FOMC statement posts, send it to ROAST (\"Fed decided\") to write X W1207-M07. Schedule for 4:30 PM or later."
-            }
-          ]
-        },
-        {
-          "t": "W1207-L03: Act 67 and rental application fees",
-          "tag": "RE",
-          "when": "8:30 AM · LinkedIn",
-          "acct": "realtor",
-          "platforms": [
-            "linkedin"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Audience: Pocono landlords, property managers, investors · Format: text post · Key takeaway: Starting about Dec. 21, application fees have to track real processing costs, so set and document yours now."
-            },
-            {
-              "label": "Post",
-              "kind": "text",
-              "text": "For anyone who owns or manages long-term rentals in the Poconos: Pennsylvania's rental application fee rules change this month.\n\nAct 67 of 2026 (HB 558), signed Oct. 22, adds a section to the Landlord and Tenant Act of 1951. Landlords and their agents may charge only an application fee that is reasonably related to the actual administrative expenses of processing the application. The act takes effect 60 days after signing, on or about Dec. 21.\n\nThere's no flat dollar cap in the statewide law. The test is whether the fee matches your real cost.\n\nWhat I'd do before the 21st:\n\n• Write down what an application actually costs you: screening reports, verification time, any software fees.\n• Set the fee to match, and keep that record.\n• Make sure your listing, your application and your manager all show the same number.\n\nA companion law, Act 64 (HB 344), also updates the Landlord and Tenant Act. If you use a property manager, ask how they're handling both."
-            },
-            {
-              "label": "Keywords",
-              "kind": "text",
-              "text": "Pennsylvania Act 67 of 2026, rental application fee law Pennsylvania, Landlord and Tenant Act, Pocono landlords"
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "None."
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "PA Human Relations Commission (HB 344 and HB 558 signed as Acts 64 and 67 of 2026); a legal summary of Act 67 dated Oct 23, 2026 (60-day effective date, \"reasonably related to the actual administrative expenses\")."
-            }
-          ]
-        },
-        {
-          "t": "W1207-L01: The flood disclosure law and its 2028 timeline",
-          "tag": "RE",
-          "when": "9:00 AM · Facebook Business Page",
-          "acct": "realtor",
-          "platforms": [
-            "fbbiz"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Argument: Pennsylvania's new flood disclosure law (HB 1704, now Act 74 of 2026) is real, but the expanded form isn't required until the Real Estate Commission updates it, by summer 2028. Pocono sellers can get ahead of it now. · Format: text + photo · Job: Convert"
-            },
-            {
-              "label": "Copy",
-              "kind": "text",
-              "text": "A follow-up on Pennsylvania's new flood disclosure law, because the timeline matters.\n\nThe law (HB 1704, now Act 74 of 2026) expands what sellers have to tell buyers about flooding. It covers how many times the property has flooded and roughly when, whether it's in a high- or moderate-risk FEMA flood zone, whether the buyer will need flood insurance, whether you received government assistance for flood damage, and whether you filed a flood insurance claim.\n\nBut sellers don't have to use the expanded disclosure yet. The State Real Estate Commission has until summer 2028 to update the official property disclosure statement.\n\nHere's the thing, though. Pennsylvania sellers already have to disclose known flooding problems and flood zone status. And most agents use the Pennsylvania Association of Realtors form, which already asks seven flood questions.\n\nSo if you're selling in the Poconos, especially near a creek or lake, pull your flood insurance policy and claims history, check your address on FEMA's flood map, and find any paperwork from flood repairs or assistance now. A buyer is going to ask either way."
-            },
-            {
-              "label": "Visual",
-              "kind": "text",
-              "text": "A real photo of a Pocono creek in winter."
-            },
-            {
-              "label": "Local context",
-              "kind": "text",
-              "text": "Monroe has flood-prone corridors along its creeks; no county-specific mapping claims are made."
-            },
-            {
-              "label": "Discussion opportunity",
-              "kind": "text",
-              "text": "\"If you've ever had water in the basement and wondered whether it counts,\" answer generally and suggest a real estate attorney for specifics."
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "None (policy explainer)."
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "WHYY (Oct 27, 2026); Northeast Times (Oct 30, 2026: HB 1704 became Act 74 of 2026, passed 203–0 and 50–0); PAR legislative chair quoted by WHYY on the seven flood questions."
-            }
-          ]
-        },
-        {
-          "t": "W1207-S17: Where Monroe County sellers find septic and permit records",
-          "tag": "RE",
-          "when": "10:00 AM · Google Business Profile",
-          "acct": "realtor",
-          "platforms": [
-            "gbp"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete — Check before posting: confirm the sewage permit office for any township you name."
-            },
-            {
-              "label": "Post",
-              "kind": "text",
-              "text": "Selling a home on a septic system in Monroe County? Start gathering your records before you list.\n\nSeptic permits: on-lot sewage systems in Pennsylvania are permitted through your municipality's Sewage Enforcement Officer. Your township office can tell you how to request the permit file.\nPumping history: your septic company can send past service records. Keep your own receipts too.\nBuilding permits: additions, decks, finished basements and new systems should have permits on file with the township.\nLocal rules: some townships have their own septic ordinances. Ask whether yours requires anything at sale.\n\nBuyers ask for this paperwork. Having it ready keeps your sale moving."
-            },
-            {
-              "label": "Image",
-              "kind": "text",
-              "text": "A real photo of a septic lid in a yard, or a folder of paperwork on a kitchen table."
-            },
-            {
-              "label": "Local search terms",
-              "kind": "text",
-              "text": "septic records Monroe County PA, selling a house with septic Poconos, sewage enforcement officer Monroe County"
-            },
-            {
-              "label": "Homeowner question answered",
-              "kind": "text",
-              "text": "\"Where do I find my septic permit to sell my house?\""
-            },
-            {
-              "label": "CTA / link",
-              "kind": "text",
-              "text": "\"Learn more\" → alexa.realtor."
-            },
-            {
-              "label": "Verification",
-              "kind": "text",
-              "text": "Pennsylvania on-lot systems are permitted through local Sewage Enforcement Officers (PA Sewage Facilities Act). Check before posting: if you name a township, confirm its process with the township office."
-            },
-            {
-              "label": "License and contact block (paste at end)",
-              "kind": "text",
-              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 107, East Stroudsburg, PA 18301 · alexa.realtor"
-            }
-          ]
-        },
-        {
-          "t": "Landmark — The Castle Inn, Delaware Water Gap (Pocono Local group + Insider)",
-          "tag": "RE",
-          "when": "11:00 AM · Pocono Local FB group + Pocono Insider",
-          "acct": "realtor",
-          "platforms": [
-            "insider"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Group post",
-              "kind": "text",
-              "text": "🏰 POCONO LOCAL | The castle on Delaware Avenue\n\nIf you've driven through Delaware Water Gap, you've seen it: the Castle Inn, built in 1906, when the Gap was one of the busiest resort towns in the East and trains brought vacationers up from Philadelphia and New York.\n\nIt was the last of the town's grand hotels, built of poured concrete and timber beams. Over the years, John Philip Sousa played its Music Hall, it served as a training camp for Madison Square Garden boxers in the 1930s, and in 1952 bandleader Fred Waring made it home base for his music business.\n\nToday it holds shops, offices, an ice cream parlor and an event space, and you can still take a guided tour. Tours run Friday through Sunday at 2 p.m., so this weekend (Dec. 11–13) is your next chance.\n\nHave you been inside? Tell us your favorite thing about the Gap. 👇"
-            },
-            {
-              "label": "Photo direction",
-              "kind": "text",
-              "text": "The exterior in low winter light, shot from across Delaware Avenue so the whole façade fits. A wide companion shot from the Delaware Water Gap overlook is optional. Use your own photos only."
-            },
-            {
-              "label": "Citable fact",
-              "kind": "text",
-              "text": "Built in 1906 by Dominick Drake and designed by German architect Karl Robert Brueckner. (Source: Castle Inn history via report 07. One source gives 1907 and one gives the builder's name differently; use 1906, the majority.)"
-            },
-            {
-              "label": "Job",
-              "kind": "text",
-              "text": "Grow (community). No sales pitch, and wording is separate from the Business Page posts."
-            },
-            {
-              "label": "Insider blurb",
-              "kind": "text",
-              "text": "This week's local find: the Castle Inn. Delaware Water Gap's 1906 hotel has hosted John Philip Sousa, Depression-era prizefighters and Fred Waring's music empire. Now it's shops, an ice cream parlor and an event space with weekend tours at 2 p.m. Make it a December afternoon: tour the castle, then walk the village and catch the overlook at sunset."
-            },
-            {
-              "label": "Insider: Address for the Insider",
-              "kind": "text",
-              "text": "20 Delaware Ave, Delaware Water Gap, PA 18327."
-            },
-            {
-              "label": "Insider: Sources",
-              "kind": "text",
-              "text": "Report 07 (Castle Inn history; tour schedule per tourthecastle and the Pocono Mountains tourism listing). The Dec. 11–13 tour dates follow from the Fri–Sun 2 p.m. schedule."
-            }
-          ]
-        },
-        {
-          "t": "W1207-L02: Check the flood map before you fall in love",
-          "tag": "RE",
-          "when": "12:00 PM · TikTok",
-          "acct": "realtor",
-          "platforms": [
-            "tiktok"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Argument: Anyone can check an address on FEMA's flood map for free in under a minute. Do it before you fall for a creek view. · Audience: Buyers and homeowners · Search intent: \"how to check if a house is in a flood zone\" · Duration: 25–30 sec · Job: Grow"
-            },
-            {
-              "label": "Spoken hook",
-              "kind": "text",
-              "text": "That creek view could come with a flood insurance bill your lender won't let you skip. Check this map first."
-            },
-            {
-              "label": "Script",
-              "kind": "text",
-              "text": "That creek view could come with a flood insurance bill your lender won't let you skip. Check this map first.\n\nIt's FEMA's Flood Map Service Center. It's free. Type in the address.\n\nIf the house is in a high-risk flood zone and you're getting a federally backed mortgage, your lender can require flood insurance.\n\nThat changes your monthly payment. Know before you offer, not after."
-            },
-            {
-              "label": "On-screen text",
-              "kind": "text",
-              "text": "\"CHECK THE FLOOD MAP\" → \"msc.fema.gov\" → \"High-risk zone = lender may require flood insurance\" → \"Check BEFORE you offer\""
-            },
-            {
-              "label": "Visual direction",
-              "kind": "text",
-              "text": "Screen recording of the FEMA lookup with a generic address (not a client's). Face on the hook and the close."
-            },
-            {
-              "label": "Shot list",
-              "kind": "text",
-              "text": "(1) Face, hook. (2) Screen recording. (3) Face, takeaway."
-            },
-            {
-              "label": "Editing and pacing",
-              "kind": "text",
-              "text": "Zoom in on the flood zone label when it appears."
-            },
-            {
-              "label": "Caption",
-              "kind": "text",
-              "text": "Free, 30 seconds: check any address on FEMA's flood map before you make an offer. A high-risk zone can mean required flood insurance. #FloodZone #HomeBuyingTips #PoconoRealEstate #FirstTimeHomeBuyer #MonroeCountyPA"
-            },
-            {
-              "label": "Spoken and on-screen keywords",
-              "kind": "text",
-              "text": "flood zone, FEMA flood map, flood insurance, buying a house"
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "None (follow)."
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "FEMA Flood Map Service Center (msc.fema.gov). The flood insurance requirement for federally backed loans in high-risk zones is standard federal practice."
-            }
-          ]
-        },
-        {
-          "t": "W1207-M07: HELD",
-          "tag": "RE",
-          "when": "4:30 PM · X",
-          "acct": "realtor",
-          "platforms": [
-            "x"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Held"
-            },
-            {
-              "label": "Post",
-              "kind": "text",
-              "text": "HELD until the Fed decision on Dec 9. The angle is that the Fed sets the federal funds rate, not your mortgage rate. Writing it now would mean guessing the decision. Needed: the FOMC statement (federalreserve.gov) and, ideally, Freddie Mac's Dec 10 survey. I'll write it as soon as you send \"Fed decided\" or paste the statement."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "thu",
-      "day": "Thu",
-      "date": "Dec 10",
-      "sub": "DR Ep 2 at 4 PM · Ledger 2 (homestead) · Nextdoor · YT local filming",
-      "tasks": [
-        {
-          "t": "Filming session C (YouTube local) + load Thu–Sat posts",
-          "tag": "status",
-          "when": "Status",
-          "platforms": [],
-          "blocks": [
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Film YouTube S07 with the township STR page screen recording. Schedule Thu–Sat posts from the Scheduling list (section 21). Freddie Mac publishes Dec 10. Note the new rate for next week."
-            }
-          ]
-        },
-        {
-          "t": "Ledger — How to Apply for the Homestead Exclusion in Monroe County, PA",
-          "tag": "RE",
-          "when": "7:00 AM · Pocono Ledger (blog)",
-          "acct": "realtor",
-          "platforms": [
-            "blog"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Details",
-              "kind": "text",
-              "text": "Primary keyword: homestead exclusion Monroe County PA\nSecondary and local keywords: how to apply for homestead exclusion Pennsylvania; lower school taxes Monroe County; Monroe County assessment office homestead; Poconos property tax relief\nSearch intent: Informational, how-to: a new or existing owner wants to lower school property tax\nSEO title (58): Monroe County Homestead Exclusion: How to Apply by March 1\nMeta description (143): New Monroe County homeowner? The homestead exclusion can lower your school property tax. Who qualifies, how to apply, and the March 1 deadline.\nURL slug: /monroe-county-homestead-exclusion-how-to-apply\nPublication date: Thu, Dec 10, 2026\nFeatured image: A real photo of a Monroe County home in winter with a mailbox, no house number\nAlt text: A home in Monroe County, Pennsylvania, in winter"
-            },
-            {
-              "label": "Full article",
-              "kind": "text",
-              "text": "H1: How to Apply for the Homestead Exclusion in Monroe County, PA\n\nOpening answer\n\nIf your Monroe County home is your primary residence, you can apply for the homestead exclusion to lower your school property tax. File the application with the Monroe County Assessment Office by March 1. It isn't automatic: if you never filed, you aren't receiving it, even if you've owned the home for years.\n\nWhat is the homestead exclusion?\n\nUnder Pennsylvania's Taxpayer Relief Act, school districts reduce the assessed value of an approved homestead before calculating school property tax. The reduction is funded by the state, and the amount varies by school district and year. In Monroe County, the application goes through the county Assessment Office, and approval carries to your school district.\n\nIt isn't a separate refund check. It shows up as a lower assessed value on your school tax bill.\n\nWho qualifies?\n\nOwners whose Monroe County property is their primary residence, the home you actually live in. Second homes, vacation homes and rentals don't qualify. If you split time, the question is which home is your legal primary residence.\n\nHow do you apply?\n\n1. Get the homestead/farmstead application from the Monroe County Assessment Office.\n2. Complete it with your property information and confirm the home is your primary residence.\n3. File it by March 1. Applications received after the deadline generally apply to a later tax year.\n4. Watch for confirmation. The county notifies applicants of approval or denial.\n\nDo you have to reapply every year?\n\nGenerally no. Once approved, the exclusion stays in place while you own and live in the home. Counties can periodically ask owners to confirm eligibility, and you must notify the county if the home stops being your primary residence.\n\nI bought my home months ago. Did I already get it?\n\nNot necessarily. Settlement paperwork doesn't always include the application, and it doesn't transfer from the previous owner. If you're unsure, contact the Assessment Office and ask whether an approved homestead is on file for your parcel.\n\nWhy does this matter for sellers and buyers?\n\nFor buyers, it's money you're entitled to and might miss. For sellers, an approved homestead on your current tax bill doesn't carry over to the buyer, so a buyer comparing tax bills should know whether the bill they're looking at includes it.\n\nFrequently asked questions\n\nWhen is the homestead exclusion deadline in Monroe County? March 1.\n\nDoes the homestead exclusion apply to second homes? No. It's for your primary residence only.\n\nIs the homestead exclusion automatic when I buy a home? No. You have to file the application with the county Assessment Office.\n\nHow much will I save? It depends on your school district and the year's state funding. Your district's tax office or the Assessment Office can tell you the current amount.\n\nDo I need to reapply after I'm approved? Generally no, as long as you still own and live in the home. Notify the county if that changes.\n\nBuying or selling in Monroe County?\n\nIf you're comparing homes and want the real monthly cost, taxes included, I'll put together a payment estimate. Message me through alexa.realtor or DM PAYMENT on Instagram."
-            },
-            {
-              "label": "Suggested internal links",
-              "kind": "text",
-              "text": "Ledger 1 (selling a short-term rental in Jackson Township); Ledger 3 (flood disclosure law)."
-            },
-            {
-              "label": "External source links",
-              "kind": "text",
-              "text": "Monroe County Assessment Office (homestead/farmstead application page). Pennsylvania Department of Community and Economic Development, Taxpayer Relief Act overview. Link only to pages you've opened."
-            },
-            {
-              "label": "Author block",
-              "kind": "text",
-              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 107, East Stroudsburg, PA 18301. General information, not tax advice. Confirm details with the Monroe County Assessment Office."
-            },
-            {
-              "label": "Verification",
-              "kind": "text",
-              "text": "March 1 deadline and primary-residence rule confirmed (Monroe County, via report 02). The Taxpayer Relief Act framing and the reapplication rules are standard Pennsylvania practice. Check before posting: the county's exact application name and current form, and the two external links."
-            }
-          ]
-        },
-        {
-          "t": "W1207-D08: Selling here to buy in the DR? Keep three things separate",
-          "tag": "RE",
-          "when": "9:00 AM · Facebook Business Page",
-          "acct": "realtor",
-          "platforms": [
-            "fbbiz"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Argument: For a Dominican family selling a Pennsylvania home to buy back home, three money questions get tangled: the US sale proceeds and taxes, the DR purchase costs, and currency and wire timing. Each needs its own professional. · Format: text + photo · Job: Convert"
-            },
-            {
-              "label": "Copy",
-              "kind": "text",
-              "text": "For a lot of Dominican families in Pennsylvania, the plan to buy back home starts with selling the house here.\n\nWhen I talk with people about it, three money questions tend to get mixed together. They shouldn't be.\n\n1. The Pennsylvania sale. What will you actually walk away with after your payoff, transfer tax and costs? And what are the US tax consequences? That's a conversation with a CPA.\n2. The Dominican purchase. Taxes, title and closing costs on the DR side are their own set of rules. That's a Dominican attorney, one who works for you, not the developer.\n3. The money in between. When you sell, when you wire, and the exchange rate on the day you do it can all change the math.\n\nGet each answer from the right person, in the right order. The house here usually comes first.\n\nIf you're in that spot, I can help with the Pennsylvania side: what your home would sell for and what you'd net."
-            },
-            {
-              "label": "Visual",
-              "kind": "text",
-              "text": "A real photo of you, or a Pocono home exterior next to a DR photo of yours."
-            },
-            {
-              "label": "Local context",
-              "kind": "text",
-              "text": "Eastern PA's Dominican community; the PA-to-DR bridge."
-            },
-            {
-              "label": "Discussion opportunity",
-              "kind": "text",
-              "text": "People asking about timing; answer the PA side only."
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "\"DM me BRIDGE and I'll run your Pennsylvania numbers.\""
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "Report 03 (implications: keep proceeds, DR taxes and wire timing separate; CPA and Dominican attorney). No tax claims made."
-            }
-          ]
-        },
-        {
-          "t": "W1207-D02: My Road to the DR, Episode 2",
-          "tag": "RE",
-          "when": "4:00 PM · Instagram Reel + YouTube Short",
-          "acct": "realtor",
-          "platforms": [
-            "ig",
-            "youtube"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Argument: The first document for Dominican citizenship by descent is your US birth certificate. Order it from the government or its authorized vendor, not the first site that looks official. · Audience: Dominican diaspora, especially NYC-born · Format: talking head plus receipt B-roll, 70–85 sec · Job: Grow"
-            },
-            {
-              "label": "Hook (0–2 sec)",
-              "kind": "text",
-              "text": "The government charged $23.30 for my birth certificate. I paid $177.30."
-            },
-            {
-              "label": "Script",
-              "kind": "text",
-              "text": "The government charged $23.30 for my birth certificate. I paid $177.30.\n\nStep one of getting my Dominican citizenship was my US birth certificate. The long form, because that's the one you can get apostilled.\n\nI ordered it through a website I thought was the official one. Here's the receipt. Online processing fee: $125. Qualifying review: $12. Shipping: $17. The New York State fee, the actual government part: $23.30.\n\nThat site wasn't the government. It was a private service that orders the certificate for you and charges on top.\n\nIf you were born in one of the five boroughs, your birth certificate comes from the New York City Health Department. They list one authorized online vendor: VitalChek. It's $15 per certificate plus a $9.30 processing fee.\n\nSo before you pay anybody, make sure you're on the government's site or the vendor it names.\n\nAnd if you need an apostille, ask for something called a Letter of Exemplification when you order. That's next episode."
-            },
-            {
-              "label": "Shot list",
-              "kind": "text",
-              "text": "(1) Tight on your face for the hook. (2) Overhead of the receipt, with a pen pointing at each line. (3) Medium talking shot. (4) Screen recording of the nyc.gov birth certificate page, no personal data. (5) Close on your face for the last line."
-            },
-            {
-              "label": "On-screen text",
-              "kind": "text",
-              "text": "\"GOVERNMENT FEE: $23.30\" → \"I PAID: $177.30\" → \"Processing $125 · Review $12 · Shipping $17\" → \"NYC births: Health Dept or VitalChek\" → \"$15 + $9.30\" → \"Ask for: Letter of Exemplification\""
-            },
-            {
-              "label": "Cover",
-              "kind": "text",
-              "text": "\"$23.30 → $177.30\" in red and white, tilted, over your face with the receipt."
-            },
-            {
-              "label": "Caption",
-              "kind": "text",
-              "text": "Episode 2 of My Road to the DR: the document hunt. My long-form birth certificate cost $177.30 through a private website. The government's share was $23.30. If you were born in NYC, birth certificates come from the NYC Health Department, which names VitalChek as its only authorized online vendor ($15 per certificate plus a $9.30 processing fee). Check that you're on the official site before you pay. Need an apostille for the DR? Ask for a Letter of Exemplification when you order. Episode 3 explains why.\n\nSend this to someone who's starting their Dominican citizenship."
-            },
-            {
-              "label": "Hashtags",
-              "kind": "text",
-              "text": "#MyRoadToTheDR #DominicanCitizenship #DominicanDiaspora #BirthCertificate #DominicanYork"
-            },
-            {
-              "label": "Alt text",
-              "kind": "text",
-              "text": "Alexa holding a receipt showing $177.30 for a birth certificate, with a $23.30 government fee highlighted."
-            },
-            {
-              "label": "Keywords",
-              "kind": "text",
-              "text": "NYC birth certificate apostille, Dominican citizenship documents, long form birth certificate New York"
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "Share with someone starting their Dominican citizenship."
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "Your receipt (usvitalrecords.org); nyc.gov Health Department birth and death records fees; nyc.gov apostille steps. Tone note: call it a private service with high fees, not a scam."
-            },
-            {
-              "label": "Production",
-              "kind": "text",
-              "text": "Session B. The receipt, a pen, and a screen recording of nyc.gov."
-            },
-            {
-              "label": "YouTube Short",
-              "kind": "text",
-              "text": "Same reel. Title: \"$23.30 Birth Certificate, $177.30 Bill (My Road to the DR, Ep. 2).\""
-            }
-          ]
-        },
-        {
-          "t": "W1207-S03: A reminder for Jackson Township rental owners",
+          "t": "W51-08: Jackson neighbors, two meetings this month",
           "tag": "RE",
           "when": "6:30 PM · Nextdoor",
           "acct": "realtor",
@@ -1238,29 +522,29 @@ var WEEK = {
               "text": "Copy complete"
             },
             {
-              "label": "Area focus",
-              "kind": "text",
-              "text": "Jackson Township (Reeders and nearby)"
-            },
-            {
               "label": "Post",
               "kind": "text",
-              "text": "Neighborly reminder for anyone in Jackson Township who rents out a home short-term.\n\nUnder the township's short-term rental ordinance (adopted Oct. 1), permit renewals have to be filed at least 30 days before your permit expires. That matters most if your rental was running before Jan. 27, 2023 and continues as a \"nonconforming\" use, because under the ordinance a nonconforming permit that lapses or is revoked can't be reinstated.\n\nSo if your renewal date is coming up, check it now and put the 30-day mark on your calendar. The township's short-term rental page has the details.\n\nHappy to answer general questions if anyone's unsure how this affects selling a home that's been rented."
+              "text": "Jackson neighbors: two meetings worth knowing about this month\n\nIf you want a say in how the township runs, December has two chances:\n\n• Planning Commission, Thursday Dec 17, 6:00 PM. The November meeting was cancelled, so this is the first one in two months. The agenda posts about a day ahead on the township website under Agendas & Minutes.\n• 2027 budget adoption, Wednesday Dec 30, 4:00 PM. It's a special meeting. The proposed budget was presented Dec 3. You can ask the township office to see it before the vote.\n\nBoth are at the municipal building, 2162 Route 715.\n\nI write up what's decided in the Pocono Ledger if you can't make it."
             },
             {
-              "label": "Soft CTA",
+              "label": "Area",
               "kind": "text",
-              "text": "The offer to answer general questions in the last line."
+              "text": "Jackson Township"
             },
             {
-              "label": "Sources",
+              "label": "CTA",
               "kind": "text",
-              "text": "Jackson Township Ordinance 2026-100 (township STR page; report 05 Nextdoor candidate; Fact-Check Ledger). Framed as a reminder because the ordinance isn't new this week."
+              "text": "none beyond the Ledger mention"
+            },
+            {
+              "label": "Source",
+              "kind": "text",
+              "text": "township site"
             }
           ]
         },
         {
-          "t": "W1207-D06: A billion-dollar announcement isn't a building",
+          "t": "W51-24: Words in a Pocono listing that make me slow down",
           "tag": "RE",
           "when": "7:30 PM · Threads",
           "acct": "realtor",
@@ -1276,25 +560,370 @@ var WEEK = {
             {
               "label": "Post",
               "kind": "text",
-              "text": "A developer just announced a US$1.3 billion, six-tower project in Santo Domingo Este. Cap Cana's developer is talking about energy, data centers, schools and medicine. Big plans. But an announcement isn't a permit, a delivery date, or a return on anything. If you're buying into a DR project, ask which permits and approvals are actually issued, and where your deposit sits while they build."
+              "text": "Words in a Pocono listing that make me slow down: \"income-producing,\" \"turnkey Airbnb,\" \"permit in place,\" \"strong bookings.\" None of them are bad. They're just claims. Show me the expenses, the permit history and the HOA rules, and then we can talk about income."
             },
             {
-              "label": "Brief",
+              "label": "Audience",
               "kind": "text",
-              "text": "Audience: DR buyers and the diaspora · Takeaway: A plan isn't a permit. Ask what's issued. · Verification: Coralia announcement (Diario Digital RD, Dec 6) and Cap Cana expansion (El Nacional), both developer statements. The post presents them only as announcements. Confirmed as announced."
+              "text": "investors · Takeaway: treat listing language as claims to verify · Verification: opinion, no data"
             }
           ]
         }
       ]
     },
     {
-      "id": "fri",
-      "day": "Fri",
-      "date": "Dec 11",
-      "sub": "Homestead TikTok · GBP VA · Act 103 · YT local",
+      "id": "tue",
+      "day": "Tue",
+      "date": "Dec 15",
+      "sub": "DR Ep 1 at 4 PM · net proceeds · PTRR deadline",
       "tasks": [
         {
-          "t": "Conversion block",
+          "t": "W51-27: What you'll actually walk away with",
+          "tag": "RE",
+          "when": "9:00 AM · Facebook Business Page",
+          "acct": "realtor",
+          "platforms": [
+            "fbbiz"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Argument",
+              "kind": "text",
+              "text": "Sellers fixate on price and forget the subtractions. Know your net before you list."
+            },
+            {
+              "label": "Copy",
+              "kind": "text",
+              "text": "> The question I get most from sellers isn't \"what's my house worth?\" It's \"what will I actually walk away with?\"\n  >\n  > Good. That's the right question. Here's how to think about it in Monroe County:\n  >\n  > Start with a realistic sale price, from recent comparable sales, not an online estimate. Then subtract:\n  > • Your mortgage payoff (and any home equity line)\n  > • Your share of the realty transfer tax. In Monroe County it's 2% total: 1% state, 1% local. By custom buyer and seller split it, but the agreement of sale can say otherwise.\n  > • Commission, which is negotiable\n  > • Title, settlement and recording costs\n  > • Any credits or repairs you agree to after the inspection\n  >\n  > What's left is your number. Run it before you pick a list price, before you buy your next place, and before you spend money fixing things up.\n  >\n  > Want your estimated net? Message me NET and I'll walk through it with your numbers."
+            },
+            {
+              "label": "Visual",
+              "kind": "text",
+              "text": "your own photo of a closing folder or calculator on your office desk (no client documents visible)"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "NET"
+            },
+            {
+              "label": "Sources",
+              "kind": "text",
+              "text": "Monroe County Recorder fee bill (1% state / 1% local); PA Revenue"
+            }
+          ]
+        },
+        {
+          "t": "W51-10: Up to $1,000 back, deadline Dec 31",
+          "tag": "RE",
+          "when": "12:00 PM · TikTok",
+          "acct": "realtor",
+          "platforms": [
+            "tiktok"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Argument",
+              "kind": "text",
+              "text": "A lot of eligible older Pennsylvanians miss up to $1,000 because they don't know the Dec 31 deadline."
+            },
+            {
+              "label": "Search intent",
+              "kind": "text",
+              "text": "\"PA property tax rent rebate deadline\""
+            },
+            {
+              "label": "Hook",
+              "kind": "text",
+              "text": "\"There's up to $1,000 sitting in Harrisburg for some Pennsylvanians, and it closes December 31.\""
+            },
+            {
+              "label": "Script (≈27 sec)",
+              "kind": "text",
+              "text": "> There's up to a thousand dollars sitting in Harrisburg for some Pennsylvanians, and it closes December 31.\n  > It's the Property Tax Rent Rebate. Taxes or rent you paid in 2025.\n  > Sixty-five and older. Widows and widowers fifty and older. Or living with a disability, eighteen and up. Household income forty-eight thousand one hundred ten or less.\n  > Apply at pa.gov slash p-t-r-r.\n  > Call your mom."
+            },
+            {
+              "label": "Duration",
+              "kind": "text",
+              "text": "27 sec"
+            },
+            {
+              "label": "On-screen text",
+              "kind": "text",
+              "text": "\"UP TO $1,000 BACK\" · \"DEADLINE DEC 31\" · \"65+ · widow(er) 50+ · disability 18+\" · \"Income ≤ $48,110\" · \"pa.gov/ptrr\""
+            },
+            {
+              "label": "Visual",
+              "kind": "text",
+              "text": "talking head, phone held up showing the pa.gov/ptrr page"
+            },
+            {
+              "label": "Caption",
+              "kind": "text",
+              "text": "PA Property Tax/Rent Rebate deadline: Dec 31, 2026, for taxes or rent paid in 2025. Rebates run $380–$1,000 for eligible older adults, widows and widowers, and people with disabilities. pa.gov/ptrr #Pennsylvania #PropertyTax #MonroeCountyPA #Seniors #Poconos"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "none"
+            },
+            {
+              "label": "Source",
+              "kind": "text",
+              "text": "PA Dept. of Revenue"
+            }
+          ]
+        },
+        {
+          "t": "W51-37: My Road to the DR, Ep 1: three doors, one is mine",
+          "tag": "RE",
+          "when": "4:00 PM · Instagram Reel + YouTube Short",
+          "acct": "realtor",
+          "platforms": [
+            "ig",
+            "youtube"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Working title",
+              "kind": "text",
+              "text": "Citizenship, residency, investment visa: not the same thing"
+            },
+            {
+              "label": "Core argument",
+              "kind": "text",
+              "text": "US-born kids of Dominicans often chase residency or \"investment citizenship\" when they may already have a claim by descent."
+            },
+            {
+              "label": "Audience",
+              "kind": "text",
+              "text": "US-based Dominican diaspora"
+            },
+            {
+              "label": "Format",
+              "kind": "text",
+              "text": "talking head, personal · Duration: 75–90 sec"
+            },
+            {
+              "label": "Hook",
+              "kind": "text",
+              "text": "\"If your mom or dad is Dominican, stop googling investment visas.\""
+            },
+            {
+              "label": "Real number",
+              "kind": "text",
+              "text": "$28 (NYC's long-form birth certificate $15 + County Clerk $3 + state apostille $10). CONFIRM you were born in NYC before filming. If you weren't, tell me your birth state and I'll swap the numbers."
+            },
+            {
+              "label": "Script",
+              "kind": "text",
+              "text": "If your mom or dad is Dominican, stop googling investment visas.\nI'm moving to the Dominican Republic in about three years. And I'm going to show you every step. The real costs, the real wait times, the mistakes.\nFirst thing I had to get straight: there are three different doors.\nResidency. That's permission to live there. You're still a foreigner.\nInvestment. Put serious money in, get residency, and maybe citizenship down the line. That's for people with no family tie.\nThen there's nationality by descent. If one of your parents is Dominican, you may already have the right to be Dominican. You're not applying to become one. You're registering what you already are.\nThat's my door.\nAnd step one isn't a lawyer or a flight. It's paperwork from right here. For me, born in New York City, the official fees to get my birth certificate ready are about twenty-eight dollars. Twenty-eight dollars stands between me and step one.\nI'm not a lawyer, and every family's file is different. But I'll show you mine.\nFollow along. Episode 2 is the document most people get wrong."
+            },
+            {
+              "label": "On-screen text",
+              "kind": "text",
+              "text": "- 0s \"DOMINICAN PARENT? READ THIS FIRST\"\n  - 12s \"Moving to the DR in ~3 years\"\n  - 20s \"RESIDENCY = permission to live\"\n  - 30s \"INVESTMENT = money for residency\"\n  - 40s \"DESCENT = you may already qualify\"\n  - 62s \"Step 1 official fees (NYC): ~$28\"\n  - 80s \"EP 2 NEXT\""
+            },
+            {
+              "label": "Shot list",
+              "kind": "text",
+              "text": "1. Medium shot at your desk\n  2. Three doors drawn on paper or index cards, tapped one by one\n  3. Close-up on the \"$28\" receipt math written on a card"
+            },
+            {
+              "label": "Cover",
+              "kind": "text",
+              "text": "\"3 WAYS TO BE DOMINICAN. ONLY 1 IS MINE.\" in red/white, tilted"
+            },
+            {
+              "label": "Caption",
+              "kind": "text",
+              "text": "Episode 1 of My Road to the DR. Residency, investment and nationality by descent are three different paths. If one of your parents is Dominican, you may already have a claim, and it starts with your US birth certificate. NYC official fees for my first step: $15 birth certificate + $3 County Clerk + $10 New York State apostille. I'm not a lawyer; confirm your case with the consulate. Follow for Episode 2."
+            },
+            {
+              "label": "Hashtags",
+              "kind": "text",
+              "text": "#DominicanRepublic #DominicanCitizenship #MyRoadToTheDR #DominicanAmerican #MovingToDR"
+            },
+            {
+              "label": "Alt text",
+              "kind": "text",
+              "text": "\"Alexa explains three paths to living in the Dominican Republic using three index cards.\""
+            },
+            {
+              "label": "Keywords",
+              "kind": "text",
+              "text": "Dominican citizenship by descent, Dominican parent, moving to the Dominican Republic"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "follow the series (ROAD isn't live; see Section 12)"
+            },
+            {
+              "label": "Sources",
+              "kind": "text",
+              "text": "DR nationality law (jus sanguinis); NYC DOHMH, NY County Clerk and NYS DOS fee pages"
+            },
+            {
+              "label": "Production",
+              "kind": "text",
+              "text": "Session B. Do not show a real birth certificate."
+            },
+            {
+              "label": "YouTube Short note",
+              "kind": "text",
+              "text": "Upload the same cut. Title: \"Dominican parent? You may already have DR citizenship (Ep 1) #shorts\""
+            }
+          ]
+        },
+        {
+          "t": "W51-37: Dominican Parent? You May Already Have DR Citizenship (Ep 1 long)",
+          "tag": "RE",
+          "when": "5:00 PM · YouTube long-form (DR)",
+          "acct": "realtor",
+          "platforms": [
+            "youtube"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Title",
+              "kind": "text",
+              "text": "Dominican Parent? You May Already Have DR Citizenship | My Road to the DR, Ep 1"
+            },
+            {
+              "label": "Thumbnail text",
+              "kind": "text",
+              "text": "\"3 DOORS. 1 IS MINE.\""
+            },
+            {
+              "label": "Playlist",
+              "kind": "text",
+              "text": "My Road to the DR"
+            },
+            {
+              "label": "Description",
+              "kind": "text",
+              "text": "> I'm moving to the Dominican Republic in about three years, and I'm documenting every step. Episode 1 covers the three paths: residency, investment and nationality by descent. It also covers why US-born children of Dominican parents may already have a claim, and what my first step costs in official fees.\n  >\n  > I'm a Pennsylvania Realtor, not an attorney. Confirm your own case with a Dominican consulate.\n  >\n  > Chapters:\n  > 0:00 Why I'm moving\n  > 1:30 Door 1: Residency\n  > 3:00 Door 2: Investment\n  > 4:30 Door 3: Nationality by descent\n  > 6:30 Step one: the birth certificate\n  > 8:00 What's next"
+            },
+            {
+              "label": "Talking-point outline",
+              "kind": "text",
+              "text": "1. Cold open: \"If your mom or dad is Dominican, stop googling investment visas.\"\n  2. Why I'm moving and why I'm filming it: a 3-year timeline, real receipts, no staged steps.\n  3. Residency: permission to live there; you stay a foreign national. Don't quote residency requirements or amounts. Say \"requirements and fees change; check official sources.\"\n  4. Investment: for people without a family tie; capital in exchange for residency, with possible naturalization later. No figures.\n  5. Descent: a child born abroad to a Dominican parent can claim nationality. You're registering, not applying to become.\n  6. What the file needs (overview):\n     - your long-form birth certificate with an apostille from your birth state\n     - a Spanish translation\n     - your Dominican parent's cédula or Dominican birth record\n     - Full detail in Episode 2.\n  7. My first-step costs (NYC): $15 long form with letter of exemplification, $3 County Clerk, $10 NYS apostille. Confirm your birthplace first.\n  8. What I don't know yet: consulate wait times and the transcription timeline. I'll report real numbers as they happen.\n  9. Close: follow the series; Episode 2 is the document most people get wrong."
+            },
+            {
+              "label": "B-roll",
+              "kind": "text",
+              "text": "your desk, index cards, Bronx/NYC footage you shot yourself, past DR trip footage you own"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "subscribe and follow the series (ROAD not live)"
+            },
+            {
+              "label": "Sources",
+              "kind": "text",
+              "text": "same as IG-4"
+            }
+          ]
+        },
+        {
+          "t": "W51-10: Rebate deadline Dec 31",
+          "tag": "RE",
+          "when": "6:30 PM · Nextdoor",
+          "acct": "realtor",
+          "platforms": [
+            "nextdoor"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Post",
+              "kind": "text",
+              "text": "Reminder for anyone with older parents or neighbors: rebate deadline Dec 31\n\nPennsylvania's Property Tax/Rent Rebate closes December 31 for taxes or rent paid in 2025. It's for residents 65+, widows and widowers 50+, and people with disabilities 18+, with household income of $48,110 or less. Rebates range from $380 to $1,000.\n\nApply at pa.gov/ptrr, or call 1-888-222-9190 for help.\n\nIf you know someone who'd qualify, it's worth a phone call this week."
+            },
+            {
+              "label": "Area",
+              "kind": "text",
+              "text": "all Monroe County neighborhoods in reach"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "none"
+            },
+            {
+              "label": "Source",
+              "kind": "text",
+              "text": "PA Dept. of Revenue"
+            }
+          ]
+        },
+        {
+          "t": "W51-06: Your tax bill is really three bills",
+          "tag": "RE",
+          "when": "7:30 PM · Threads",
+          "acct": "realtor",
+          "platforms": [
+            "threads"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Post",
+              "kind": "text",
+              "text": "If your tax bill confuses you, it's because it's really three bills. The county sets one rate, your township sets another, and your school district sets the biggest one, usually. When people say \"taxes are going up,\" always ask: which one?"
+            },
+            {
+              "label": "Audience",
+              "kind": "text",
+              "text": "homeowners · Takeaway: three separate taxing bodies"
+            },
+            {
+              "label": "Verification",
+              "kind": "text",
+              "text": "confirmed structure. \"Usually\" hedges the school-district claim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wed",
+      "day": "Wed",
+      "date": "Dec 16",
+      "sub": "County budget vote 10 AM · reassessment guide · VA funding fee reel",
+      "tasks": [
+        {
+          "t": "Watch the county budget recording + check the Jackson PC agenda",
           "tag": "status",
           "when": "Status",
           "platforms": [],
@@ -1302,12 +931,103 @@ var WEEK = {
             {
               "label": "Brief",
               "kind": "text",
-              "text": "Follow up every VALUE, NET, PAYMENT and BRIDGE conversation. Log DMs by keyword and source post for Sunday's scorecard."
+              "text": "Watch the Dec 16 special meeting on the county's YouTube playlist. Note: passed? vote count? total and mills unchanged? This releases the Ledger budget section, X-3 and YT-2. After 6 PM, check the Jackson Planning Commission agenda for the Dec 17 brief."
             }
           ]
         },
         {
-          "t": "W1207-D07: Arrivals aren't rental yield",
+          "t": "W51-03: How Monroe County's Reassessment Affects Your Tax Bill",
+          "tag": "RE",
+          "when": "7:00 AM · alexa.realtor blog",
+          "acct": "realtor",
+          "platforms": [
+            "blog"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Publish",
+              "kind": "text",
+              "text": "Wed Dec 16"
+            },
+            {
+              "label": "Primary keyword",
+              "kind": "text",
+              "text": "Monroe County PA reassessment"
+            },
+            {
+              "label": "Secondary / local",
+              "kind": "text",
+              "text": "will my taxes go up after reassessment; Monroe County tentative value letter; Tyler Technologies Monroe County; property tax appeal Monroe County"
+            },
+            {
+              "label": "Search intent",
+              "kind": "text",
+              "text": "informational"
+            },
+            {
+              "label": "SEO title (≤60)",
+              "kind": "text",
+              "text": "Monroe County Reassessment: What It Means for Your Taxes"
+            },
+            {
+              "label": "Meta (≤155)",
+              "kind": "text",
+              "text": "Monroe County reassessment letters arrive around January 2027. How values are set, whether your taxes go up, and how to request a review."
+            },
+            {
+              "label": "Slug",
+              "kind": "text",
+              "text": "monroe-county-reassessment-tax-bill"
+            },
+            {
+              "label": "H1",
+              "kind": "text",
+              "text": "How Monroe County's Reassessment Affects Your Tax Bill"
+            },
+            {
+              "label": "Full article",
+              "kind": "text",
+              "text": "A higher assessed value doesn't automatically mean a higher tax bill. After a countywide reassessment, Pennsylvania law requires the county and municipalities to lower their tax rates so total revenue stays about the same. A separate vote can then add up to 10% more. Your bill changes mainly if your value rose faster or slower than the county average.\n\nWhat is the Monroe County reassessment?\nMonroe County hired Tyler Technologies to update the assessed value of every property. It's the first countywide reassessment since 2020, and the county expects to finish by 2028. Tyler has been sending data mailers that ask owners to confirm property details.\n\nWhen will I get my new value?\nTyler's FAQ says a tentative value letter will be mailed to all owners around January 2027. Informal reviews with Tyler run January through May 2027, by appointment. Instructions for scheduling one come with your letter.\n\nWill my taxes go up?\nNot necessarily. Under 53 Pa.C.S. §8823:\n1. The county and each municipality must first set a tax rate that brings in about the same total revenue as the prior year.\n2. Then, by a separate and specific vote, they can raise it, but the extra revenue from the reassessment is capped at 10%.\n3. School districts follow their own anti-windfall rules.\n\nSo the question isn't \"did my value go up?\" It's \"did my value go up more than average?\" If yours rose faster than most, your share of the bill likely rises. If it rose slower, your share likely falls.\n\nHow are new values set?\nTyler uses mass appraisal: property data plus market sales, applied across the county. It isn't an individual appraisal of your home, so errors in the property data (square footage, bathroom count, a basement listed as finished when it isn't) can push a value off.\n\nWhat's the difference between an informal review and a formal appeal?\n- Informal review: a meeting with Tyler during the tentative-value period to correct data or question the value. No appraisal is required to ask.\n- Formal appeal: a later step with the county's assessment appeals process, after final values are issued. Deadlines are printed on your notices. Use those dates, not ones you read online.\n\nWhat should I check when my letter arrives?\n1. Property details: square footage, bedrooms, bathrooms, lot size, basement, garage.\n2. The tentative value compared with recent sales of similar homes nearby.\n3. The review deadline printed on the letter.\n\nI'm selling in 2027. Does this matter?\nYes, in two ways. Don't price your home off the tentative value. And don't quote buyers a future tax bill until the 2028 rates are set. Tell them which taxes are known and which aren't.\n\nI'm buying in 2027. What should I ask?\nAsk for the current tax bills and the tentative value, if the seller has received it. Budget conservatively until the new rates are final.\n\nFAQs\n- Who is Tyler Technologies? The firm Monroe County hired to run the reassessment.\n- Can I call the county with questions? Yes. The Monroe County Assessment Office is at 570-517-3133.\n- Does the reassessment change my school taxes? School districts set their own rates and follow a separate anti-windfall rule.\n- Do I need an appraisal for an informal review? No, but recent comparable sales help.\n- When do new values take effect? The reassessment is scheduled to conclude by 2028. Follow your final notice for the effective date."
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "Want recent comparable sales to bring to your informal review? Book a call: calendly.com/realtoralexa/client-consult. (This is a comps review, not an appraisal.)"
+            },
+            {
+              "label": "Internal links",
+              "kind": "text",
+              "text": "Pocono Ledger Civic Watch, December; Insider sign-up"
+            },
+            {
+              "label": "External links",
+              "kind": "text",
+              "text": "empower.tylertech.com/Monroe-County-PA.html; Monroe County Assessment page; 53 Pa.C.S. §8823"
+            },
+            {
+              "label": "Featured image",
+              "kind": "text",
+              "text": "a real photo of an envelope on a kitchen counter in a Pocono home. No real names or addresses visible."
+            },
+            {
+              "label": "Alt text",
+              "kind": "text",
+              "text": "\"Property assessment letter on a kitchen counter\""
+            },
+            {
+              "label": "Schema",
+              "kind": "text",
+              "text": "FAQPage (optional)\n\nFooter (equal size):\n\nAlexa Sanchez, Realtor® | PA License #RS326383 | (570) 688-8147  \nSmart Way America Realty | (570) 371-5173  \nThe Pocono Insider and the Pocono Ledger are published by Alexa Sanchez, a licensed Pennsylvania Realtor with Smart Way America Realty.\n\nPublished Dec 16, 2026"
+            }
+          ]
+        },
+        {
+          "t": "W51-04: Reassessment moves the burden, it doesn't grow it",
           "tag": "RE",
           "when": "8:30 AM · LinkedIn",
           "acct": "realtor",
@@ -1321,34 +1041,29 @@ var WEEK = {
               "text": "Copy complete"
             },
             {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Audience: Investors, lenders, CPAs and agents with clients buying in Punta Cana · Format: text post · Key takeaway: Underwrite a DR rental on occupancy, nightly rate, fees and competing supply, not airport traffic."
-            },
-            {
               "label": "Post",
               "kind": "text",
-              "text": "A pattern worth flagging for anyone advising clients on Punta Cana real estate.\n\nThe airport numbers get quoted a lot. Recently, a figure attributed to the DR tourism minister said Punta Cana handled 60% of the country's October air arrivals, up 8% year over year. I've only seen that number secondhand, through a real estate newsletter, so treat it as a headline, not a source.\n\nMore important, arrivals aren't rental yield. A tourist landing at PUJ doesn't tell you:\n\n• Occupancy for a specific unit type in a specific project\n• Achievable nightly rates after platform and management fees\n• How many new units are competing for the same guests\n• HOA fees, property tax and the cost of a property manager\n\nWhen a client brings you a DR opportunity, the useful question is: what does this specific unit net after every cost, and who verified it?"
+              "text": "> The most misunderstood fact about Monroe County's reassessment: it's designed to move the tax burden around, not to grow it.\n  >\n  > Under 53 Pa.C.S. §8823, after a countywide reassessment the county and each municipality must first set a rate that brings in roughly the same total revenue as the prior year. Any increase beyond that takes a separate vote, and the revenue windfall from the reassessment is capped at 10%. School districts run a separate anti-windfall mechanism.\n  >\n  > So the real variable for an owner is relative change. A property whose value rose faster than the county average likely picks up a larger share. One that rose slower likely sheds some.\n  >\n  > Tentative value letters go out around January 2027, with informal reviews January through May.\n  >\n  > For agents and lenders: expect clients to treat the letter as a market value, or as a tax bill. It's neither, and correcting that early will save a lot of bad pricing and budgeting decisions in 2027."
             },
             {
-              "label": "Keywords",
+              "label": "Key takeaway",
               "kind": "text",
-              "text": "Punta Cana real estate investment, Dominican Republic rental yield, DR property due diligence"
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "None."
+              "text": "relative change, not absolute change, drives the bill"
             },
             {
               "label": "Sources",
               "kind": "text",
-              "text": "Report 03 (Punta Cana October arrivals via a real estate newsletter, PARTIAL and labeled secondhand in the post). The megaproject point is left to Threads (D06) so the two don't overlap."
+              "text": "53 Pa.C.S. §8823; Act 156 of 2016; Tyler FAQ"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "none"
             }
           ]
         },
         {
-          "t": "W1207-L04: Township boards and the 24-hour agenda rule",
+          "t": "W51-05: County budget vote this morning",
           "tag": "RE",
           "when": "9:00 AM · Facebook Business Page",
           "acct": "realtor",
@@ -1359,47 +1074,779 @@ var WEEK = {
             {
               "label": "Status",
               "kind": "text",
-              "text": "Copy complete — Check before posting: confirm Act 103's effective date."
+              "text": "Copy complete"
             },
             {
-              "label": "Brief",
+              "label": "Post",
               "kind": "text",
-              "text": "Argument: A new state law (Act 103 of 2026) closes a loophole that let local boards add items and vote on them at the meeting. That matters for anyone watching zoning or short-term rental votes. · Format: text + photo · Job: Grow"
+              "text": "Wed morning, before the 10 AM vote."
             },
             {
               "label": "Copy",
               "kind": "text",
-              "text": "If you follow your township's zoning or short-term rental decisions, this one's for you.\n\nPennsylvania's Sunshine Act already required local boards, including township supervisors, councils and school boards, to post meeting agendas 24 hours in advance. Then a state Supreme Court ruling allowed boards to add items at the meeting with a simple majority vote and act on them the same night.\n\nA new law, Act 103 of 2026, closes that loophole. Exceptions remain for emergencies and small matters, but boards generally can't take official action on something that wasn't on the posted agenda.\n\nWhat that means for you: if a rental ordinance, a rezoning or a big budget item is coming up, it should be on the agenda at least a day before the meeting. Check your township's website the day before meetings, and you'll know what's actually up for a vote."
+              "text": "> This morning at 10, Monroe County's commissioners vote on the 2027 budget.\n  >\n  > What's proposed: a $161.1 million budget with the county tax rate unchanged at 5.4773 mills, plus the separate library tax of 0.185914 mills.\n  >\n  > What that means in plain math: a mill is $1 per $1,000 of assessed value. On a home assessed at $200,000, the county share is $1,095.46 a year, the same as 2026 if the rate holds. The library tax adds about $37.\n  >\n  > Keep in mind it's one of three bills. Your township and school district set their own rates.\n  >\n  > The meeting is public and recordings are posted on the county's YouTube channel. I'll have the result in Thursday's Pocono Ledger: poconoinsider.beehiiv.com"
             },
             {
               "label": "Visual",
               "kind": "text",
-              "text": "A real photo of a township building exterior."
-            },
-            {
-              "label": "Local context",
-              "kind": "text",
-              "text": "Monroe townships' STR and zoning votes."
-            },
-            {
-              "label": "Discussion opportunity",
-              "kind": "text",
-              "text": "Which township meetings people follow."
+              "text": "your own photo of the Monroe County Administrative Center exterior"
             },
             {
               "label": "CTA",
               "kind": "text",
-              "text": "None (civic)."
+              "text": "Insider only"
             },
             {
-              "label": "Sources",
+              "label": "Source",
               "kind": "text",
-              "text": "PA NewsMedia Association (SB 1150, now Act 103 of 2026, closes the Coleman loophole); Spotlight PA (24-hour agenda requirement). Check before posting: Act 103's effective date."
+              "text": "Nov 25 minutes; county commissioners calendar"
             }
           ]
         },
         {
-          "t": "W1207-V01 (weekly VA post): Who decides your VA funding fee exemption",
+          "t": "W51-28: Selling a home with septic in Monroe County",
+          "tag": "RE",
+          "when": "10:00 AM · Google Business Profile",
+          "acct": "realtor",
+          "platforms": [
+            "gbp"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Post",
+              "kind": "text",
+              "text": "Selling a home with a septic system in Monroe County?\nGather your septic pumping and inspection records before you list. Buyers and lenders often ask for them, and a missing record can slow a sale. Talk with your agent about whether a pre-listing septic inspection makes sense for your home and municipality.\nAlexa Sanchez, Realtor® · PA License #RS326383 · Smart Way America Realty"
+            },
+            {
+              "label": "Image",
+              "kind": "text",
+              "text": "your real photo of a Pocono home exterior"
+            },
+            {
+              "label": "Question answered",
+              "kind": "text",
+              "text": "\"What do I need to sell a house with septic in the Poconos?\""
+            },
+            {
+              "label": "Link",
+              "kind": "text",
+              "text": "Read the 90-day seller checklist → alexa.realtor (blog post W51-26B, once live)"
+            }
+          ]
+        },
+        {
+          "t": "W51-22: Township said yes, your HOA can still say no",
+          "tag": "RE",
+          "when": "12:00 PM · TikTok",
+          "acct": "realtor",
+          "platforms": [
+            "tiktok"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Argument",
+              "kind": "text",
+              "text": "A township STR permit doesn't override HOA covenants. Check both before you buy."
+            },
+            {
+              "label": "Search intent",
+              "kind": "text",
+              "text": "\"can an HOA restrict short term rentals Poconos\""
+            },
+            {
+              "label": "Hook",
+              "kind": "text",
+              "text": "\"The township said yes to your Airbnb. Your HOA can still say no.\""
+            },
+            {
+              "label": "Script (≈26 sec)",
+              "kind": "text",
+              "text": "> The township said yes to your Airbnb. Your HOA can still say no.\n  > Two different rulebooks. The township permit is about zoning and safety. The HOA is a private contract you agree to when you buy.\n  > A lot of Pocono communities have their own rental rules. Minimum stays. Registration. Some ban short-term rentals outright.\n  > Read the HOA documents before you make the offer. Not after closing."
+            },
+            {
+              "label": "Duration",
+              "kind": "text",
+              "text": "26 sec"
+            },
+            {
+              "label": "On-screen text",
+              "kind": "text",
+              "text": "\"TOWNSHIP: YES · HOA: NO?\" · \"2 RULEBOOKS\" · \"Read HOA docs BEFORE you offer\""
+            },
+            {
+              "label": "Visual",
+              "kind": "text",
+              "text": "standing outside a community gate sign (no community name visible), then talking head"
+            },
+            {
+              "label": "Caption",
+              "kind": "text",
+              "text": "Buying a Pocono Airbnb? A township STR permit and your HOA's rules are two separate things. Read the HOA documents before you offer. #PoconoAirbnb #STR #HOA #PoconoRealEstate #ShortTermRental"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "none"
+            },
+            {
+              "label": "Source",
+              "kind": "text",
+              "text": "evergreen; Jackson ordinance page confirms zoning is a separate question"
+            }
+          ]
+        },
+        {
+          "t": "W51-11: HB 2109 is dead, not pending",
+          "tag": "RE",
+          "when": "12:30 PM · X",
+          "acct": "realtor",
+          "platforms": [
+            "x"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Post",
+              "kind": "text",
+              "text": "Reality check: PA's \"Golden Girls\" bill (HB 2109) is not pending. It passed the House 123–78 but died in a Senate committee when the session ended Nov 30. Sponsors plan to reintroduce. Local occupancy rules stand until something new passes."
+            },
+            {
+              "label": "Source",
+              "kind": "text",
+              "text": "HousingWire (swap in the palegis record when the new bill is filed) · Audience: investors, landlords · Takeaway: dead, not pending"
+            }
+          ]
+        },
+        {
+          "t": "W51-33: 10% rating, zero funding fee",
+          "tag": "RE",
+          "when": "4:00 PM · Instagram Reel + YouTube Short",
+          "acct": "realtor",
+          "platforms": [
+            "ig",
+            "youtube"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Working title",
+              "kind": "text",
+              "text": "10% rating, zero funding fee"
+            },
+            {
+              "label": "Core argument",
+              "kind": "text",
+              "text": "Any VA disability compensation, at any rating, exempts you from the VA funding fee. Many veterans think it takes a high rating."
+            },
+            {
+              "label": "Audience",
+              "kind": "text",
+              "text": "veterans and military families buying in PA"
+            },
+            {
+              "label": "Format",
+              "kind": "text",
+              "text": "talking head · Duration: 55–65 sec"
+            },
+            {
+              "label": "Hook",
+              "kind": "text",
+              "text": "\"If you get VA disability pay, even at 10%, you might owe zero on the biggest fee in your VA loan.\""
+            },
+            {
+              "label": "Script",
+              "kind": "text",
+              "text": "If you get VA disability pay, even at 10%, you might owe zero on the biggest fee in your VA loan.\nIt's called the funding fee. First-time use with no money down, it's a percentage of your loan amount. On a big loan, that's thousands of dollars.\nHere's what people miss. If you receive VA compensation for a service-connected disability, you're exempt. VA lists no minimum rating. Ten percent counts.\nIt also covers surviving spouses getting DIC, service members with a pre-discharge rating before closing, and active-duty Purple Heart recipients.\nHow do you know? Your Certificate of Eligibility shows your funding fee status. If it's wrong, fix it before closing, not after.\nSend this to a veteran who's about to buy."
+            },
+            {
+              "label": "On-screen text",
+              "kind": "text",
+              "text": "- 0s \"10% RATING = $0 FUNDING FEE?\"\n  - 12s \"Funding fee = % of your loan\"\n  - 22s \"VA compensation at ANY rating → exempt\"\n  - 40s \"Check your COE\"\n  - 52s \"Send to a veteran\""
+            },
+            {
+              "label": "Shot list",
+              "kind": "text",
+              "text": "1. Medium shot\n  2. Close-up for the \"Ten percent counts\" line\n  3. Screen-record B-roll of the VA.gov funding fee page header (no personal data)"
+            },
+            {
+              "label": "Cover",
+              "kind": "text",
+              "text": "\"10% RATING? $0 FEE.\" in red/white, tilted"
+            },
+            {
+              "label": "Caption",
+              "kind": "text",
+              "text": "The VA funding fee exemption has no minimum disability rating. If you receive VA compensation for a service-connected disability, you're exempt. Surviving spouses receiving DIC and some active-duty members qualify too. Check your Certificate of Eligibility before you close. Source: VA.gov funding fee page (updated Dec 7, 2026)."
+            },
+            {
+              "label": "Hashtags",
+              "kind": "text",
+              "text": "#VALoan #VeteranHomebuyer #PennsylvaniaVeterans #PoconoRealEstate #MilitaryFamilies"
+            },
+            {
+              "label": "Alt text",
+              "kind": "text",
+              "text": "\"Alexa explains that veterans receiving VA disability compensation at any rating are exempt from the VA funding fee.\""
+            },
+            {
+              "label": "Keywords",
+              "kind": "text",
+              "text": "VA funding fee exemption, 10 percent disability, VA loan Pennsylvania"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "share"
+            },
+            {
+              "label": "Sources",
+              "kind": "text",
+              "text": "VA.gov funding fee page (Dec 7, 2026); VA News (Jun 11, 2026)"
+            },
+            {
+              "label": "Production",
+              "kind": "text",
+              "text": "Session A"
+            },
+            {
+              "label": "YouTube Short note",
+              "kind": "text",
+              "text": "Upload the same cut. Title: \"VA funding fee exemption: does a 10% rating count? #shorts\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thu",
+      "day": "Thu",
+      "date": "Dec 17",
+      "sub": "Ledger Civic Watch December · Insider · DR Ep 2 at 4 PM · Jackson PC 6 PM",
+      "tasks": [
+        {
+          "t": "W51-02/05: Ledger lead, Civic Watch December edition",
+          "tag": "RE",
+          "when": "7:00 AM · Pocono Ledger",
+          "acct": "realtor",
+          "platforms": [
+            "insider"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Held"
+            },
+            {
+              "label": "Section",
+              "kind": "text",
+              "text": "Civic Watch (monthly edition)"
+            },
+            {
+              "label": "Publish",
+              "kind": "text",
+              "text": "Thu Dec 17, morning, web-only. Tags: \"Pocono Ledger\", \"Civic Watch\"."
+            },
+            {
+              "label": "Hold note",
+              "kind": "text",
+              "text": "HELD (one section). Section 2 (County budget) must be updated from the Dec 16 recording before publishing. Edit instructions are inside that section. Every other section is final."
+            },
+            {
+              "label": "Headline",
+              "kind": "text",
+              "text": "Your Reassessment Letter Is Coming. Here's What Else Monroe County Decided This Month."
+            },
+            {
+              "label": "Dek",
+              "kind": "text",
+              "text": "Tentative values arrive around January, the county set its 2027 budget, Jackson adopts its own on Dec 30, and a statewide rent rebate deadline lands Dec 31."
+            },
+            {
+              "label": "SEO title",
+              "kind": "text",
+              "text": "Monroe County Civic Watch, December 2026 | Pocono Ledger"
+            },
+            {
+              "label": "Meta description",
+              "kind": "text",
+              "text": "Monroe County reassessment letters arrive around January 2027. Plus the county's 2027 budget, Jackson Township's Dec 30 vote and the Dec 31 PTRR deadline."
+            },
+            {
+              "label": "Story",
+              "kind": "text",
+              "text": "Updated Dec 17, 2026\n\nDecember is usually a quiet month at the municipal building. Not this year. Every property owner in Monroe County is about to get a letter that will shape tax bills starting in 2028. Here is what's decided, what's proposed and what's next.\n\n1. Reassessment: the letter is on its way\n\nStatus: in progress. New values take effect for the 2028 tax year.\n\nMonroe County hired Tyler Technologies to revalue every property in the county. It's the first countywide reassessment since 2020, and the county says the project wraps up by 2028.\n\nTyler's published FAQ says a tentative value letter will be mailed to all owners around January 2027. Informal review meetings with Tyler run January through May 2027, by appointment. The letter itself explains how to book one.\n\nTwo things people get wrong about this letter:\n\n- It is not a tax bill. Pennsylvania law requires the county and every municipality to reset their tax rates after a reassessment, so they collect roughly the same total revenue as the year before. After that reset, each board can vote separately to raise up to 10% more. School districts follow their own anti-windfall rule. Your bill changes based on how your value moves compared with everyone else's, not because the number on the letter went up.\n- It is not your market value for a sale. It's a mass-appraisal estimate built from data about your property. Your price when you sell comes from recent comparable sales.\n\nWhat it means for your house: when the letter arrives, check the property details first: bedrooms, bathrooms, square footage, lot size, and finished or unfinished basement. Errors in the data are the easiest thing to fix at an informal review. Note the deadline printed on your letter. That date controls, not anything you read online.\n\nSources: Tyler Technologies: Monroe County reassessment (https://empower.tylertech.com/Monroe-County-PA.html) · Monroe County reassessment announcement (https://www.monroecountypa.gov/getmedia/f4033576-58de-4819-a963-922516fc2be5/20250725_CountyReassessment.pdf) · 53 Pa.C.S. §8823 (https://law.justia.com/codes/pennsylvania/2016/title-53/chapter-88/section-8823/). The commissioners also held a reassessment update special meeting on Dec 7 (agenda (https://www.monroecountypa.gov/getmedia/d2494113-d667-4a9a-b856-b6a216338c40/20261207_ReAssessment-Agenda.pdf)).\n\n2. County budget for 2027\n\nHELD: edit before publishing. Watch the Dec 16 special meeting recording (county video playlist (https://youtube.com/playlist?list=PLsiy61WCmVS-EdC9aEoncUV3AfUCm9152)) and confirm three things:\n1. Did it pass, and by what vote?\n2. Did the total change from $161,148,947?\n3. Did the 5.4773 county mills and 0.185914 library mills change?\n\nIf adopted unchanged, use the text below as written and replace the status line with: Status: adopted Dec 16, 2026, [vote count].\nIf anything changed, send me the new figures and I'll rewrite this section.\n\nStatus: [see HELD note]\n\nThe commissioners proposed a 2027 budget of $161,148,947. It keeps the county tax rate at 5.4773 mills: 4.9168 for general purposes and 0.5605 for debt service. A separate library tax is 0.185914 mills.\n\nWhat it means for your house: a mill is $1 of tax per $1,000 of assessed value. On a home assessed at $200,000, the county portion is $1,095.46 a year, the same as 2026 if the rate holds. The library tax adds $37.18. That's only one of three bills. Your township and your school district set their own rates.\n\nSource: Nov 25, 2026 special meeting minutes (https://www.monroecountypa.gov/getmedia/6930d4c2-4e0b-4127-8296-61e0e17cf41d/20261125_SpecialCommissionersMeetingMinutes.pdf)\n\n3. Jackson Township: budget vote Dec 30\n\nStatus: proposed. Adoption is scheduled.\n\nJackson's supervisors presented a proposed 2027 budget on Dec 3. Final adoption is set for a special meeting Wednesday, Dec 30, at 4:00 PM at the municipal building, 2162 Route 715. We haven't seen the budget document yet, so we're not reporting a millage figure. Residents can ask the township office to see the proposed budget before the vote.\n\nThe Planning Commission meets Thursday, Dec 17, at 6:00 PM. Its November meeting was cancelled. Agendas post about 24 hours ahead on the township's agendas page.\n\nA note on coverage: we haven't reviewed Jackson's Dec 10 business meeting. We'll report on it once the minutes are available.\n\nSources: Jackson Township (https://jacksontwp-pa.gov/) · Agendas and minutes (https://jacksontwp-pa.gov/agendasandminutes)\n\n4. Rent and property tax rebate: deadline Dec 31\n\nStatus: in effect.\n\nPennsylvania's Property Tax/Rent Rebate program covers taxes or rent paid in 2025, and applications close Dec 31, 2026. It's open to residents 65 and older, widows and widowers 50 and older, and people with disabilities 18 and older, with household income of $48,110 or less. Standard rebates run from $380 to $1,000. Apply at pa.gov/ptrr or call 1-888-222-9190.\n\n5. Harrisburg: the \"Golden Girls\" bill is dead, for now\n\nStatus: died at session end. Reintroduction announced.\n\nHB 2109 would have limited how strictly municipalities can cap the number of unrelated people sharing a home. It passed the House 123–78 in June but never left a Senate committee before the session ended Nov 30. Sponsors say they'll bring it back in the 2027–28 session. Until a new bill passes, local occupancy rules stand as written.\n\nSources: HousingWire (https://www.housingwire.com/articles/golden-girls-bill-pennsylvania-2027/) (secondary; we'll link the official record when the new bill is filed)\n\nSame name, different county. If you saw a headline about Monroe County cutting its tax rate to a record low, that's Monroe County, New York. Ours votes on its own budget.\n\nGet Civic Watch in your inbox every Thursday: The Pocono Insider (https://poconoinsider.beehiiv.com).\n\nCorrections: if we got something wrong, reply to any Insider email and we'll fix it with a dated note.\n\nFooter (equal size):\n\nAlexa Sanchez, Realtor® | PA License #RS326383 | (570) 688-8147  \nSmart Way America Realty | (570) 371-5173  \nThe Pocono Insider and the Pocono Ledger are published by Alexa Sanchez, a licensed Pennsylvania Realtor with Smart Way America Realty."
+            },
+            {
+              "label": "Internal links",
+              "kind": "text",
+              "text": "alexa.realtor reassessment guide (W51-03); alexa.realtor 90-day seller checklist (W51-26B)"
+            },
+            {
+              "label": "Photo direction",
+              "kind": "text",
+              "text": "a real photo of the Monroe County Administrative Center or the Jackson municipal building, taken by Alexa, in daylight. No stock photos."
+            },
+            {
+              "label": "Footer check",
+              "kind": "text",
+              "text": "standard footer present, with equal sizing."
+            }
+          ]
+        },
+        {
+          "t": "Pocono Insider email: Skytop Lodge + Civic Watch links",
+          "tag": "RE",
+          "when": "7:30 AM · Pocono Insider email",
+          "acct": "realtor",
+          "platforms": [
+            "insider"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Subject",
+              "kind": "text",
+              "text": "The lodge Philly families have escaped to since 1928"
+            },
+            {
+              "label": "Preview text",
+              "kind": "text",
+              "text": "Plus: your reassessment letter, a Dec 31 rebate deadline and Jackson's budget vote.\n\nGood morning, neighbors.\n\nThis week's Landmark: Skytop Lodge\nUp past Canadensis in Barrett Township, there's a stone lodge that's been doing \"Poconos weekend\" since before the phrase existed. Skytop Lodge opened June 16, 1928, on 5,500 acres around a 75-acre lake. Families from Philadelphia and the Main Line came up for the season, and plenty still make the two-hour drive. This month the lobby gets a life-size gingerbread house, and Santa visits are on the calendar, so check Skytop's site for dates before you go. Ask about the historian-led history tours too. The grounds were shaped in part by the Olmsted Brothers, the same firm behind some of the country's best-known parks.\n\nFrom the Ledger this week"
+            },
+            {
+              "label": "Civic Watch, December",
+              "kind": "text",
+              "text": "your reassessment letter arrives around January. Here's what it is, and what it isn't. [Read it →]\n- Jackson's 2027 budget goes to a vote Dec 30 at 4 PM.\n\nOne deadline worth a phone call to your parents\nThe state's Property Tax/Rent Rebate closes Dec 31. If someone you love is 65 or older (or a widow or widower 50 and older, or living with a disability) with household income of $48,110 or less, they may get up to $1,000 back on 2025 property taxes or rent. pa.gov/ptrr.\n\nCivic Watch in one line\nJackson's Planning Commission meets tonight, Thursday, at 6 PM. Agenda on the township site.\n\nKnow a spot that deserves a Landmark feature? Hit reply. I read every one.\n\n— Alexa\n\nFooter (equal size):\n\nAlexa Sanchez, Realtor® | PA License #RS326383 | (570) 688-8147  \nSmart Way America Realty | (570) 371-5173  \nThe Pocono Insider and the Pocono Ledger are published by Alexa Sanchez, a licensed Pennsylvania Realtor with Smart Way America Realty."
+            },
+            {
+              "label": "Footer check",
+              "kind": "text",
+              "text": "standard footer present, equal sizing."
+            },
+            {
+              "label": "Send",
+              "kind": "text",
+              "text": "Thu Dec 17, email + web."
+            },
+            {
+              "label": "Pre-send check",
+              "kind": "text",
+              "text": "if the county budget section of the Ledger story is still HELD at send time, the Ledger link still works. That story publishes without the budget section only if you approve that; otherwise hold the link line and send the rest."
+            }
+          ]
+        },
+        {
+          "t": "Tracker check: STR Rules by Township (Jackson row)",
+          "tag": "RE",
+          "when": "Anytime · Pocono Ledger tracker",
+          "acct": "realtor",
+          "platforms": [
+            "insider"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Brief",
+              "kind": "text",
+              "text": "- Check the Jackson row against Ordinance 2026-100 (adopted Oct 1, 2026). It should read:\n  - Permit required for rentals under 30 consecutive days, owner present or not\n  - Initial fee $1,000; renewal $750; renewal inspection $100 where required; one-year term\n  - Completeness notice within 15 business days; decision within 30 days after the application is complete and the inspection is done\n  - Rentals lawfully established on or before Jan 27, 2023 may continue as nonconforming if registered with the Zoning Officer\n  - Zoning (Chapter 27) controls whether STRs are allowed in a given district\n  - Source: jacksontwp-pa.gov/shorttermrentals"
+            },
+            {
+              "label": "If the row already matches",
+              "kind": "text",
+              "text": "no edit. Leave the existing \"Updated\" date."
+            },
+            {
+              "label": "If it doesn't match",
+              "kind": "text",
+              "text": "replace the row and set \"Updated: Dec 17, 2026.\"\n- Do not add the Coolbaugh, Middle Smithfield or Tobyhanna \"new owner must reapply\" claims. They come from a vendor site. Read each ordinance first."
+            }
+          ]
+        },
+        {
+          "t": "W51-30: City buyers, your inspector may skip the well and septic",
+          "tag": "RE",
+          "when": "9:00 AM · Facebook Business Page",
+          "acct": "realtor",
+          "platforms": [
+            "fbbiz"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Argument",
+              "kind": "text",
+              "text": "City buyers assume the home inspection covers everything. Wells and septic usually need their own inspections."
+            },
+            {
+              "label": "Copy",
+              "kind": "text",
+              "text": "> Moving up from Philly, Jersey or the Lehigh Valley? Here's the thing nobody tells city buyers until it's almost too late.\n  >\n  > A lot of Pocono homes run on a private well and a septic system. Your standard home inspection may not cover either one in any real depth.\n  >\n  > • Septic: ask for a separate inspection by a qualified septic inspector, plus the seller's pumping records. A failing system is one of the most expensive surprises you can find.\n  > • Well: order a water test. Ask what it covers, because tests vary. Also ask about flow, meaning how much water the well actually delivers.\n  > • Timing: build these into your inspection period so results come back before your deadlines.\n  >\n  > It's not scary, it's just different. Know what you're buying."
+            },
+            {
+              "label": "Visual",
+              "kind": "text",
+              "text": "your own photo of a rural Pocono driveway or backyard in winter"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "none"
+            },
+            {
+              "label": "Source",
+              "kind": "text",
+              "text": "evergreen"
+            }
+          ]
+        },
+        {
+          "t": "W51-34: Zero down still isn't zero cash (K-FIT)",
+          "tag": "RE",
+          "when": "12:00 PM · TikTok",
+          "acct": "realtor",
+          "platforms": [
+            "tiktok"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Argument",
+              "kind": "text",
+              "text": "Zero down still leaves closing costs. PHFA's K-FIT can pair with a VA loan through a PHFA lender."
+            },
+            {
+              "label": "Search intent",
+              "kind": "text",
+              "text": "\"VA loan closing cost assistance Pennsylvania\""
+            },
+            {
+              "label": "Hook",
+              "kind": "text",
+              "text": "\"Zero down on a VA loan still isn't zero cash.\""
+            },
+            {
+              "label": "Script (≈29 sec)",
+              "kind": "text",
+              "text": "> Zero down on a VA loan still isn't zero cash. Closing costs are real.\n  > Pennsylvania has K-FIT. It's 5% of the price or appraised value, whichever's lower. On a three-hundred-thousand-dollar home, that's up to fifteen thousand.\n  > On VA loans, PHFA has limited it to closing costs. It's a second mortgage, forgiven 10% a year over ten years.\n  > Your lender has to offer it. DM me PAYMENT and I'll run the numbers."
+            },
+            {
+              "label": "Duration",
+              "kind": "text",
+              "text": "29 sec"
+            },
+            {
+              "label": "On-screen text",
+              "kind": "text",
+              "text": "\"ZERO DOWN ≠ ZERO CASH\" · \"K-FIT = 5%\" · \"$300K → up to $15K\" · \"VA: closing costs\" · \"Forgiven 10%/yr × 10 yrs\" · \"DM PAYMENT\""
+            },
+            {
+              "label": "Visual",
+              "kind": "text",
+              "text": "talking head; a calculator close-up showing 300,000 × 0.05"
+            },
+            {
+              "label": "Caption",
+              "kind": "text",
+              "text": "PHFA's K-FIT provides 5% of the lesser of price or appraised value as a forgivable second mortgage (10% forgiven per year over 10 years). PHFA has limited VA borrowers to using it for closing costs, and the lender must offer it. Example: a $300K price works out to up to $15K. Confirm current terms with a PHFA lender. DM PAYMENT. #VALoan #PennsylvaniaVeterans #PHFA #FirstTimeHomeBuyer #PoconoRealEstate"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "DM PAYMENT"
+            },
+            {
+              "label": "Sources",
+              "kind": "text",
+              "text": "PHFA K-FIT and Keystone Flex pages; VA restriction per PHFA (2021; lender to confirm)"
+            }
+          ]
+        },
+        {
+          "t": "W51-38: My Road to the DR, Ep 2: your birth certificate won't work",
+          "tag": "RE",
+          "when": "4:00 PM · Instagram Reel + YouTube Short",
+          "acct": "realtor",
+          "platforms": [
+            "ig",
+            "youtube"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Working title",
+              "kind": "text",
+              "text": "The DR won't take the birth certificate in your drawer"
+            },
+            {
+              "label": "Core argument",
+              "kind": "text",
+              "text": "The short-form birth certificate most Americans have won't work. You need a long-form copy with an apostille from your birth state, then a Spanish translation, in that order."
+            },
+            {
+              "label": "Audience",
+              "kind": "text",
+              "text": "US-based Dominican diaspora"
+            },
+            {
+              "label": "Format",
+              "kind": "text",
+              "text": "talking head, labeled \"What I'm preparing\" (the step isn't done yet) · Duration: 75–90 sec"
+            },
+            {
+              "label": "Hook",
+              "kind": "text",
+              "text": "\"That birth certificate in your drawer? The Dominican Republic won't take it.\""
+            },
+            {
+              "label": "Real number",
+              "kind": "text",
+              "text": "the same official fees, itemized. This episode is framed as preparation. Never say you filed."
+            },
+            {
+              "label": "Script",
+              "kind": "text",
+              "text": "That birth certificate in your drawer? The Dominican Republic won't take it.\nI haven't filed yet. This is what I'm preparing, so you don't make the mistakes I almost did.\nMost of us have the short version. Name, date, place. The DR wants the long form. The full record, with your parents' names on it. Because the whole point is proving your parent is Dominican.\nThen it needs an apostille. That's the stamp that makes a US document count overseas, and it comes from the state where you were born. Not from Pennsylvania if you were born in New York.\nFor New York City, it's three stops: the city's long-form copy with a letter of exemplification, fifteen dollars. The County Clerk authenticates it, three dollars. The state Department of State adds the apostille, ten dollars.\nAnd then it gets translated into Spanish. After the apostille, not before, because the apostille gets translated too.\nGet the order wrong and you're starting over.\nNext episode, I'll show you what happens once that file goes in.\nFollow so you don't miss it."
+            },
+            {
+              "label": "On-screen text",
+              "kind": "text",
+              "text": "- 0s \"YOUR BIRTH CERTIFICATE WON'T WORK\"\n  - 6s \"WHAT I'M PREPARING (not filed yet)\"\n  - 18s \"SHORT FORM ✗ · LONG FORM ✓\"\n  - 35s \"APOSTILLE = from your BIRTH state\"\n  - 48s \"NYC: $15 + $3 + $10\"\n  - 62s \"ORDER: long form → apostille → translation\""
+            },
+            {
+              "label": "Shot list",
+              "kind": "text",
+              "text": "1. Medium shot\n  2. Hold up two blank sheets labeled \"SHORT\" and \"LONG\"\n  3. Index cards showing the three stops with prices\n  4. An arrow sequence card for the order"
+            },
+            {
+              "label": "Cover",
+              "kind": "text",
+              "text": "\"YOUR BIRTH CERTIFICATE WON'T WORK\" in neon green, tilted. Nothing has been rejected yet, so don't imply it."
+            },
+            {
+              "label": "Caption",
+              "kind": "text",
+              "text": "Episode 2 of My Road to the DR, and the step I'm preparing now. For transcription, the DR asks for your long-form birth certificate with an apostille from your birth state, then a Spanish translation. NYC official fees: $15 long form with letter of exemplification, $3 County Clerk, $10 NYS Department of State. Confirm requirements with your Dominican consulate before you order anything."
+            },
+            {
+              "label": "Hashtags",
+              "kind": "text",
+              "text": "#DominicanCitizenship #Apostille #MyRoadToTheDR #DominicanAmerican #DominicanRepublic"
+            },
+            {
+              "label": "Alt text",
+              "kind": "text",
+              "text": "\"Alexa compares short-form and long-form birth certificate labels and lists apostille fees for New York City.\""
+            },
+            {
+              "label": "Keywords",
+              "kind": "text",
+              "text": "Dominican birth transcription, apostille birth certificate, long form birth certificate DR"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "follow"
+            },
+            {
+              "label": "Sources",
+              "kind": "text",
+              "text": "nyc.gov birth records apostille steps; dos.ny.gov ($10); NY County Clerk ($3); DR transcription requirements (long form + apostille + translation). PARTIAL: confirm with the consulate."
+            },
+            {
+              "label": "Production",
+              "kind": "text",
+              "text": "Session B. Same NYC-birthplace confirmation as Episode 1."
+            },
+            {
+              "label": "YouTube Short note",
+              "kind": "text",
+              "text": "Upload the same cut. Title: \"Why the DR won't take your US birth certificate (Ep 2) #shorts\""
+            }
+          ]
+        },
+        {
+          "t": "W51-07: That record-low tax headline isn't our county",
+          "tag": "RE",
+          "when": "7:30 PM · Threads",
+          "acct": "realtor",
+          "platforms": [
+            "threads"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Post",
+              "kind": "text",
+              "text": "Seen the \"Monroe County cuts tax rate to record low\" headline going around? That's Monroe County, New York. Rochester. Ours is a different Monroe County, and it votes on its own budget. Same name, very different tax bill."
+            },
+            {
+              "label": "Audience",
+              "kind": "text",
+              "text": "homeowners · Takeaway: check the state before you share · Verification: confirmed (13WHAM, Dec 8)"
+            }
+          ]
+        },
+        {
+          "t": "W51-09: Civic Watch brief, Jackson Planning Commission (conditional)",
+          "tag": "RE",
+          "when": "After the 6 PM meeting · Pocono Ledger",
+          "acct": "realtor",
+          "platforms": [
+            "insider"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Held"
+            },
+            {
+              "label": "Brief",
+              "kind": "text",
+              "text": "HELD. Check the township agendas page Wed Dec 16 after 6 PM."
+            },
+            {
+              "label": "If the agenda has a subdivision, land development or zoning item",
+              "kind": "text",
+              "text": "send me the agenda and I'll write a 150–300 word brief after the meeting."
+            },
+            {
+              "label": "If it's routine",
+              "kind": "text",
+              "text": "skip the brief and log it as SKIPPED."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fri",
+      "day": "Fri",
+      "date": "Dec 18",
+      "sub": "Revenue vs profit reel · Skytop Landmark · STR permit LinkedIn · Civic roundup",
+      "tasks": [
+        {
+          "t": "W51-23: An STR permit is not an asset you can underwrite",
+          "tag": "RE",
+          "when": "8:30 AM · LinkedIn",
+          "acct": "realtor",
+          "platforms": [
+            "linkedin"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Post",
+              "kind": "text",
+              "text": "> An STR permit is not an asset you can underwrite.\n  >\n  > Pocono deals still get marketed as \"income-producing\" as if the township permit comes with the keys. Check before you count on it.\n  >\n  > Jackson Township rewrote its short-term rental ordinance on Oct 1 (Ord. 2026-100). Permits run one year, with a $1,000 initial fee and $750 renewals. Whether an STR is even allowed in a given zone is a separate zoning question. Some other townships reportedly require a new owner to apply fresh. I'm verifying each ordinance before I'd repeat that as fact.\n  >\n  > For buyers, lenders and agents, the diligence list is short:\n  > • Ask the township in writing whether the permit transfers\n  > • Get the current permit, inspection history and any grandfathering registration\n  > • Read the HOA covenants, which can be stricter than the township\n  > • Underwrite the property on what the next owner can legally do\n  >\n  > The permit is paperwork. The zoning is the asset."
+            },
+            {
+              "label": "Key takeaway",
+              "kind": "text",
+              "text": "verify the permit in writing; underwrite on zoning"
+            },
+            {
+              "label": "Sources",
+              "kind": "text",
+              "text": "jacksontwp-pa.gov/shorttermrentals (confirmed); vendor claims flagged as unverified"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "none"
+            }
+          ]
+        },
+        {
+          "t": "W51-29: Listing in spring? Protect the house this winter",
+          "tag": "RE",
+          "when": "9:00 AM · Facebook Business Page",
+          "acct": "realtor",
+          "platforms": [
+            "fbbiz"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Argument",
+              "kind": "text",
+              "text": "If you're listing in spring, winter damage is the repair you don't want to explain to a buyer."
+            },
+            {
+              "label": "Copy",
+              "kind": "text",
+              "text": "> Listing in the spring? Your house has one more winter to get through first.\n  >\n  > The damage I see most often in March listings started in January:\n  > • Frozen pipes in unused rooms, crawlspaces and second homes. Keep the heat on and cabinet doors open on outside walls.\n  > • Ice dams along the roofline, which push water under shingles and into ceilings\n  > • Septic access buried under plowed snow. Know where your tank lid is before you need it.\n  > • Second homes sitting empty. Have someone check in after every hard freeze.\n  >\n  > A water stain on a ceiling becomes a question in every buyer's mind. Prevent it now and you won't have to explain it in April."
+            },
+            {
+              "label": "Visual",
+              "kind": "text",
+              "text": "your own photo of a snowy Pocono roofline or icicles"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "none"
+            },
+            {
+              "label": "Source",
+              "kind": "text",
+              "text": "evergreen"
+            }
+          ]
+        },
+        {
+          "t": "W51-35: PA disabled veterans' property tax exemption basics",
           "tag": "RE",
           "when": "10:00 AM · Google Business Profile (weekly VA)",
           "acct": "realtor",
@@ -1415,47 +1862,37 @@ var WEEK = {
             {
               "label": "Post",
               "kind": "text",
-              "text": "Veterans buying a home in the Poconos: your VA funding fee exemption is decided by VA, not your lender.\n\nYou're generally exempt if you receive VA compensation for a service-connected disability, or are eligible for it but receive retirement or active-duty pay instead. Exemptions also cover surviving spouses receiving Dependency and Indemnity Compensation, service members with a pre-discharge disability rating, and active-duty Purple Heart recipients.\n\nYour lender confirms it from your Certificate of Eligibility or a VA benefits verification. Check your COE before you start shopping so there are no surprises at closing."
+              "text": "Pennsylvania disabled veterans: property tax exemption basics.\nPennsylvania's disabled veterans' real estate tax exemption isn't a general veteran discount. It requires wartime service, a 100% permanent and total rating (or certain other service-connected conditions), financial need, and the home as your principal dwelling. In Monroe County, applications go through the County Veterans Affairs office.\nAlexa Sanchez, Realtor® · PA License #RS326383 · Smart Way America Realty"
             },
             {
               "label": "Image",
               "kind": "text",
-              "text": "A real photo of an American flag on a Pocono porch, no house number."
+              "text": "your real photo of an American flag on a Pocono porch (no house number visible)"
             },
             {
-              "label": "Local search terms",
+              "label": "Question answered",
               "kind": "text",
-              "text": "VA loan Monroe County PA, VA funding fee exemption, veteran homebuyer Poconos"
+              "text": "\"Do PA veterans get a property tax exemption?\""
             },
             {
-              "label": "Homeowner question answered",
+              "label": "Link",
               "kind": "text",
-              "text": "\"Do I have to pay the VA funding fee?\""
-            },
-            {
-              "label": "CTA / link",
-              "kind": "text",
-              "text": "\"Learn more\" → VA's funding fee page on va.gov."
+              "text": "Learn more → pa.gov DMVA real estate tax exemption page"
             },
             {
               "label": "Verification",
               "kind": "text",
-              "text": "VA funding fee exemption list (VA page, updated Oct 5, 2026; report 04, confirmed). Check before posting: that the va.gov link opens to the funding fee page."
-            },
-            {
-              "label": "License and contact block (paste at end)",
-              "kind": "text",
-              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 107, East Stroudsburg, PA 18301 · alexa.realtor"
+              "text": "criteria confirmed (DMVA, 2025; Monroe County VA page)"
             }
           ]
         },
         {
-          "t": "W1207-S08: One form by March 1",
+          "t": "W51-41: Landmark, Skytop Lodge",
           "tag": "RE",
-          "when": "12:00 PM · TikTok",
+          "when": "11:00 AM · Pocono Local FB group",
           "acct": "realtor",
           "platforms": [
-            "tiktok"
+            "insider"
           ],
           "blocks": [
             {
@@ -1464,64 +1901,34 @@ var WEEK = {
               "text": "Copy complete"
             },
             {
-              "label": "Brief",
+              "label": "Post",
               "kind": "text",
-              "text": "Argument: New Monroe County owners can lower their school property tax with the homestead exclusion, but only if they file with the county by March 1. · Audience: New homeowners · Search intent: \"homestead exclusion Monroe County PA\" · Duration: 20–25 sec · Job: Grow (deadline piece)"
+              "text": "> This week's Pocono Landmark: Skytop Lodge ❄️\n  >\n  > Up past Canadensis in Barrett Township, Skytop Lodge has been welcoming guests since June 16, 1928. The stone lodge sits on about 5,500 acres at roughly 1,500 feet, with a 75-acre lake and around 30 miles of hiking trails. The grounds were shaped in part by the Olmsted Brothers landscape firm, and Skytop has been part of Historic Hotels of America since 2000.\n  >\n  > This time of year the lobby gets its life-size gingerbread house. Check Skytop's website for holiday event dates before you head up.\n  >\n  > Have you been? Drop your favorite Skytop memory or winter photo below. 👇\n  >\n  > Want a local find like this every Thursday? Get The Pocono Insider free: poconoinsider.beehiiv.com"
             },
             {
-              "label": "Spoken hook",
+              "label": "Photo direction",
               "kind": "text",
-              "text": "Bought a home in Monroe County this year and haven't filed this one form? You're paying more school tax than you have to. Deadline's March 1."
+              "text": "your own photo of the lodge exterior from a public area or the approach road, ideally with snow. Don't use their marketing photos."
             },
             {
-              "label": "Script",
+              "label": "Citable fact + source",
               "kind": "text",
-              "text": "Bought a home in Monroe County this year and haven't filed this one form? You're paying more school tax than you have to. Deadline's March 1.\n\nIt's the homestead exclusion. If it's your primary residence, you apply to the county assessment office.\n\nIt's not automatic. If you didn't file, you didn't get it.\n\nNot sure? Call the assessment office and ask."
+              "text": "opened June 16, 1928; Olmsted Brothers; Historic Hotels of America member since 2000 (historichotels.org)"
             },
             {
-              "label": "On-screen text",
+              "label": "Tagging",
               "kind": "text",
-              "text": "\"BOUGHT IN MONROE?\" → \"Homestead exclusion\" → \"Primary residence\" → \"Due MARCH 1\""
+              "text": "find and tag Skytop's official account only once you've confirmed the handle. It's unverified."
             },
             {
-              "label": "Visual direction",
+              "label": "Insider blurb",
               "kind": "text",
-              "text": "Hold a blank application form. Calendar B-roll circled on March 1."
-            },
-            {
-              "label": "Shot list",
-              "kind": "text",
-              "text": "(1) Face, hook. (2) Form close-up. (3) Calendar. (4) Face, close."
-            },
-            {
-              "label": "Editing and pacing",
-              "kind": "text",
-              "text": "Quick, with \"MARCH 1\" big and centered."
-            },
-            {
-              "label": "Caption",
-              "kind": "text",
-              "text": "New Monroe County homeowners: the homestead exclusion can lower your school property tax. Primary residence only, file with the county by March 1. #MonroeCountyPA #PropertyTax #NewHomeowner #PoconoMountains #HomesteadExclusion"
-            },
-            {
-              "label": "Spoken and on-screen keywords",
-              "kind": "text",
-              "text": "homestead exclusion, Monroe County, school property tax, March 1"
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "None (civic)."
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "Monroe County Assessment Office (report 02, confirmed)."
+              "text": "written separately in Section 2. No shared sentences."
             }
           ]
         },
         {
-          "t": "W1207-L08: Flood law, read the timeline",
+          "t": "W51-05: County budget result",
           "tag": "RE",
           "when": "12:30 PM · X",
           "acct": "realtor",
@@ -1532,142 +1939,27 @@ var WEEK = {
             {
               "label": "Status",
               "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Post (267 characters)",
-              "kind": "text",
-              "text": "PA's new flood disclosure law (HB 1704, now Act 74 of 2026) is real. But the expanded seller form isn't required until the Real Estate Commission updates it, by summer 2028. Sellers still have to disclose known flooding and flood zone status today. Read the timeline."
+              "text": "Held"
             },
             {
               "label": "Brief",
               "kind": "text",
-              "text": "Source: WHYY, Oct 27, 2026; Northeast Times, Oct 30, 2026 · Audience: PA agents and sellers · Takeaway: Signed isn't the same as in force on the form."
+              "text": "Waits on the Dec 16 vote result from the recording."
             },
             {
-              "label": "Swap note",
+              "label": "If adopted unchanged, post",
               "kind": "text",
-              "text": "This replaces the HB 2746 post (L06). HB 2746's status couldn't be verified, and HB 1257 already runs on Threads Saturday."
+              "text": "> Monroe County adopted its 2027 budget: $161.1M, county rate unchanged at 5.4773 mills. On a $200K assessment that's $1,095.46, same as 2026. Township and school bills are separate. Details in the Pocono Ledger."
+            },
+            {
+              "label": "If anything changed",
+              "kind": "text",
+              "text": "send me the figures."
             }
           ]
         },
         {
-          "t": "W1207-S07 (local): Pocono Airbnb Rules: Jackson vs. Pocono Township",
-          "tag": "RE",
-          "when": "5:00 PM · YouTube long-form (local)",
-          "acct": "realtor",
-          "platforms": [
-            "youtube"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete — Check before posting: re-confirm the Jackson and Pocono Township rules on the township sites."
-            },
-            {
-              "label": "Title",
-              "kind": "text",
-              "text": "Can You Airbnb a Poconos House? Jackson vs. Pocono Township Rules (2026)"
-            },
-            {
-              "label": "Thumbnail text",
-              "kind": "text",
-              "text": "\"SAME AREA. DIFFERENT RULES.\" in neon green, tilted, over your face, with a split map graphic you make yourself."
-            },
-            {
-              "label": "Playlist",
-              "kind": "text",
-              "text": "The Township File"
-            },
-            {
-              "label": "Description",
-              "kind": "text",
-              "text": "Short-term rental rules in the Poconos are set township by township, and two neighbors can have completely different answers. In this video I walk through two real examples in Monroe County: Jackson Township's 2026 ordinance, where the rental permit ends when the house sells, and Pocono Township, where transient rentals are allowed only in Commercial and Recreational zoning districts. If you're buying a house to rent, or selling one that's been rented, this is what to check first.\n\nChapters\n0:00 Why your neighbor's Airbnb tells you nothing\n0:45 Who makes the rules (hint: not the county)\n1:45 Jackson Township: Ordinance 2026-100\n4:30 Pocono Township: zoning decides\n6:00 Buying to rent: the 4 questions to ask before you offer\n7:45 Selling a rental: price it as a home\n9:00 How to check your own township\n\nRules change. Always confirm with your township before you buy or list. Alexa Sanchez, REALTOR®, PA License #RS326383, Smart Way America Realty. alexa.realtor\n\nKeywords: Poconos Airbnb rules, Jackson Township short term rental, Pocono Township short term rental, Monroe County PA STR, buying an Airbnb in the Poconos"
-            },
-            {
-              "label": "Talking-point outline",
-              "kind": "text",
-              "text": "1. Cold open (0:00). \"Two houses ten minutes apart in the Poconos can have completely different Airbnb rules. One can be rented. One can't. And the listing won't tell you which.\"\n2. Who decides (0:45). Each township writes its own short-term rental rules. Some communities and POAs add their own on top. The county publishes a model ordinance, but townships adopt their own. STR legality is a parcel-level question.\n3. Jackson Township (1:45). Ordinance 2026-100, adopted Oct 1, 2026.\n   - A permit is required for any rental under 30 days.\n   - Prohibited in the R-1 district unless the zoning chapter allows it.\n   - Rentals lawfully running on or before Jan 27, 2023 may continue as nonconforming uses.\n   - The permit ends at sale. The buyer applies as a new applicant.\n   - A lapsed or revoked nonconforming permit can't be reinstated.\n   - Renew at least 30 days before expiration.\n   - Advertising without a permit is itself a violation.\n4. Pocono Township (4:30). Transient rentals are permitted only in the Commercial and Recreational zoning districts. A residentially zoned parcel can be ineligible, whatever the neighbors do.\n5. Buying to rent (6:00). Four questions before you offer: (1) What district is the parcel in? (2) Is a short-term rental allowed there? (3) Will I qualify for my own permit? (4) Do the POA rules allow it? Get the answers in writing from the township.\n6. Selling a rental (7:45). Price it as a home. Treat rental history as documented upside, not a promise. Get a written zoning determination, pull permits and insurance records, and keep income projections out of marketing until permit status is confirmed. Have an attorney review disclosure wording.\n7. Check your own township (9:00). The township website, the zoning map, then a call to the zoning office. Ask for it in writing.\n8. Close. \"If you're selling a Pocono home that's been rented, DM me VALUE and I'll price it as a home and show you what the rental history is worth.\""
-            },
-            {
-              "label": "B-roll",
-              "kind": "text",
-              "text": "screen recordings of the Jackson Township STR page and the Pocono Township zoning map; generic Pocono streets with no house numbers; a township building exterior; your hand marking two locations on a printed map."
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "DM VALUE (sellers). Subscribe for The Township File."
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "Jackson Township Ordinance 2026-100 (township STR page); Pocono Township STR zoning (Fact-Check Ledger, Sept 20); Monroe County STR model ordinance (county planning page). Check before posting: re-confirm both township rules on the township sites; add Pocono Township's ordinance section number if you have it."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sat",
-      "day": "Sat",
-      "date": "Dec 12",
-      "sub": "Veterans reel · Ledger 3 (flood) · YT DR · HB 1257 Threads",
-      "tasks": [
-        {
-          "t": "Ledger — Pennsylvania's New Flood Disclosure Law: What Pocono Sellers Need to Know",
-          "tag": "RE",
-          "when": "7:00 AM · Pocono Ledger (blog)",
-          "acct": "realtor",
-          "platforms": [
-            "blog"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Details",
-              "kind": "text",
-              "text": "Primary keyword: Pennsylvania flood disclosure law sellers\nSecondary and local keywords: Act 74 of 2026; HB 1704 flood disclosure; Pennsylvania seller disclosure flood; selling a house in a flood zone Poconos\nSearch intent: Informational: sellers and agents want to know what changed and when\nSEO title (59): PA Flood Disclosure Law (Act 74): What Sellers Need to Know\nMeta description (150): PA's new flood disclosure law (HB 1704, Act 74 of 2026) expands what sellers must tell buyers. What changes, when, and what Pocono sellers can do now.\nURL slug: /pennsylvania-flood-disclosure-law-act-74-sellers\nPublication date: Sat, Dec 12, 2026\nFeatured image: Your own photo of a Pocono creek in winter\nAlt text: A creek in the Pocono Mountains in winter, Monroe County, Pennsylvania"
-            },
-            {
-              "label": "Full article",
-              "kind": "text",
-              "text": "H1: Pennsylvania's New Flood Disclosure Law: What Pocono Sellers Need to Know\n\nOpening answer\n\nPennsylvania's flood disclosure law (HB 1704, now Act 74 of 2026) expands what home sellers must tell buyers about flooding: past floods, FEMA flood zone, insurance requirements, government assistance and claims. Sellers must use the expanded disclosure once the State Real Estate Commission updates the form, by summer 2028.\n\nWhat does the new law require sellers to disclose?\n\nThe law adds flood-specific items to the seller's disclosure:\n\n- How many times the property has flooded, and approximately when\n- Whether the property is in a high- or moderate-risk FEMA flood zone\n- Whether the buyer will be required to buy flood insurance\n- Whether the seller received government assistance for flood damage\n- Whether the seller filed a flood insurance claim\n\nIt also directs consumers to the Pennsylvania Insurance Department's website for information on flood risk, mitigation and insurance.\n\nWhen do sellers have to comply?\n\nThe law passed the House 203–0 and the Senate 50–0 and was signed in October 2026. In practice, sellers will use the expanded questions once the State Real Estate Commission updates the official Seller's Property Disclosure Statement, a change it must make by summer 2028.\n\nSo it's real, it's law, and the expanded form isn't in your hands yet.\n\nWhat do sellers have to disclose today?\n\nPennsylvania sellers already have to disclose known material defects, and current law already covers flood zone status and past or present flooding problems to the best of the seller's knowledge. Most transactions also use the Pennsylvania Association of Realtors' disclosure form, which already asks seven flood-related questions.\n\nThe practical gap the new law closes is consistency. It puts the same flood information in front of every buyer, including in sales that don't use the PAR form.\n\nWhat should Pocono sellers do now?\n\nYou don't need to wait for 2028 to be ready. A buyer, their lender or their insurer will ask anyway.\n\n1. Check your address on FEMA's Flood Map Service Center and note the zone.\n2. Pull your insurance history: any flood policy, plus any flood claims you've filed.\n3. Find repair and assistance paperwork for any flooding, including dates and what was done.\n4. Write down what you know about water events (a basement that took water, a creek that came up) with approximate dates, so your disclosure is accurate.\n5. Ask a real estate attorney if you're unsure whether something counts.\n\nDoes this matter in Monroe County?\n\nYes, especially for homes near creeks and lakes. Many Pocono properties sit along waterways, and insurance requirements can change a buyer's monthly cost. Being upfront and organized helps the sale; surprises late in a transaction rarely do.\n\nFrequently asked questions\n\nIs Pennsylvania's flood disclosure law in effect? It's law. Sellers will use the expanded disclosure once the State Real Estate Commission updates the form, by summer 2028.\n\nDo I have to disclose past flooding now? Yes. Pennsylvania sellers already must disclose known material defects, including flooding problems and flood zone status, to the best of their knowledge.\n\nDo I have to disclose flood insurance claims? The new law adds claims history to the required disclosure. Many forms already ask about it today.\n\nHow do I find out if my home is in a flood zone? Search your address on FEMA's Flood Map Service Center (msc.fema.gov).\n\nWill this make my house harder to sell? Accurate, organized disclosure usually builds trust. Flood-zone homes still sell. Buyers need to know the insurance picture early.\n\nSelling near water in the Poconos?\n\nI'll help you get your flood paperwork organized before you list, and price your home with the insurance question in mind. Message me through alexa.realtor."
-            },
-            {
-              "label": "Suggested internal links",
-              "kind": "text",
-              "text": "Ledger 1 (Jackson Township STR); Ledger 2 (homestead exclusion); the FEMA flood map TikTok (L02)."
-            },
-            {
-              "label": "External source links",
-              "kind": "text",
-              "text": "- WHYY: Gov. Shapiro signs law requiring home sellers to disclose more about a home's flood risk (https://whyy.org/articles/pennsylvania-law-home-sellers-flood-risk-requirements/)\n- Northeast Times: New Pennsylvania law will make home sellers disclose flood history (https://northeasttimes.com/2026/10/30/pennsylvania-flood-disclosure-law-act-74-home-sellers/)\n- Pennsylvania Insurance Department announcement (https://www.pa.gov/agencies/insurance/newsroom/shapiro-signs-new-law-improved-homeowners-flood-loss-protections)\n- FEMA Flood Map Service Center: msc.fema.gov"
-            },
-            {
-              "label": "Author block",
-              "kind": "text",
-              "text": "Alexa Sanchez, REALTOR® · PA License #RS326383 · Smart Way America Realty · 528 Seven Bridges Rd, Suite 107, East Stroudsburg, PA 18301. General information, not legal advice."
-            },
-            {
-              "label": "Originality note",
-              "kind": "text",
-              "text": "Your earlier post confirmed the law was real. This article is the search-intent version: what changes, when, and what to do now. It shares no sentences with the FB post (Wed) or the X post (Fri)."
-            },
-            {
-              "label": "Verification",
-              "kind": "text",
-              "text": "WHYY (Oct 27, 2026; the five new disclosure items, compliance by summer 2028, PAR's seven flood questions); Northeast Times (Oct 30; Act 74, votes); PA Insurance Department. The statutory effective date of Dec 21 from report 05 is not stated in the article; only the form deadline is used."
-            }
-          ]
-        },
-        {
-          "t": "W1207-V02: PA disabled veterans may owe no property tax",
+          "t": "W51-21: Revenue is not profit",
           "tag": "RE",
           "when": "4:00 PM · Instagram Reel + YouTube Short",
           "acct": "realtor",
@@ -1682,81 +1974,96 @@ var WEEK = {
               "text": "Copy complete"
             },
             {
-              "label": "Brief",
+              "label": "Working title",
               "kind": "text",
-              "text": "Argument: Pennsylvania's Disabled Veterans Real Estate Tax Exemption can remove the property tax on a qualifying veteran's home, but it isn't automatic and has specific requirements. · Audience: PA veterans and families · Format: talking head, 50–60 sec · Job: Convert (weekly veterans video)"
+              "text": "Revenue is not profit"
             },
             {
-              "label": "Hook (0–2 sec)",
+              "label": "Core argument",
               "kind": "text",
-              "text": "If you're a 100% disabled veteran in Pennsylvania and you're paying property tax on your home, we need to talk."
+              "text": "A Pocono STR's gross bookings tell you almost nothing until you subtract operating costs and financing."
+            },
+            {
+              "label": "Audience",
+              "kind": "text",
+              "text": "first-time Pocono STR buyers, including NJ and NY investors buying remotely"
+            },
+            {
+              "label": "Format",
+              "kind": "text",
+              "text": "talking head plus a handwritten whiteboard tally · Duration: 60–75 sec"
+            },
+            {
+              "label": "Hook",
+              "kind": "text",
+              "text": "\"That Airbnb grossing $60,000 a year? It could still be losing money.\""
             },
             {
               "label": "Script",
               "kind": "text",
-              "text": "If you're a 100% disabled veteran in Pennsylvania and you're paying property tax on your home, we need to talk.\n\nPennsylvania has a Disabled Veterans Real Estate Tax Exemption. If you qualify, it can take the property tax on your home to zero.\n\nBut it's not automatic. Here's what Monroe County lists: an honorable discharge, wartime service, a 100% permanent and total service-connected disability, Pennsylvania residency, and you own the home yourself or with your spouse and live in it. There's also a financial need test, certified by the State Veterans' Commission.\n\nYou may have heard about a bill to loosen those rules. It didn't become law. Apply under today's rules.\n\nIf you're buying, this can change what you can afford. If you already own, it could change your next tax bill."
-            },
-            {
-              "label": "Shot list",
-              "kind": "text",
-              "text": "(1) Tight on your face for the hook. (2) Medium shot. (3) B-roll: a flag outside a home, a county building exterior. (4) Close for the last line."
+              "text": "That Airbnb grossing $60,000 a year? It could still be losing money.\nAnd yes, that $60K is a made-up example. Watch what happens to it.\nGross revenue is what guests paid. Not what you keep.\nTake out platform fees. Cleaning between every stay. A property manager if you live in Jersey. Electric, propane, internet, streaming. Snow removal. Hot tub service. Repairs, because guests are not gentle. Insurance that actually covers short-term rental use. Your township permit.\nThen your mortgage payment.\nWhat's left is the number that matters. Sometimes it's good. Sometimes it's negative and the seller just never did the math.\nBefore you offer on an \"income-producing\" Pocono home, ask for the actual expenses, not just the booking screenshots.\nFollow me for Pocono investor math that isn't on the listing."
             },
             {
               "label": "On-screen text",
               "kind": "text",
-              "text": "\"100% DISABLED? READ THIS.\" → \"Not automatic\" → \"Honorable · Wartime · 100% P&T · PA resident\" → \"Own + live there\" → \"Financial need test\" → \"Apply under TODAY's rules\""
+              "text": "- 0s \"$60K AIRBNB. STILL LOSING MONEY?\"\n  - 4s \"HYPOTHETICAL EXAMPLE\"\n  - 15s \"Revenue ≠ profit\"\n  - running list: \"fees · cleaning · management · utilities · snow · hot tub · repairs · insurance · permit · mortgage\"\n  - 55s \"Ask for EXPENSES, not screenshots\""
+            },
+            {
+              "label": "Shot list",
+              "kind": "text",
+              "text": "1. Medium shot\n  2. Whiteboard: \"$60,000\" written big, then cross through it line by line as each cost is named\n  3. Close-up on the final question mark"
             },
             {
               "label": "Cover",
               "kind": "text",
-              "text": "\"VETERANS: YOU MAY OWE $0\" in red and white over your face."
+              "text": "\"REVENUE IS NOT PROFIT\" in neon green, handwritten style"
             },
             {
               "label": "Caption",
               "kind": "text",
-              "text": "Pennsylvania veterans with a 100% permanent and total service-connected disability may qualify for a full property tax exemption on the home they live in. It isn't automatic. Monroe County lists honorable discharge, wartime service, PA residency, sole ownership or ownership with a spouse, and a financial need test certified by the State Veterans' Commission. A proposal to loosen those rules (HB 1257) passed the House but didn't become law, so apply under today's rules. Your county veterans affairs office can help you file.\n\nBuying a home and want to see what this means for your payment? DM me PAYMENT. Share this with a veteran you know."
+              "text": "Gross bookings are what guests paid, not what you keep. Before buying an existing Pocono Airbnb, ask for the actual operating expenses: cleaning, management, utilities, snow removal, repairs, insurance and permit fees. The $60K figure in this video is a hypothetical example."
             },
             {
               "label": "Hashtags",
               "kind": "text",
-              "text": "#VeteransPA #DisabledVeteran #VAHomeLoan #MonroeCountyPA #PoconoRealEstate"
+              "text": "#PoconoAirbnb #STRInvesting #ShortTermRental #PoconoRealEstate #RealEstateInvesting"
             },
             {
               "label": "Alt text",
               "kind": "text",
-              "text": "Alexa explaining Pennsylvania's disabled veterans property tax exemption requirements."
+              "text": "\"Alexa crosses out a $60,000 revenue figure on a whiteboard while listing short-term rental expenses.\""
             },
             {
               "label": "Keywords",
               "kind": "text",
-              "text": "PA disabled veteran property tax exemption, Monroe County veterans, 100% disabled veteran property tax Pennsylvania"
+              "text": "buying an Airbnb in the Poconos, STR expenses, vacation rental income"
             },
             {
               "label": "CTA",
               "kind": "text",
-              "text": "DM PAYMENT; share with a veteran."
+              "text": "follow"
             },
             {
               "label": "Sources",
               "kind": "text",
-              "text": "Monroe County exemption requirements (report 04); HB 1257 status (House passage Mar 24, 2026, then referred to Senate State Government; 2027–28 reintroduction memo)."
+              "text": "hypothetical, labeled on screen; no data claims"
             },
             {
               "label": "Production",
               "kind": "text",
-              "text": "Session A."
+              "text": "Session A. Bring a whiteboard and marker."
             },
             {
-              "label": "YouTube Short",
+              "label": "YouTube Short note",
               "kind": "text",
-              "text": "Same reel. Title: \"PA Disabled Veterans: You May Owe $0 in Property Tax.\""
+              "text": "Upload the same cut. Title: \"$60K Airbnb losing money? Revenue vs profit (Poconos) #shorts\""
             }
           ]
         },
         {
-          "t": "W1207-D05 (DR): Starting Dominican Citizenship From NYC",
+          "t": "W51-42: Civic Watch December roundup",
           "tag": "RE",
-          "when": "5:00 PM · YouTube long-form (DR)",
+          "when": "5:00 PM · YouTube long-form (local)",
           "acct": "realtor",
           "platforms": [
             "youtube"
@@ -1765,52 +2072,60 @@ var WEEK = {
             {
               "label": "Status",
               "kind": "text",
-              "text": "Copy complete — Check before posting: run report 03 Part 2 on the descent and residency wording. Moved from Sun Dec 13 to Sat Dec 12 so it stays inside this week."
+              "text": "Held"
+            },
+            {
+              "label": "Hold note",
+              "kind": "text",
+              "text": "HELD until you've watched the Dec 16 county recording. The budget segment depends on it. Everything else is final."
             },
             {
               "label": "Title",
               "kind": "text",
-              "text": "Getting Dominican Citizenship by Descent From NYC: Birth Certificate, Apostille, and What I Actually Paid"
+              "text": "Monroe County Reassessment Letters, the 2027 Budget & Jackson's Vote | Civic Watch, December 2026"
             },
             {
               "label": "Thumbnail text",
               "kind": "text",
-              "text": "\"I PAID $177.30 FOR A $23.30 DOCUMENT\" in red and white over your face holding the receipt."
+              "text": "\"YOUR LETTER IS COMING\""
             },
             {
               "label": "Playlist",
               "kind": "text",
-              "text": "My Road to the DR"
+              "text": "Civic Watch"
             },
             {
               "label": "Description",
               "kind": "text",
-              "text": "I'm moving to the Dominican Republic in about three years, and I'm documenting every real step. This is the long version of Episodes 1 and 2: why I'm going the nationality-by-descent route, and how I got the first document, my New York City birth certificate, including the $177.30 receipt and the official route that costs about $24.30. If you were born in NYC to a Dominican parent, this is where your file starts.\n\nChapters\n0:00 Why I'm moving, and what this series is\n1:30 Three doors: descent, residency, investment\n4:00 Step one: the long-form birth certificate\n5:30 My receipt: where $177.30 went\n7:00 The official NYC route\n8:30 Apostille: the Letter of Exemplification, County Clerk, Department of State\n10:30 What's next: transcripción\n\nThis is my personal experience, not legal advice. Confirm current requirements with the Dominican consulate. Alexa Sanchez, REALTOR®, PA License #RS326383, Smart Way America Realty. alexa.realtor\n\nKeywords: Dominican citizenship by descent, NYC birth certificate apostille, Letter of Exemplification, Dominican dual citizenship, My Road to the DR"
-            },
-            {
-              "label": "Talking-point outline",
-              "kind": "text",
-              "text": "1. Cold open (0:00). \"The government charged $23.30 for my birth certificate. I paid $177.30. This series is every real step of my move to the Dominican Republic, receipts included.\"\n2. Why (0:45). The move is about three years out. You're filming every step as it actually happens and showing the real numbers.\n3. Three doors (1:30). Descent: a child of a Dominican mother or father is Dominican; you prove it, you don't apply for it. Residency: a separate process for people without Dominican parents. Investment: an investment-based path. You're door one, born in New York to Dominican parents.\n4. Step one (4:00). The US birth certificate, long form, because that's the version you can apostille.\n5. The receipt (5:30). Online processing $125.00, qualifying review $12.00, New York State fee $23.30, shipping $17.00, total $177.30. The site was a private service, not the government. Call it a private service with high fees, not a scam.\n6. The official route (7:00). NYC births come from the NYC Health Department, whose only authorized online vendor is VitalChek: $15 per certificate plus a $9.30 processing fee, about $24.30. Checking the URL before paying would have saved about $153.\n7. Apostille (8:30). Order the long form with a Letter of Exemplification, take both to the New York County Clerk ($3), then to the NY Department of State for the apostille. Say you'll share your own apostille cost and timing in Episode 3.\n8. What's next (10:30). Transcripción: getting a US birth into the Dominican civil registry.\n9. Close. \"If you're a Dominican in Pennsylvania thinking about your own move, your plan probably starts with the house you own here. DM me BRIDGE.\""
+              "text": "> What changed in Monroe County this month and what it means for your house: reassessment tentative value letters (around January 2027), the county's 2027 budget, Jackson Township's Dec 30 budget vote, the Dec 31 PTRR deadline, and what happened to the \"Golden Girls\" bill. Sources linked in the Pocono Ledger, from The Pocono Insider: poconoinsider.beehiiv.com\n  >\n  > Chapters:\n  > 0:00 The letter everyone's getting\n  > 2:30 Why a higher value doesn't mean a higher bill\n  > 4:30 County budget vote\n  > 6:00 Jackson Township\n  > 7:00 Rebate deadline\n  > 7:45 Harrisburg\n  > 8:30 Same name, different county\n- Talking-point outline (different angle from the Ledger: walk through it like a neighbor at the kitchen table, with a $200K worked example on screen):\n  1. Cold open: \"If you own property in Monroe County, a letter is coming around January, and half of what you'll hear about it is wrong.\"\n  2. Reassessment: Tyler; Jan–May informal reviews; what to check on the letter.\n  3. Anti-windfall: revenue-neutral first, then up to 10% by separate vote; schools separate. Use an on-screen two-house example with relative values only, no invented assessments.\n  4. County budget: results from the recording (HELD), plus the $200K example ($1,095.46 county; $37.18 library) if the rates held.\n  5. Jackson: Dec 3 presentation, Dec 30 4 PM adoption, PC Dec 17; Dec 10 not yet covered.\n  6. PTRR: eligibility and the Dec 31 deadline.\n  7. HB 2109: dead; reintroduction announced.\n  8. Close: Monroe NY headline confusion; subscribe to the Insider."
             },
             {
               "label": "B-roll",
               "kind": "text",
-              "text": "the receipt overhead; the long-form certificate with details blurred; screen recordings of nyc.gov's birth certificate and apostille pages; a Bronx street; a DR flag or family photo you approve."
+              "text": "county administrative center exterior, Jackson municipal building exterior, a blank envelope"
             },
             {
               "label": "CTA",
               "kind": "text",
-              "text": "Subscribe for the series. DM BRIDGE (natural here because the move starts with the PA home)."
+              "text": "subscribe to The Pocono Insider (no sales CTA)"
             },
             {
               "label": "Sources",
               "kind": "text",
-              "text": "your receipt; nyc.gov (fees and apostille steps); NY Department of State; NYC 311 apostille article. Check before posting: report 03 Part 2 on the descent and residency wording. Your apostille cost goes in Episode 3, not here."
+              "text": "as in the Ledger story"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "sat",
+      "day": "Sat",
+      "date": "Dec 19",
+      "sub": "Paperwork-before-listing Threads",
+      "tasks": [
         {
-          "t": "W1207-V03: Don't wait on HB 1257",
+          "t": "W51-24b: The stuff that kills Pocono deals is paperwork",
           "tag": "RE",
           "when": "7:30 PM · Threads",
           "acct": "realtor",
@@ -1826,12 +2141,17 @@ var WEEK = {
             {
               "label": "Post",
               "kind": "text",
-              "text": "If you're a disabled veteran in Pennsylvania waiting on HB 1257 to make you eligible for the property tax exemption: it passed the state House in March but didn't pass the Senate before the session ended. A new version is being prepared, and as a constitutional amendment it still needs two legislative sessions and a statewide vote. If you qualify under today's rules, apply now."
+              "text": "Something I wish more sellers knew: the stuff that kills deals in the Poconos usually isn't the house. It's paperwork. A septic record nobody can find, an old permit never closed out, HOA documents that take weeks to arrive. Start gathering it before you list, not after you get an offer."
             },
             {
-              "label": "Brief",
+              "label": "Audience",
               "kind": "text",
-              "text": "Audience: PA veterans and families · Takeaway: A bill that passed one chamber isn't law. Apply under today's rules. · Verification: House passage Mar 24, 2026, then referred to Senate State Government Mar 30 (bill trackers); 2027–28 reintroduction memo dated Dec 3, 2026; the constitutional amendment process (two consecutive sessions plus a voter referendum). Confirmed."
+              "text": "sellers · Takeaway: paperwork before listing · Verification: opinion from experience"
+            },
+            {
+              "label": "Note",
+              "kind": "text",
+              "text": "this replaces the originally slated STR repeat, so TH-1 and TH-4 don't overlap"
             }
           ]
         }
@@ -1839,9 +2159,9 @@ var WEEK = {
     }
   ],
   "before": {
-    "verify": "<ul><li>IG D01 + YouTube D05: rerun report 03 Part 2 with Episodes 1–2 entered (descent and residency wording).</li><li>YouTube S07: re-confirm Jackson and Pocono Township STR rules on the township sites.</li><li>GBP S17: confirm the sewage permit office for any township you name.</li><li>FB L04: confirm Act 103's effective date.</li><li>FB V07: confirm the 0.5% VA assumption funding fee on VA.gov.</li><li>Mon morning: recheck Freddie Mac (7.21%, Dec 3) before FB M09 and X M06.</li></ul>",
-    "monitor": "<ul><li>Fed decision Dec 9 and Freddie Mac Dec 10.</li><li>PMAR November Monthly Indicators: the next market story.</li><li>HB 1257 reintroduction in the 2027–28 session.</li><li>Jackson and Pocono Township STR rules (amendments in progress countywide).</li><li>Real Estate Commission work on the Act 74 disclosure form.</li></ul>",
-    "awaiting": "<ul><li>FOMC statement → write X W1207-M07.</li><li>Apostille cost and timing → Episode 3.</li><li>Transcripción and cédula receipts → Episodes 3–5.</li><li>Fact-Check Ledger v9.3 (October baseline + September restatement) for upload.</li></ul>",
-    "notes": "<ul><li>Slate approved Dec 6 with 8 swaps; October PMAR figures were already reported, so no October market pieces this week.</li><li>X Fri runs the flood-law timeline (L08) in place of HB 2746 (status unverified).</li><li>YouTube D05 moved from Sun Dec 13 to Sat Dec 12.</li><li>Pocono Local group post is tagged \"insider\" (closest supported key).</li><li>FB Business Page held to 5 posts.</li></ul>"
+    "verify": "<ul><li>Dec 16 county budget recording: vote, total, county and library mills. This releases the Ledger budget section, X-3 and YT-2.</li><li>IG-4, IG-5, YT-1: confirm your birthplace (the fees assume NYC: $15 + $3 + $10).</li><li>TT-4: ask a PHFA lender to confirm K-FIT's current VA closing-cost limit and that funds are available.</li><li>Pocono Local post: confirm Skytop's official account and holiday event dates before tagging or naming dates.</li><li>Blogs: confirm get.realtor supports FAQ schema before adding it.</li></ul>",
+    "monitor": "<ul><li>Smithfield Gateway next conditional-use hearing date (Development Watch lead candidate for W52).</li><li>Tobyhanna overlay ordinance text (releases optional TikTok W51-15).</li><li>HB 2109 and HB 2083 reintroduction in the 2027–28 session.</li><li>PMAR November Monthly Indicators (inventory story, unverified this week).</li><li>Westfield Commons (municipality unknown).</li></ul>",
+    "awaiting": "<ul><li>Jackson Dec 10 minutes → Civic Watch brief.</li><li>Jackson PC Dec 17 agenda → brief W51-09 or skip.</li><li>Kit setup for the DR list → ROAD keyword goes live.</li><li>90-day seller checklist PDF (lead magnet) → link from the blog once built.</li><li>DR receipts (birth certificate order) → Episode 3.</li></ul>",
+    "notes": "<ul><li>Slate approved Dec 12; Search Pulse reels merged into TT-1, IG-3 and TT-4.</li><li>Blog swap: 90-day seller checklist + reassessment guide this week; VA + K-FIT article moves to Dec 20–26 so December keeps its VA slot.</li><li>TH-1 replaced the inventory post (PMAR unverified); TH-4 is a new argument.</li><li>DR reels use \"follow the series\" until the Kit list is live.</li><li>Pocono Local group post and Ledger items are tagged \"insider\" (closest supported key).</li><li>Every FB Business post uses a real photo (personal-page data: photos drove 84% of views).</li></ul>"
   }
 };
