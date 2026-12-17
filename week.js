@@ -572,7 +572,7 @@ var WEEK = {
       "id": "tue",
       "day": "Tue",
       "date": "Dec 15",
-      "sub": "DR Ep 1 at 4 PM · net proceeds · PTRR deadline",
+      "sub": "Net proceeds · PTRR deadline",
       "tasks": [
         {
           "t": "W51-27: What you'll actually walk away with",
@@ -682,175 +682,28 @@ var WEEK = {
           ]
         },
         {
-          "t": "W51-37: My Road to the DR, Ep 1: three doors, one is mine",
-          "tag": "RE",
-          "when": "4:00 PM · Instagram Reel + YouTube Short",
-          "acct": "realtor",
-          "platforms": [
-            "ig",
-            "youtube"
-          ],
+          "t": "DR Ep 1 reel: moved to Friday",
+          "tag": "status",
+          "when": "Moved",
+          "platforms": [],
           "blocks": [
             {
-              "label": "Status",
+              "label": "Brief",
               "kind": "text",
-              "text": "Held"
-            },
-            {
-              "label": "Hold note",
-              "kind": "text",
-              "text": "HELD. This version describes the paperwork as a first step still to come. The cédula is already done, so it needs a rewrite before it posts."
-            },
-            {
-              "label": "Working title",
-              "kind": "text",
-              "text": "Citizenship, residency, investment visa: not the same thing"
-            },
-            {
-              "label": "Core argument",
-              "kind": "text",
-              "text": "US-born kids of Dominicans often chase residency or \"investment citizenship\" when they may already have a claim by descent."
-            },
-            {
-              "label": "Audience",
-              "kind": "text",
-              "text": "US-based Dominican diaspora"
-            },
-            {
-              "label": "Format",
-              "kind": "text",
-              "text": "talking head, personal · Duration: 75–90 sec"
-            },
-            {
-              "label": "Hook",
-              "kind": "text",
-              "text": "\"If your mom or dad is Dominican, stop googling investment visas.\""
-            },
-            {
-              "label": "Real number",
-              "kind": "text",
-              "text": "$28 (NYC's long-form birth certificate $15 + County Clerk $3 + state apostille $10). CONFIRM you were born in NYC before filming. If you weren't, tell me your birth state and I'll swap the numbers."
-            },
-            {
-              "label": "Script",
-              "kind": "text",
-              "text": "If your mom or dad is Dominican, stop googling investment visas.\nI'm moving to the Dominican Republic in about three years. And I'm going to show you every step. The real costs, the real wait times, the mistakes.\nFirst thing I had to get straight: there are three different doors.\nResidency. That's permission to live there. You're still a foreigner.\nInvestment. Put serious money in, get residency, and maybe citizenship down the line. That's for people with no family tie.\nThen there's nationality by descent. If one of your parents is Dominican, you may already have the right to be Dominican. You're not applying to become one. You're registering what you already are.\nThat's my door.\nAnd step one isn't a lawyer or a flight. It's paperwork from right here. For me, born in New York City, the official fees to get my birth certificate ready are about twenty-eight dollars. Twenty-eight dollars stands between me and step one.\nI'm not a lawyer, and every family's file is different. But I'll show you mine.\nFollow along. Episode 2 is the document most people get wrong."
-            },
-            {
-              "label": "On-screen text",
-              "kind": "text",
-              "text": "- 0s \"DOMINICAN PARENT? READ THIS FIRST\"\n  - 12s \"Moving to the DR in ~3 years\"\n  - 20s \"RESIDENCY = permission to live\"\n  - 30s \"INVESTMENT = money for residency\"\n  - 40s \"DESCENT = you may already qualify\"\n  - 62s \"Step 1 official fees (NYC): ~$28\"\n  - 80s \"EP 2 NEXT\""
-            },
-            {
-              "label": "Shot list",
-              "kind": "text",
-              "text": "1. Medium shot at your desk\n  2. Three doors drawn on paper or index cards, tapped one by one\n  3. Close-up on the \"$28\" receipt math written on a card"
-            },
-            {
-              "label": "Cover",
-              "kind": "text",
-              "text": "\"3 WAYS TO BE DOMINICAN. ONLY 1 IS MINE.\" in red/white, tilted"
-            },
-            {
-              "label": "Caption",
-              "kind": "text",
-              "text": "Episode 1 of My Road to the DR. Residency, investment and nationality by descent are three different paths. If one of your parents is Dominican, you may already have a claim, and it starts with your US birth certificate. NYC official fees for my first step: $15 birth certificate + $3 County Clerk + $10 New York State apostille. I'm not a lawyer; confirm your case with the consulate. Follow for Episode 2."
-            },
-            {
-              "label": "Hashtags",
-              "kind": "text",
-              "text": "#DominicanRepublic #DominicanCitizenship #MyRoadToTheDR #DominicanAmerican #MovingToDR"
-            },
-            {
-              "label": "Alt text",
-              "kind": "text",
-              "text": "\"Alexa explains three paths to living in the Dominican Republic using three index cards.\""
-            },
-            {
-              "label": "Keywords",
-              "kind": "text",
-              "text": "Dominican citizenship by descent, Dominican parent, moving to the Dominican Republic"
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "follow the series (ROAD isn't live; see Section 12)"
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "DR nationality law (jus sanguinis); NYC DOHMH, NY County Clerk and NYS DOS fee pages"
-            },
-            {
-              "label": "Production",
-              "kind": "text",
-              "text": "Session B. Do not show a real birth certificate."
-            },
-            {
-              "label": "YouTube Short note",
-              "kind": "text",
-              "text": "Upload the same cut. Title: \"Dominican parent? You may already have DR citizenship (Ep 1) #shorts\""
+              "text": "Rewritten and moved to Fri Dec 18, 6:00 PM."
             }
           ]
         },
         {
-          "t": "W51-37: Dominican Parent? You May Already Have DR Citizenship (Ep 1 long)",
-          "tag": "RE",
-          "when": "5:00 PM · YouTube long-form (DR)",
-          "acct": "realtor",
-          "platforms": [
-            "youtube"
-          ],
+          "t": "DR Ep 1 long video: on hold",
+          "tag": "status",
+          "when": "On hold",
+          "platforms": [],
           "blocks": [
             {
-              "label": "Status",
+              "label": "Brief",
               "kind": "text",
-              "text": "Held"
-            },
-            {
-              "label": "Hold note",
-              "kind": "text",
-              "text": "HELD. This version describes the paperwork as a first step still to come. The cédula is already done, so it needs a rewrite before it posts."
-            },
-            {
-              "label": "Title",
-              "kind": "text",
-              "text": "Dominican Parent? You May Already Have DR Citizenship | My Road to the DR, Ep 1"
-            },
-            {
-              "label": "Thumbnail text",
-              "kind": "text",
-              "text": "\"3 DOORS. 1 IS MINE.\""
-            },
-            {
-              "label": "Playlist",
-              "kind": "text",
-              "text": "My Road to the DR"
-            },
-            {
-              "label": "Description",
-              "kind": "text",
-              "text": "> I'm moving to the Dominican Republic in about three years, and I'm documenting every step. Episode 1 covers the three paths: residency, investment and nationality by descent. It also covers why US-born children of Dominican parents may already have a claim, and what my first step costs in official fees.\n  >\n  > I'm a Pennsylvania Realtor, not an attorney. Confirm your own case with a Dominican consulate.\n  >\n  > Chapters:\n  > 0:00 Why I'm moving\n  > 1:30 Door 1: Residency\n  > 3:00 Door 2: Investment\n  > 4:30 Door 3: Nationality by descent\n  > 6:30 Step one: the birth certificate\n  > 8:00 What's next"
-            },
-            {
-              "label": "Talking-point outline",
-              "kind": "text",
-              "text": "1. Cold open: \"If your mom or dad is Dominican, stop googling investment visas.\"\n  2. Why I'm moving and why I'm filming it: a 3-year timeline, real receipts, no staged steps.\n  3. Residency: permission to live there; you stay a foreign national. Don't quote residency requirements or amounts. Say \"requirements and fees change; check official sources.\"\n  4. Investment: for people without a family tie; capital in exchange for residency, with possible naturalization later. No figures.\n  5. Descent: a child born abroad to a Dominican parent can claim nationality. You're registering, not applying to become.\n  6. What the file needs (overview):\n     - your long-form birth certificate with an apostille from your birth state\n     - a Spanish translation\n     - your Dominican parent's cédula or Dominican birth record\n     - Full detail in Episode 2.\n  7. My first-step costs (NYC): $15 long form with letter of exemplification, $3 County Clerk, $10 NYS apostille. Confirm your birthplace first.\n  8. What I don't know yet: consulate wait times and the transcription timeline. I'll report real numbers as they happen.\n  9. Close: follow the series; Episode 2 is the document most people get wrong."
-            },
-            {
-              "label": "B-roll",
-              "kind": "text",
-              "text": "your desk, index cards, Bronx/NYC footage you shot yourself, past DR trip footage you own"
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "subscribe and follow the series (ROAD not live)"
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "same as IG-4"
+              "text": "Not filmed. Needs a new outline that treats the paperwork as finished."
             }
           ]
         },
@@ -1636,7 +1489,7 @@ var WEEK = {
       "id": "fri",
       "day": "Fri",
       "date": "Dec 18",
-      "sub": "STR permit LinkedIn · Skytop Landmark · DR Ep 2 at 6 PM · budget X post on hold",
+      "sub": "STR permit LinkedIn · Skytop Landmark · DR Ep 1 at 6 PM · budget X post on hold",
       "tasks": [
         {
           "t": "W51-23: An STR permit is not an asset you can underwrite",
@@ -1757,9 +1610,116 @@ var WEEK = {
           ]
         },
         {
-          "t": "W51-38: My Road to the DR, Ep 2: my cédula started at an American records office",
+          "t": "W51-37: My Road to the DR, Ep 1: three ways in, and which one was mine",
           "tag": "RE",
           "when": "6:00 PM · Instagram Reel + YouTube Short",
+          "acct": "realtor",
+          "platforms": [
+            "ig",
+            "youtube"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Working title",
+              "kind": "text",
+              "text": "Three ways into the DR, and which one was mine"
+            },
+            {
+              "label": "Core argument",
+              "kind": "text",
+              "text": "Residency, investment and descent are three different paths. Figure out which one is yours before you spend money on the wrong one."
+            },
+            {
+              "label": "Audience",
+              "kind": "text",
+              "text": "US-born Dominicans, cold viewers"
+            },
+            {
+              "label": "Format",
+              "kind": "text",
+              "text": "Talking head · 70 to 75 sec · IG and YouTube Shorts only, never TikTok"
+            },
+            {
+              "label": "Hook",
+              "kind": "text",
+              "text": "\"I'm moving to the Dominican Republic in about three years. And I didn't need an investment visa.\""
+            },
+            {
+              "label": "Script",
+              "kind": "text",
+              "text": "I'm moving to the Dominican Republic in about three years. And I didn't need an investment visa.\nPeople mix this up all the time. There are three ways in, and they are not the same thing.\nOne. Residency. You get permission to live there. You're still a foreigner.\nTwo. Investment. You put serious money into the country, and that can get you residency.\nThree. Descent. One of your parents is Dominican, so you may already have a claim.\nThree was mine. I was born in New York. My parent is Dominican. I wasn't asking to become Dominican. I was proving it.\nAnd I did. The paperwork is done. I have my cédula.\nIt took about six months and about five hundred dollars. Not an investment. Paperwork.\nSo before you pay anybody, figure out which door is yours.\nI'm not a lawyer, and every family's file is different. Check yours with the consulate.\nSend this to someone whose mom or dad is Dominican."
+            },
+            {
+              "label": "YouTube Short ending",
+              "kind": "text",
+              "text": "Swap the last line for: \"Subscribe. Next I'll show you every step, in order.\""
+            },
+            {
+              "label": "On-screen text",
+              "kind": "text",
+              "text": "- 0s \"MOVING TO THE DR. NO INVESTMENT VISA.\"\n- 10s \"1 RESIDENCY = permission to live there\"\n- 18s \"2 INVESTMENT = money in, residency\"\n- 26s \"3 DESCENT = a Dominican parent\"\n- 34s \"MINE WAS #3\"\n- 46s \"6 MONTHS · ABOUT $500\"\n- 64s \"SEND THIS TO SOMEONE\""
+            },
+            {
+              "label": "Shot list",
+              "kind": "text",
+              "text": "1. Tight on your face for the hook\n2. Medium shot, counting one, two, three on your fingers\n3. Card in hand, with the number, photo and personal details covered\n4. Close-up for the last line"
+            },
+            {
+              "label": "Cover",
+              "kind": "text",
+              "text": "\"3 WAYS IN. / MINE WAS / PAPERWORK.\" in navy or red, 3 short lines, clear of your eyes and mouth"
+            },
+            {
+              "label": "Caption",
+              "kind": "text",
+              "text": "Moving to the Dominican Republic: residency, investment and descent are three different paths.\n\nMine was descent. I was born in New York with a Dominican parent, and I have my cédula now. It took about 6 months and about $500.\n\nThis is my experience, not legal advice. Confirm your own case with the Dominican consulate.\n\nSend this to someone whose mom or dad is Dominican."
+            },
+            {
+              "label": "Hashtags",
+              "kind": "text",
+              "text": "#MyRoadToTheDR #DominicanAmerican #CedulaDominicana #MovingToTheDR #DominicanosEnUSA"
+            },
+            {
+              "label": "YouTube title",
+              "kind": "text",
+              "text": "Moving to the Dominican Republic: Residency, Investment or Descent?"
+            },
+            {
+              "label": "Pinned comment",
+              "kind": "text",
+              "text": "Which one is yours: residency, investment or descent?"
+            },
+            {
+              "label": "Alt text",
+              "kind": "text",
+              "text": "Alexa Sanchez explains three paths to living in the Dominican Republic and holds her cédula with the details covered."
+            },
+            {
+              "label": "Keywords",
+              "kind": "text",
+              "text": "moving to the Dominican Republic, Dominican citizenship by descent, Dominican residency"
+            },
+            {
+              "label": "CTA",
+              "kind": "text",
+              "text": "Send this to someone (the ROAD keyword is not live yet)"
+            },
+            {
+              "label": "Sources",
+              "kind": "text",
+              "text": "Dominican constitution, Article 18 (nationality by descent); Alexa's own timeline and total cost"
+            }
+          ]
+        },
+        {
+          "t": "W51-38: My Road to the DR, Ep 2: my cédula started at an American records office",
+          "tag": "RE",
+          "when": "Film with Ep 1 · posts Tue Dec 22, 5:00 PM · Instagram Reel + YouTube Short",
           "acct": "realtor",
           "platforms": [
             "ig",
