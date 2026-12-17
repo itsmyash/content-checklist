@@ -1789,7 +1789,7 @@ var WEEK = {
             {
               "label": "Format",
               "kind": "text",
-              "text": "Talking head with covered document shots · 60 to 65 sec · IG and YouTube Shorts only, never TikTok"
+              "text": "Talking head with covered document shots · 70 to 75 sec · IG and YouTube Shorts only, never TikTok"
             },
             {
               "label": "Hook",
@@ -1799,7 +1799,7 @@ var WEEK = {
             {
               "label": "Script",
               "kind": "text",
-              "text": "My Dominican cédula took six months. And it started at an American records office.\nI was born in the US. My parent is Dominican.\nPeople think step one is the cédula appointment. It wasn't for me.\nStep one was getting my original birth certificate from vital records.\nThen it had to be translated into Spanish, and it had to be apostilled. That's the certification that lets a US document count in another country.\nOnly then did I go in for the cédula. Allentown, Pennsylvania. I brought two things: my birth certificate and my parent's cédula.\nThirty days later, I had the card.\nSo do that math. Six months total, and the card was one of them. Most of the wait came before I ever sat down.\nTotal cost? About five hundred dollars.\nGet your paperwork moving first. Then worry about the appointment.\nThat's what I did. Your case could be different, so check with the consulate.\nSend this to someone who keeps saying they're gonna get their cédula."
+              "text": "My Dominican cédula took six months. And it started at an American records office.\nI was born in the US. My parent is Dominican.\nPeople think step one is the cédula appointment. It wasn't for me.\nStep one was getting my original birth certificate from vital records.\nThen it had to be translated into Spanish, and it had to be apostilled. That's the certification that lets a US document count in another country.\nNext came the transcripción. That's getting my US birth recorded in the Dominican civil registry.\nOnly then did I go in for the cédula. Allentown, Pennsylvania. I brought two things: my birth certificate and my parent's cédula.\nThirty days later, I had the card.\nSo do that math. Six months total, and the card was one of them. Most of the wait came before I ever sat down.\nTotal cost? About five hundred dollars.\nGet your paperwork moving first. Then worry about the appointment.\nThat's what I did. Your case could be different, so check with the consulate.\nSend this to someone who keeps saying they're gonna get their cédula."
             },
             {
               "label": "YouTube Short ending",
@@ -1809,7 +1809,7 @@ var WEEK = {
             {
               "label": "On-screen text",
               "kind": "text",
-              "text": "- 0s \"6 MONTHS. IT STARTED IN THE US.\"\n- 10s \"STEP 1: ORIGINAL BIRTH CERTIFICATE\"\n- 18s \"TRANSLATED + APOSTILLED\"\n- 28s \"CÉDULA APPOINTMENT: ALLENTOWN, PA\"\n- 35s \"CARD: 30 DAYS LATER\"\n- 45s \"TOTAL: ABOUT $500\"\n- 55s \"SEND THIS TO SOMEONE\""
+              "text": "- 0s \"6 MONTHS. IT STARTED IN THE US.\"\n- 10s \"STEP 1: ORIGINAL BIRTH CERTIFICATE\"\n- 18s \"TRANSLATED + APOSTILLED\"\n- 28s \"TRANSCRIPCIÓN\"\n- 36s \"CÉDULA APPOINTMENT: ALLENTOWN, PA\"\n- 44s \"CARD: 30 DAYS LATER\"\n- 54s \"TOTAL: ABOUT $500\"\n- 66s \"SEND THIS TO SOMEONE\""
             },
             {
               "label": "Shot list",
@@ -1824,7 +1824,7 @@ var WEEK = {
             {
               "label": "Caption",
               "kind": "text",
-              "text": "How I got my Dominican cédula as a US-born Dominican: about 6 months and about $500, start to finish.\n\nIt started here, with my original birth certificate from vital records, a Spanish translation and an apostille. Then my appointment in Allentown, with my birth certificate and my parent's cédula. I had the card 30 days later.\n\nThis is my experience, not legal advice. Requirements can vary by case, so confirm yours with the Dominican consulate.\n\nSend this to someone who keeps putting theirs off."
+              "text": "How I got my Dominican cédula as a US-born Dominican: about 6 months and about $500, start to finish.\n\nIt started here, with my original birth certificate from vital records, a Spanish translation and an apostille. Next came the transcripción, then my appointment in Allentown, with my birth certificate and my parent's cédula. I had the card 30 days later.\n\nThis is my experience, not legal advice. Requirements can vary by case, so confirm yours with the Dominican consulate.\n\nSend this to someone who keeps putting theirs off."
             },
             {
               "label": "Hashtags",
@@ -1839,7 +1839,7 @@ var WEEK = {
             {
               "label": "Pinned comment",
               "kind": "text",
-              "text": "What step are you on? Birth certificate, translation, apostille or appointment?"
+              "text": "What step are you on? Birth certificate, translation, apostille, transcripción or appointment?"
             },
             {
               "label": "Alt text",
@@ -1849,7 +1849,7 @@ var WEEK = {
             {
               "label": "Keywords",
               "kind": "text",
-              "text": "Dominican cédula born in US, cédula dominicana Allentown, apostille birth certificate Dominican Republic"
+              "text": "Dominican cédula born in US, transcripción de nacimiento, cédula dominicana Allentown, apostille birth certificate Dominican Republic"
             },
             {
               "label": "CTA",
