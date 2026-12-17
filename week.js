@@ -1,7 +1,7 @@
 var WEEK = {
   "weekOf": "2026-12-13",
   "label": "Dec 13–19, 2026",
-  "thesis": "Every Monroe County owner gets a tentative value letter around January. It isn't a tax bill (state law makes the reassessment revenue-neutral first) and it isn't a list price, so owners should check the data and sellers should price from comps. On the DR side, step one is a long-form birth certificate with an apostille from your birth state.",
+  "thesis": "Every Monroe County owner gets a tentative value letter between Dec 28 and early January. It isn't a tax bill (state law makes the reassessment revenue-neutral first) and it isn't a list price, so owners should check the data and sellers should price from comps. On the DR side, the cédula paperwork starts in the US, long before the appointment.",
   "days": [
     {
       "id": "sun",
@@ -31,20 +31,7 @@ var WEEK = {
             {
               "label": "Brief",
               "kind": "text",
-              "text": "Schedule Mon–Wed posts from the packet's scheduling list. Update the IG bio link to: \"Selling in 2027? Get a pricing review built from real comps\" → VALUE. Session A (Pocono): IG-1, IG-2, IG-3, TT-1 to TT-4. Session B (DR): IG-4, IG-5, YT-1. Confirm your birthplace before Session B (the fee lines assume NYC)."
-            }
-          ]
-        },
-        {
-          "t": "Comment Kit for the week",
-          "tag": "status",
-          "when": "Status",
-          "platforms": [],
-          "blocks": [
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Talking points are in packet section 14. Rephrase every time; no links unless asked."
+              "text": "Schedule Mon–Wed posts from the packet's scheduling list. Update the IG bio link to: \"Selling in 2027? Get a pricing review built from real comps\" → VALUE. Session A (Pocono): IG-1, IG-2, IG-3, TT-1 to TT-4. Session B (DR): IG-4, IG-5, YT-1."
             }
           ]
         }
@@ -270,6 +257,11 @@ var WEEK = {
               "label": "Status",
               "kind": "text",
               "text": "Copy complete"
+            },
+            {
+              "label": "Date correction (Dec 16)",
+              "kind": "text",
+              "text": "The official dates are now firm. Letters mail Dec 28, Jan 4 and Jan 8. Informal reviews must be scheduled Dec 28 through Jan 22, 2027. Reviews run Feb 1 through April 30, 2027, by phone. If this already went up saying \"January through May,\" edit it to match. Source: empower.tylertech.com/Monroe-County-PA.html (checked Dec 16)."
             },
             {
               "label": "Post",
@@ -522,6 +514,11 @@ var WEEK = {
               "text": "Copy complete"
             },
             {
+              "label": "Correction (Dec 16)",
+              "kind": "text",
+              "text": "The township canceled the Dec 17 Planning Commission meeting. If this post went up, add this as a comment today:\n\nUpdate: the township has canceled Thursday's Planning Commission meeting. The next one is Thursday, January 21, 2027, at 6:00 PM. The budget vote is still set for Wednesday, December 30, at 4:00 PM."
+            },
+            {
               "label": "Post",
               "kind": "text",
               "text": "Jackson neighbors: two meetings worth knowing about this month\n\nIf you want a say in how the township runs, December has two chances:\n\n• Planning Commission, Thursday Dec 17, 6:00 PM. The November meeting was cancelled, so this is the first one in two months. The agenda posts about a day ahead on the township website under Agendas & Minutes.\n• 2027 budget adoption, Wednesday Dec 30, 4:00 PM. It's a special meeting. The proposed budget was presented Dec 3. You can ask the township office to see it before the vote.\n\nBoth are at the municipal building, 2162 Route 715.\n\nI write up what's decided in the Pocono Ledger if you can't make it."
@@ -697,7 +694,12 @@ var WEEK = {
             {
               "label": "Status",
               "kind": "text",
-              "text": "Copy complete"
+              "text": "Held"
+            },
+            {
+              "label": "Hold note",
+              "kind": "text",
+              "text": "HELD. This version describes the paperwork as a first step still to come. The cédula is already done, so it needs a rewrite before it posts."
             },
             {
               "label": "Working title",
@@ -803,7 +805,12 @@ var WEEK = {
             {
               "label": "Status",
               "kind": "text",
-              "text": "Copy complete"
+              "text": "Held"
+            },
+            {
+              "label": "Hold note",
+              "kind": "text",
+              "text": "HELD. This version describes the paperwork as a first step still to come. The cédula is already done, so it needs a rewrite before it posts."
             },
             {
               "label": "Title",
@@ -923,7 +930,7 @@ var WEEK = {
       "sub": "County budget vote 10 AM · reassessment guide · VA funding fee reel",
       "tasks": [
         {
-          "t": "Watch the county budget recording + check the Jackson PC agenda",
+          "t": "County budget result: not confirmed yet",
           "tag": "status",
           "when": "Status",
           "platforms": [],
@@ -931,7 +938,7 @@ var WEEK = {
             {
               "label": "Brief",
               "kind": "text",
-              "text": "Watch the Dec 16 special meeting on the county's YouTube playlist. Note: passed? vote count? total and mills unchanged? This releases the Ledger budget section, X-3 and YT-2. After 6 PM, check the Jackson Planning Commission agenda for the Dec 17 brief."
+              "text": "The Dec 16 vote result isn't confirmed. The Ledger story and the X post stay on hold. Next step is Thursday morning (see Thu)."
             }
           ]
         },
@@ -948,6 +955,11 @@ var WEEK = {
               "label": "Status",
               "kind": "text",
               "text": "Copy complete"
+            },
+            {
+              "label": "Date correction (Dec 16)",
+              "kind": "text",
+              "text": "The official dates are now firm. Letters mail Dec 28, Jan 4 and Jan 8. Informal reviews must be scheduled Dec 28 through Jan 22, 2027. Reviews run Feb 1 through April 30, 2027, by phone. If this already went up saying \"January through May,\" edit it to match. Source: empower.tylertech.com/Monroe-County-PA.html (checked Dec 16)."
             },
             {
               "label": "Publish",
@@ -1039,6 +1051,11 @@ var WEEK = {
               "label": "Status",
               "kind": "text",
               "text": "Copy complete"
+            },
+            {
+              "label": "Date correction (Dec 16)",
+              "kind": "text",
+              "text": "The official dates are now firm. Letters mail Dec 28, Jan 4 and Jan 8. Informal reviews must be scheduled Dec 28 through Jan 22, 2027. Reviews run Feb 1 through April 30, 2027, by phone. If this already went up saying \"January through May,\" edit it to match. Source: empower.tylertech.com/Monroe-County-PA.html (checked Dec 16)."
             },
             {
               "label": "Post",
@@ -1339,122 +1356,18 @@ var WEEK = {
       "id": "thu",
       "day": "Thu",
       "date": "Dec 17",
-      "sub": "Ledger Civic Watch December · Insider · DR Ep 2 at 4 PM · Jackson PC 6 PM",
+      "sub": "Budget result call · Insider · veteran tip · silent list reel 7 PM · Ledger on hold",
       "tasks": [
         {
-          "t": "W51-02/05: Ledger lead, Civic Watch December edition",
-          "tag": "RE",
-          "when": "7:00 AM · Pocono Ledger",
-          "acct": "realtor",
-          "platforms": [
-            "insider"
-          ],
+          "t": "Get the county budget result",
+          "tag": "status",
+          "when": "Morning",
+          "platforms": [],
           "blocks": [
             {
-              "label": "Status",
+              "label": "Brief",
               "kind": "text",
-              "text": "Held"
-            },
-            {
-              "label": "Section",
-              "kind": "text",
-              "text": "Civic Watch (monthly edition)"
-            },
-            {
-              "label": "Publish",
-              "kind": "text",
-              "text": "Thu Dec 17, morning, web-only. Tags: \"Pocono Ledger\", \"Civic Watch\"."
-            },
-            {
-              "label": "Hold note",
-              "kind": "text",
-              "text": "HELD (one section). Section 2 (County budget) must be updated from the Dec 16 recording before publishing. Edit instructions are inside that section. Every other section is final."
-            },
-            {
-              "label": "Headline",
-              "kind": "text",
-              "text": "Your Reassessment Letter Is Coming. Here's What Else Monroe County Decided This Month."
-            },
-            {
-              "label": "Dek",
-              "kind": "text",
-              "text": "Tentative values arrive around January, the county set its 2027 budget, Jackson adopts its own on Dec 30, and a statewide rent rebate deadline lands Dec 31."
-            },
-            {
-              "label": "SEO title",
-              "kind": "text",
-              "text": "Monroe County Civic Watch, December 2026 | Pocono Ledger"
-            },
-            {
-              "label": "Meta description",
-              "kind": "text",
-              "text": "Monroe County reassessment letters arrive around January 2027. Plus the county's 2027 budget, Jackson Township's Dec 30 vote and the Dec 31 PTRR deadline."
-            },
-            {
-              "label": "Story",
-              "kind": "text",
-              "text": "Updated Dec 17, 2026\n\nDecember is usually a quiet month at the municipal building. Not this year. Every property owner in Monroe County is about to get a letter that will shape tax bills starting in 2028. Here is what's decided, what's proposed and what's next.\n\n1. Reassessment: the letter is on its way\n\nStatus: in progress. New values take effect for the 2028 tax year.\n\nMonroe County hired Tyler Technologies to revalue every property in the county. It's the first countywide reassessment since 2020, and the county says the project wraps up by 2028.\n\nTyler's published FAQ says a tentative value letter will be mailed to all owners around January 2027. Informal review meetings with Tyler run January through May 2027, by appointment. The letter itself explains how to book one.\n\nTwo things people get wrong about this letter:\n\n- It is not a tax bill. Pennsylvania law requires the county and every municipality to reset their tax rates after a reassessment, so they collect roughly the same total revenue as the year before. After that reset, each board can vote separately to raise up to 10% more. School districts follow their own anti-windfall rule. Your bill changes based on how your value moves compared with everyone else's, not because the number on the letter went up.\n- It is not your market value for a sale. It's a mass-appraisal estimate built from data about your property. Your price when you sell comes from recent comparable sales.\n\nWhat it means for your house: when the letter arrives, check the property details first: bedrooms, bathrooms, square footage, lot size, and finished or unfinished basement. Errors in the data are the easiest thing to fix at an informal review. Note the deadline printed on your letter. That date controls, not anything you read online.\n\nSources: Tyler Technologies: Monroe County reassessment (https://empower.tylertech.com/Monroe-County-PA.html) · Monroe County reassessment announcement (https://www.monroecountypa.gov/getmedia/f4033576-58de-4819-a963-922516fc2be5/20250725_CountyReassessment.pdf) · 53 Pa.C.S. §8823 (https://law.justia.com/codes/pennsylvania/2016/title-53/chapter-88/section-8823/). The commissioners also held a reassessment update special meeting on Dec 7 (agenda (https://www.monroecountypa.gov/getmedia/d2494113-d667-4a9a-b856-b6a216338c40/20261207_ReAssessment-Agenda.pdf)).\n\n2. County budget for 2027\n\nHELD: edit before publishing. Watch the Dec 16 special meeting recording (county video playlist (https://youtube.com/playlist?list=PLsiy61WCmVS-EdC9aEoncUV3AfUCm9152)) and confirm three things:\n1. Did it pass, and by what vote?\n2. Did the total change from $161,148,947?\n3. Did the 5.4773 county mills and 0.185914 library mills change?\n\nIf adopted unchanged, use the text below as written and replace the status line with: Status: adopted Dec 16, 2026, [vote count].\nIf anything changed, send me the new figures and I'll rewrite this section.\n\nStatus: [see HELD note]\n\nThe commissioners proposed a 2027 budget of $161,148,947. It keeps the county tax rate at 5.4773 mills: 4.9168 for general purposes and 0.5605 for debt service. A separate library tax is 0.185914 mills.\n\nWhat it means for your house: a mill is $1 of tax per $1,000 of assessed value. On a home assessed at $200,000, the county portion is $1,095.46 a year, the same as 2026 if the rate holds. The library tax adds $37.18. That's only one of three bills. Your township and your school district set their own rates.\n\nSource: Nov 25, 2026 special meeting minutes (https://www.monroecountypa.gov/getmedia/6930d4c2-4e0b-4127-8296-61e0e17cf41d/20261125_SpecialCommissionersMeetingMinutes.pdf)\n\n3. Jackson Township: budget vote Dec 30\n\nStatus: proposed. Adoption is scheduled.\n\nJackson's supervisors presented a proposed 2027 budget on Dec 3. Final adoption is set for a special meeting Wednesday, Dec 30, at 4:00 PM at the municipal building, 2162 Route 715. We haven't seen the budget document yet, so we're not reporting a millage figure. Residents can ask the township office to see the proposed budget before the vote.\n\nThe Planning Commission meets Thursday, Dec 17, at 6:00 PM. Its November meeting was cancelled. Agendas post about 24 hours ahead on the township's agendas page.\n\nA note on coverage: we haven't reviewed Jackson's Dec 10 business meeting. We'll report on it once the minutes are available.\n\nSources: Jackson Township (https://jacksontwp-pa.gov/) · Agendas and minutes (https://jacksontwp-pa.gov/agendasandminutes)\n\n4. Rent and property tax rebate: deadline Dec 31\n\nStatus: in effect.\n\nPennsylvania's Property Tax/Rent Rebate program covers taxes or rent paid in 2025, and applications close Dec 31, 2026. It's open to residents 65 and older, widows and widowers 50 and older, and people with disabilities 18 and older, with household income of $48,110 or less. Standard rebates run from $380 to $1,000. Apply at pa.gov/ptrr or call 1-888-222-9190.\n\n5. Harrisburg: the \"Golden Girls\" bill is dead, for now\n\nStatus: died at session end. Reintroduction announced.\n\nHB 2109 would have limited how strictly municipalities can cap the number of unrelated people sharing a home. It passed the House 123–78 in June but never left a Senate committee before the session ended Nov 30. Sponsors say they'll bring it back in the 2027–28 session. Until a new bill passes, local occupancy rules stand as written.\n\nSources: HousingWire (https://www.housingwire.com/articles/golden-girls-bill-pennsylvania-2027/) (secondary; we'll link the official record when the new bill is filed)\n\nSame name, different county. If you saw a headline about Monroe County cutting its tax rate to a record low, that's Monroe County, New York. Ours votes on its own budget.\n\nGet Civic Watch in your inbox every Thursday: The Pocono Insider (https://poconoinsider.beehiiv.com).\n\nCorrections: if we got something wrong, reply to any Insider email and we'll fix it with a dated note.\n\nFooter (equal size):\n\nAlexa Sanchez, Realtor® | PA License #RS326383 | (570) 688-8147  \nSmart Way America Realty | (570) 371-5173  \nThe Pocono Insider and the Pocono Ledger are published by Alexa Sanchez, a licensed Pennsylvania Realtor with Smart Way America Realty."
-            },
-            {
-              "label": "Internal links",
-              "kind": "text",
-              "text": "alexa.realtor reassessment guide (W51-03); alexa.realtor 90-day seller checklist (W51-26B)"
-            },
-            {
-              "label": "Photo direction",
-              "kind": "text",
-              "text": "a real photo of the Monroe County Administrative Center or the Jackson municipal building, taken by Alexa, in daylight. No stock photos."
-            },
-            {
-              "label": "Footer check",
-              "kind": "text",
-              "text": "standard footer present, with equal sizing."
-            }
-          ]
-        },
-        {
-          "t": "Pocono Insider email: Skytop Lodge + Civic Watch links",
-          "tag": "RE",
-          "when": "7:30 AM · Pocono Insider email",
-          "acct": "realtor",
-          "platforms": [
-            "insider"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Subject",
-              "kind": "text",
-              "text": "The lodge Philly families have escaped to since 1928"
-            },
-            {
-              "label": "Preview text",
-              "kind": "text",
-              "text": "Plus: your reassessment letter, a Dec 31 rebate deadline and Jackson's budget vote.\n\nGood morning, neighbors.\n\nThis week's Landmark: Skytop Lodge\nUp past Canadensis in Barrett Township, there's a stone lodge that's been doing \"Poconos weekend\" since before the phrase existed. Skytop Lodge opened June 16, 1928, on 5,500 acres around a 75-acre lake. Families from Philadelphia and the Main Line came up for the season, and plenty still make the two-hour drive. This month the lobby gets a life-size gingerbread house, and Santa visits are on the calendar, so check Skytop's site for dates before you go. Ask about the historian-led history tours too. The grounds were shaped in part by the Olmsted Brothers, the same firm behind some of the country's best-known parks.\n\nFrom the Ledger this week"
-            },
-            {
-              "label": "Civic Watch, December",
-              "kind": "text",
-              "text": "your reassessment letter arrives around January. Here's what it is, and what it isn't. [Read it →]\n- Jackson's 2027 budget goes to a vote Dec 30 at 4 PM.\n\nOne deadline worth a phone call to your parents\nThe state's Property Tax/Rent Rebate closes Dec 31. If someone you love is 65 or older (or a widow or widower 50 and older, or living with a disability) with household income of $48,110 or less, they may get up to $1,000 back on 2025 property taxes or rent. pa.gov/ptrr.\n\nCivic Watch in one line\nJackson's Planning Commission meets tonight, Thursday, at 6 PM. Agenda on the township site.\n\nKnow a spot that deserves a Landmark feature? Hit reply. I read every one.\n\n— Alexa\n\nFooter (equal size):\n\nAlexa Sanchez, Realtor® | PA License #RS326383 | (570) 688-8147  \nSmart Way America Realty | (570) 371-5173  \nThe Pocono Insider and the Pocono Ledger are published by Alexa Sanchez, a licensed Pennsylvania Realtor with Smart Way America Realty."
-            },
-            {
-              "label": "Footer check",
-              "kind": "text",
-              "text": "standard footer present, equal sizing."
-            },
-            {
-              "label": "Send",
-              "kind": "text",
-              "text": "Thu Dec 17, email + web."
-            },
-            {
-              "label": "Pre-send check",
-              "kind": "text",
-              "text": "if the county budget section of the Ledger story is still HELD at send time, the Ledger link still works. That story publishes without the budget section only if you approve that; otherwise hold the link line and send the rest."
+              "text": "Call the commissioners' office. Get four things: did it pass, the vote count, the final total, and the county and library mills. Once confirmed, it runs as breaking news: short video, Facebook Business, Nextdoor, then the Ledger. The X post goes out after that."
             }
           ]
         },
@@ -1531,175 +1444,92 @@ var WEEK = {
           ]
         },
         {
-          "t": "W51-34: Zero down still isn't zero cash (K-FIT)",
+          "t": "Pocono Insider: What to do in the Poconos this weekend, Dec. 19-20",
           "tag": "RE",
-          "when": "12:00 PM · TikTok",
+          "when": "9:00 AM · Pocono Insider email",
           "acct": "realtor",
           "platforms": [
+            "insider"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Scheduled in beehiiv for 9:00 AM"
+            },
+            {
+              "label": "Check",
+              "kind": "text",
+              "text": "Read the full issue in beehiiv. It has no Jackson meeting line, so nothing needs to come out. The Dec 17 Planning Commission meeting was canceled."
+            },
+            {
+              "label": "Not used",
+              "kind": "text",
+              "text": "The Skytop Lodge version from Sunday is not the one scheduled. The Skytop Landmark still runs Friday in the Pocono Local group."
+            }
+          ]
+        },
+        {
+          "t": "W51-35: PA disabled veterans' property tax exemption basics",
+          "tag": "RE",
+          "when": "10:00 AM · Google Business Profile (veteran tip)",
+          "acct": "realtor",
+          "platforms": [
+            "gbp"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Copy complete"
+            },
+            {
+              "label": "Post",
+              "kind": "text",
+              "text": "Pennsylvania disabled veterans: property tax exemption basics.\nPennsylvania's disabled veterans' real estate tax exemption isn't a general veteran discount. It requires wartime service, a 100% permanent and total rating (or certain other service-connected conditions), financial need, and the home as your principal dwelling. In Monroe County, applications go through the County Veterans Affairs office.\nAlexa Sanchez, Realtor, PA Lic. RS326383 | Smart Way America Realty | (570) 371-5173"
+            },
+            {
+              "label": "Image",
+              "kind": "text",
+              "text": "your real photo of an American flag on a Pocono porch (no house number visible)"
+            },
+            {
+              "label": "Question answered",
+              "kind": "text",
+              "text": "\"Do PA veterans get a property tax exemption?\""
+            },
+            {
+              "label": "Link",
+              "kind": "text",
+              "text": "Learn more → pa.gov DMVA real estate tax exemption page"
+            },
+            {
+              "label": "Verification",
+              "kind": "text",
+              "text": "criteria confirmed (DMVA, 2025; Monroe County VA page)"
+            }
+          ]
+        },
+        {
+          "t": "7 Pocono selling facts your neighbor won't tell you",
+          "tag": "RE",
+          "when": "7:00 PM · Instagram Reel + YouTube Short + TikTok",
+          "acct": "realtor",
+          "platforms": [
+            "ig",
+            "youtube",
             "tiktok"
           ],
           "blocks": [
             {
               "label": "Status",
               "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Argument",
-              "kind": "text",
-              "text": "Zero down still leaves closing costs. PHFA's K-FIT can pair with a VA loan through a PHFA lender."
-            },
-            {
-              "label": "Search intent",
-              "kind": "text",
-              "text": "\"VA loan closing cost assistance Pennsylvania\""
-            },
-            {
-              "label": "Hook",
-              "kind": "text",
-              "text": "\"Zero down on a VA loan still isn't zero cash.\""
-            },
-            {
-              "label": "Script (≈29 sec)",
-              "kind": "text",
-              "text": "> Zero down on a VA loan still isn't zero cash. Closing costs are real.\n  > Pennsylvania has K-FIT. It's 5% of the price or appraised value, whichever's lower. On a three-hundred-thousand-dollar home, that's up to fifteen thousand.\n  > On VA loans, PHFA has limited it to closing costs. It's a second mortgage, forgiven 10% a year over ten years.\n  > Your lender has to offer it. DM me PAYMENT and I'll run the numbers."
-            },
-            {
-              "label": "Duration",
-              "kind": "text",
-              "text": "29 sec"
-            },
-            {
-              "label": "On-screen text",
-              "kind": "text",
-              "text": "\"ZERO DOWN ≠ ZERO CASH\" · \"K-FIT = 5%\" · \"$300K → up to $15K\" · \"VA: closing costs\" · \"Forgiven 10%/yr × 10 yrs\" · \"DM PAYMENT\""
-            },
-            {
-              "label": "Visual",
-              "kind": "text",
-              "text": "talking head; a calculator close-up showing 300,000 × 0.05"
-            },
-            {
-              "label": "Caption",
-              "kind": "text",
-              "text": "PHFA's K-FIT provides 5% of the lesser of price or appraised value as a forgivable second mortgage (10% forgiven per year over 10 years). PHFA has limited VA borrowers to using it for closing costs, and the lender must offer it. Example: a $300K price works out to up to $15K. Confirm current terms with a PHFA lender. DM PAYMENT. #VALoan #PennsylvaniaVeterans #PHFA #FirstTimeHomeBuyer #PoconoRealEstate"
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "DM PAYMENT"
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "PHFA K-FIT and Keystone Flex pages; VA restriction per PHFA (2021; lender to confirm)"
-            }
-          ]
-        },
-        {
-          "t": "W51-38: My Road to the DR, Ep 2: your birth certificate won't work",
-          "tag": "RE",
-          "when": "4:00 PM · Instagram Reel + YouTube Short",
-          "acct": "realtor",
-          "platforms": [
-            "ig",
-            "youtube"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Working title",
-              "kind": "text",
-              "text": "The DR won't take the birth certificate in your drawer"
-            },
-            {
-              "label": "Core argument",
-              "kind": "text",
-              "text": "The short-form birth certificate most Americans have won't work. You need a long-form copy with an apostille from your birth state, then a Spanish translation, in that order."
-            },
-            {
-              "label": "Audience",
-              "kind": "text",
-              "text": "US-based Dominican diaspora"
+              "text": "Script written Dec 16 (Tuesday reels batch). Use that script; it is not copied here."
             },
             {
               "label": "Format",
               "kind": "text",
-              "text": "talking head, labeled \"What I'm preparing\" (the step isn't done yet) · Duration: 75–90 sec"
-            },
-            {
-              "label": "Hook",
-              "kind": "text",
-              "text": "\"That birth certificate in your drawer? The Dominican Republic won't take it.\""
-            },
-            {
-              "label": "Real number",
-              "kind": "text",
-              "text": "the same official fees, itemized. This episode is framed as preparation. Never say you filed."
-            },
-            {
-              "label": "Script",
-              "kind": "text",
-              "text": "That birth certificate in your drawer? The Dominican Republic won't take it.\nI haven't filed yet. This is what I'm preparing, so you don't make the mistakes I almost did.\nMost of us have the short version. Name, date, place. The DR wants the long form. The full record, with your parents' names on it. Because the whole point is proving your parent is Dominican.\nThen it needs an apostille. That's the stamp that makes a US document count overseas, and it comes from the state where you were born. Not from Pennsylvania if you were born in New York.\nFor New York City, it's three stops: the city's long-form copy with a letter of exemplification, fifteen dollars. The County Clerk authenticates it, three dollars. The state Department of State adds the apostille, ten dollars.\nAnd then it gets translated into Spanish. After the apostille, not before, because the apostille gets translated too.\nGet the order wrong and you're starting over.\nNext episode, I'll show you what happens once that file goes in.\nFollow so you don't miss it."
-            },
-            {
-              "label": "On-screen text",
-              "kind": "text",
-              "text": "- 0s \"YOUR BIRTH CERTIFICATE WON'T WORK\"\n  - 6s \"WHAT I'M PREPARING (not filed yet)\"\n  - 18s \"SHORT FORM ✗ · LONG FORM ✓\"\n  - 35s \"APOSTILLE = from your BIRTH state\"\n  - 48s \"NYC: $15 + $3 + $10\"\n  - 62s \"ORDER: long form → apostille → translation\""
-            },
-            {
-              "label": "Shot list",
-              "kind": "text",
-              "text": "1. Medium shot\n  2. Hold up two blank sheets labeled \"SHORT\" and \"LONG\"\n  3. Index cards showing the three stops with prices\n  4. An arrow sequence card for the order"
-            },
-            {
-              "label": "Cover",
-              "kind": "text",
-              "text": "\"YOUR BIRTH CERTIFICATE WON'T WORK\" in neon green, tilted. Nothing has been rejected yet, so don't imply it."
-            },
-            {
-              "label": "Caption",
-              "kind": "text",
-              "text": "Episode 2 of My Road to the DR, and the step I'm preparing now. For transcription, the DR asks for your long-form birth certificate with an apostille from your birth state, then a Spanish translation. NYC official fees: $15 long form with letter of exemplification, $3 County Clerk, $10 NYS Department of State. Confirm requirements with your Dominican consulate before you order anything."
-            },
-            {
-              "label": "Hashtags",
-              "kind": "text",
-              "text": "#DominicanCitizenship #Apostille #MyRoadToTheDR #DominicanAmerican #DominicanRepublic"
-            },
-            {
-              "label": "Alt text",
-              "kind": "text",
-              "text": "\"Alexa compares short-form and long-form birth certificate labels and lists apostille fees for New York City.\""
-            },
-            {
-              "label": "Keywords",
-              "kind": "text",
-              "text": "Dominican birth transcription, apostille birth certificate, long form birth certificate DR"
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "follow"
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "nyc.gov birth records apostille steps; dos.ny.gov ($10); NY County Clerk ($3); DR transcription requirements (long form + apostille + translation). PARTIAL: confirm with the consulate."
-            },
-            {
-              "label": "Production",
-              "kind": "text",
-              "text": "Session B. Same NYC-birthplace confirmation as Episode 1."
-            },
-            {
-              "label": "YouTube Short note",
-              "kind": "text",
-              "text": "Upload the same cut. Title: \"Why the DR won't take your US birth certificate (Ep 2) #shorts\""
+              "text": "Silent on-screen list, 7 to 10 seconds on every platform"
             }
           ]
         },
@@ -1730,9 +1560,9 @@ var WEEK = {
           ]
         },
         {
-          "t": "W51-09: Civic Watch brief, Jackson Planning Commission (conditional)",
+          "t": "W51-02/05: Ledger lead, Civic Watch December edition",
           "tag": "RE",
-          "when": "After the 6 PM meeting · Pocono Ledger",
+          "when": "On hold · Pocono Ledger",
           "acct": "realtor",
           "platforms": [
             "insider"
@@ -1744,19 +1574,59 @@ var WEEK = {
               "text": "Held"
             },
             {
-              "label": "Brief",
+              "label": "Section",
               "kind": "text",
-              "text": "HELD. Check the township agendas page Wed Dec 16 after 6 PM."
+              "text": "Civic Watch (monthly edition)"
             },
             {
-              "label": "If the agenda has a subdivision, land development or zoning item",
+              "label": "Publish",
               "kind": "text",
-              "text": "send me the agenda and I'll write a 150–300 word brief after the meeting."
+              "text": "As soon as the county budget result is confirmed. Web-only. Tags: \"Pocono Ledger\", \"Civic Watch\". Change the \"Updated\" date to the day it publishes."
             },
             {
-              "label": "If it's routine",
+              "label": "Hold note",
               "kind": "text",
-              "text": "skip the brief and log it as SKIPPED."
+              "text": "HELD (one section). Section 2 (County budget) must be updated with the confirmed Dec 16 result before publishing. Edit instructions are inside that section. Every other section is final."
+            },
+            {
+              "label": "Headline",
+              "kind": "text",
+              "text": "Your Reassessment Letter Is Coming. Here's What Else Monroe County Decided This Month."
+            },
+            {
+              "label": "Dek",
+              "kind": "text",
+              "text": "Tentative value letters start mailing Dec 28, the county set its 2027 budget, Jackson adopts its own on Dec 30, and a statewide rent rebate deadline lands Dec 31."
+            },
+            {
+              "label": "SEO title",
+              "kind": "text",
+              "text": "Monroe County Civic Watch, December 2026 | Pocono Ledger"
+            },
+            {
+              "label": "Meta description",
+              "kind": "text",
+              "text": "Monroe County reassessment letters start mailing Dec 28. Plus the county's 2027 budget, Jackson Township's Dec 30 vote and the Dec 31 PTRR deadline."
+            },
+            {
+              "label": "Story",
+              "kind": "text",
+              "text": "Updated Dec 17, 2026\n\nDecember is usually a quiet month at the municipal building. Not this year. Every property owner in Monroe County is about to get a letter that will shape tax bills starting in 2028. Here is what's decided, what's proposed and what's next.\n\n1. Reassessment: the letter is on its way\n\nStatus: in progress. New values take effect for the 2028 tax year.\n\nMonroe County hired Tyler Technologies to revalue every property in the county. It's the first countywide reassessment since 2020, and the county says the project wraps up by 2028.\n\nTyler's project page says tentative value letters go out in three batches: Dec 28, Jan 4 and Jan 8. Scheduling for an informal review opens Dec 28 and closes Jan 22, 2027. The reviews themselves run Feb 1 through April 30, 2027, all by phone. The letter itself explains how to book one.\n\nTwo things people get wrong about this letter:\n\n- It is not a tax bill. Pennsylvania law requires the county and every municipality to reset their tax rates after a reassessment, so they collect roughly the same total revenue as the year before. After that reset, each board can vote separately to raise up to 10% more. School districts follow their own anti-windfall rule. Your bill changes based on how your value moves compared with everyone else's, not because the number on the letter went up.\n- It is not your market value for a sale. It's a mass-appraisal estimate built from data about your property. Your price when you sell comes from recent comparable sales.\n\nWhat it means for your house: when the letter arrives, check the property details first: bedrooms, bathrooms, square footage, lot size, and finished or unfinished basement. Errors in the data are the easiest thing to fix at an informal review. Note the deadline printed on your letter. That date controls, not anything you read online.\n\nSources: Tyler Technologies: Monroe County reassessment (https://empower.tylertech.com/Monroe-County-PA.html) · Monroe County reassessment announcement (https://www.monroecountypa.gov/getmedia/f4033576-58de-4819-a963-922516fc2be5/20250725_CountyReassessment.pdf) · 53 Pa.C.S. §8823 (https://law.justia.com/codes/pennsylvania/2016/title-53/chapter-88/section-8823/). The commissioners also held a reassessment update special meeting on Dec 7 (agenda (https://www.monroecountypa.gov/getmedia/d2494113-d667-4a9a-b856-b6a216338c40/20261207_ReAssessment-Agenda.pdf)).\n\n2. County budget for 2027\n\nHELD: edit before publishing. Watch the Dec 16 special meeting recording (county video playlist (https://youtube.com/playlist?list=PLsiy61WCmVS-EdC9aEoncUV3AfUCm9152)) and confirm three things:\n1. Did it pass, and by what vote?\n2. Did the total change from $161,148,947?\n3. Did the 5.4773 county mills and 0.185914 library mills change?\n\nIf adopted unchanged, use the text below as written and replace the status line with: Status: adopted Dec 16, 2026, [vote count].\nIf anything changed, send me the new figures and I'll rewrite this section.\n\nStatus: [see HELD note]\n\nThe commissioners proposed a 2027 budget of $161,148,947. It keeps the county tax rate at 5.4773 mills: 4.9168 for general purposes and 0.5605 for debt service. A separate library tax is 0.185914 mills.\n\nWhat it means for your house: a mill is $1 of tax per $1,000 of assessed value. On a home assessed at $200,000, the county portion is $1,095.46 a year, the same as 2026 if the rate holds. The library tax adds $37.18. That's only one of three bills. Your township and your school district set their own rates.\n\nSource: Nov 25, 2026 special meeting minutes (https://www.monroecountypa.gov/getmedia/6930d4c2-4e0b-4127-8296-61e0e17cf41d/20261125_SpecialCommissionersMeetingMinutes.pdf)\n\n3. Jackson Township: budget vote Dec 30\n\nStatus: proposed. Adoption is scheduled.\n\nJackson's supervisors presented a proposed 2027 budget on Dec 3. Final adoption is set for a special meeting Wednesday, Dec 30, at 4:00 PM at the municipal building, 2162 Route 715. We haven't seen the budget document yet, so we're not reporting a millage figure. Residents can ask the township office to see the proposed budget before the vote.\n\nThe township canceled the Planning Commission's Dec 17 meeting. The November meeting was canceled too. The next one is scheduled for Thursday, Jan 21, 2027, at 6:00 PM.\n\nA note on coverage: we haven't reviewed Jackson's Dec 10 business meeting. We'll report on it once the minutes are available.\n\nSources: Jackson Township (https://jacksontwp-pa.gov/) · Agendas and minutes (https://jacksontwp-pa.gov/agendasandminutes)\n\n4. Rent and property tax rebate: deadline Dec 31\n\nStatus: in effect.\n\nPennsylvania's Property Tax/Rent Rebate program covers taxes or rent paid in 2025, and applications close Dec 31, 2026. It's open to residents 65 and older, widows and widowers 50 and older, and people with disabilities 18 and older, with household income of $48,110 or less. Standard rebates run from $380 to $1,000. Apply at pa.gov/ptrr or call 1-888-222-9190.\n\n5. Harrisburg: the \"Golden Girls\" bill is dead, for now\n\nStatus: died at session end. Reintroduction announced.\n\nHB 2109 would have limited how strictly municipalities can cap the number of unrelated people sharing a home. It passed the House 123–78 in June but never left a Senate committee before the session ended Nov 30. Sponsors say they'll bring it back in the 2027–28 session. Until a new bill passes, local occupancy rules stand as written.\n\nSources: HousingWire (https://www.housingwire.com/articles/golden-girls-bill-pennsylvania-2027/) (secondary; we'll link the official record when the new bill is filed)\n\nSame name, different county. If you saw a headline about Monroe County cutting its tax rate to a record low, that's Monroe County, New York. Ours votes on its own budget.\n\nGet Civic Watch in your inbox every Thursday: The Pocono Insider (https://poconoinsider.beehiiv.com).\n\nCorrections: if we got something wrong, reply to any Insider email and we'll fix it with a dated note.\n\nFooter (equal size):\n\nAlexa Sanchez, Realtor® | PA License #RS326383 | (570) 688-8147  \nSmart Way America Realty | (570) 371-5173  \nThe Pocono Insider and the Pocono Ledger are published by Alexa Sanchez, a licensed Pennsylvania Realtor with Smart Way America Realty."
+            },
+            {
+              "label": "Internal links",
+              "kind": "text",
+              "text": "alexa.realtor reassessment guide (W51-03); alexa.realtor 90-day seller checklist (W51-26B)"
+            },
+            {
+              "label": "Photo direction",
+              "kind": "text",
+              "text": "a real photo of the Monroe County Administrative Center or the Jackson municipal building, taken by Alexa, in daylight. No stock photos."
+            },
+            {
+              "label": "Footer check",
+              "kind": "text",
+              "text": "standard footer present, with equal sizing."
             }
           ]
         }
@@ -1766,7 +1636,7 @@ var WEEK = {
       "id": "fri",
       "day": "Fri",
       "date": "Dec 18",
-      "sub": "Revenue vs profit reel · Skytop Landmark · STR permit LinkedIn · Civic roundup",
+      "sub": "STR permit LinkedIn · Skytop Landmark · DR Ep 2 at 6 PM · budget X post on hold",
       "tasks": [
         {
           "t": "W51-23: An STR permit is not an asset you can underwrite",
@@ -1846,47 +1716,6 @@ var WEEK = {
           ]
         },
         {
-          "t": "W51-35: PA disabled veterans' property tax exemption basics",
-          "tag": "RE",
-          "when": "10:00 AM · Google Business Profile (weekly VA)",
-          "acct": "realtor",
-          "platforms": [
-            "gbp"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Copy complete"
-            },
-            {
-              "label": "Post",
-              "kind": "text",
-              "text": "Pennsylvania disabled veterans: property tax exemption basics.\nPennsylvania's disabled veterans' real estate tax exemption isn't a general veteran discount. It requires wartime service, a 100% permanent and total rating (or certain other service-connected conditions), financial need, and the home as your principal dwelling. In Monroe County, applications go through the County Veterans Affairs office.\nAlexa Sanchez, Realtor® · PA License #RS326383 · Smart Way America Realty"
-            },
-            {
-              "label": "Image",
-              "kind": "text",
-              "text": "your real photo of an American flag on a Pocono porch (no house number visible)"
-            },
-            {
-              "label": "Question answered",
-              "kind": "text",
-              "text": "\"Do PA veterans get a property tax exemption?\""
-            },
-            {
-              "label": "Link",
-              "kind": "text",
-              "text": "Learn more → pa.gov DMVA real estate tax exemption page"
-            },
-            {
-              "label": "Verification",
-              "kind": "text",
-              "text": "criteria confirmed (DMVA, 2025; Monroe County VA page)"
-            }
-          ]
-        },
-        {
           "t": "W51-41: Landmark, Skytop Lodge",
           "tag": "RE",
           "when": "11:00 AM · Pocono Local FB group",
@@ -1928,40 +1757,9 @@ var WEEK = {
           ]
         },
         {
-          "t": "W51-05: County budget result",
+          "t": "W51-38: My Road to the DR, Ep 2: my cédula started at an American records office",
           "tag": "RE",
-          "when": "12:30 PM · X",
-          "acct": "realtor",
-          "platforms": [
-            "x"
-          ],
-          "blocks": [
-            {
-              "label": "Status",
-              "kind": "text",
-              "text": "Held"
-            },
-            {
-              "label": "Brief",
-              "kind": "text",
-              "text": "Waits on the Dec 16 vote result from the recording."
-            },
-            {
-              "label": "If adopted unchanged, post",
-              "kind": "text",
-              "text": "> Monroe County adopted its 2027 budget: $161.1M, county rate unchanged at 5.4773 mills. On a $200K assessment that's $1,095.46, same as 2026. Township and school bills are separate. Details in the Pocono Ledger."
-            },
-            {
-              "label": "If anything changed",
-              "kind": "text",
-              "text": "send me the figures."
-            }
-          ]
-        },
-        {
-          "t": "W51-21: Revenue is not profit",
-          "tag": "RE",
-          "when": "4:00 PM · Instagram Reel + YouTube Short",
+          "when": "6:00 PM · Instagram Reel + YouTube Short",
           "acct": "realtor",
           "platforms": [
             "ig",
@@ -1976,97 +1774,102 @@ var WEEK = {
             {
               "label": "Working title",
               "kind": "text",
-              "text": "Revenue is not profit"
+              "text": "My cédula took six months, and it started in the US"
             },
             {
               "label": "Core argument",
               "kind": "text",
-              "text": "A Pocono STR's gross bookings tell you almost nothing until you subtract operating costs and financing."
+              "text": "The card was the quick part. Most of the six months went by before the appointment, so the US paperwork comes first."
             },
             {
               "label": "Audience",
               "kind": "text",
-              "text": "first-time Pocono STR buyers, including NJ and NY investors buying remotely"
+              "text": "US-born Dominicans, cold viewers"
             },
             {
               "label": "Format",
               "kind": "text",
-              "text": "talking head plus a handwritten whiteboard tally · Duration: 60–75 sec"
+              "text": "Talking head with covered document shots · 60 to 65 sec · IG and YouTube Shorts only, never TikTok"
             },
             {
               "label": "Hook",
               "kind": "text",
-              "text": "\"That Airbnb grossing $60,000 a year? It could still be losing money.\""
+              "text": "\"My Dominican cédula took six months. And it started at an American records office.\""
             },
             {
               "label": "Script",
               "kind": "text",
-              "text": "That Airbnb grossing $60,000 a year? It could still be losing money.\nAnd yes, that $60K is a made-up example. Watch what happens to it.\nGross revenue is what guests paid. Not what you keep.\nTake out platform fees. Cleaning between every stay. A property manager if you live in Jersey. Electric, propane, internet, streaming. Snow removal. Hot tub service. Repairs, because guests are not gentle. Insurance that actually covers short-term rental use. Your township permit.\nThen your mortgage payment.\nWhat's left is the number that matters. Sometimes it's good. Sometimes it's negative and the seller just never did the math.\nBefore you offer on an \"income-producing\" Pocono home, ask for the actual expenses, not just the booking screenshots.\nFollow me for Pocono investor math that isn't on the listing."
+              "text": "My Dominican cédula took six months. And it started at an American records office.\nI was born in the US. My parent is Dominican.\nPeople think step one is the cédula appointment. It wasn't for me.\nStep one was getting my original birth certificate from vital records.\nThen it had to be translated into Spanish, and it had to be apostilled. That's the certification that lets a US document count in another country.\nOnly then did I go in for the cédula. Allentown, Pennsylvania. I brought two things: my birth certificate and my parent's cédula.\nThirty days later, I had the card.\nSo do that math. Six months total, and the card was one of them. Most of the wait came before I ever sat down.\nTotal cost? About five hundred dollars.\nGet your paperwork moving first. Then worry about the appointment.\nThat's what I did. Your case could be different, so check with the consulate.\nSend this to someone who keeps saying they're gonna get their cédula."
+            },
+            {
+              "label": "YouTube Short ending",
+              "kind": "text",
+              "text": "Swap the last line for: \"Subscribe. I'll show you the next step when I take it.\""
             },
             {
               "label": "On-screen text",
               "kind": "text",
-              "text": "- 0s \"$60K AIRBNB. STILL LOSING MONEY?\"\n  - 4s \"HYPOTHETICAL EXAMPLE\"\n  - 15s \"Revenue ≠ profit\"\n  - running list: \"fees · cleaning · management · utilities · snow · hot tub · repairs · insurance · permit · mortgage\"\n  - 55s \"Ask for EXPENSES, not screenshots\""
+              "text": "- 0s \"6 MONTHS. IT STARTED IN THE US.\"\n- 10s \"STEP 1: ORIGINAL BIRTH CERTIFICATE\"\n- 18s \"TRANSLATED + APOSTILLED\"\n- 28s \"CÉDULA APPOINTMENT: ALLENTOWN, PA\"\n- 35s \"CARD: 30 DAYS LATER\"\n- 45s \"TOTAL: ABOUT $500\"\n- 55s \"SEND THIS TO SOMEONE\""
             },
             {
               "label": "Shot list",
               "kind": "text",
-              "text": "1. Medium shot\n  2. Whiteboard: \"$60,000\" written big, then cross through it line by line as each cost is named\n  3. Close-up on the final question mark"
+              "text": "1. Tight on your face for the hook\n2. Card in hand, with the number, photo and personal details covered\n3. Birth certificate and translation, with every name and number covered\n4. Back to your face for the math\n5. Close-up for the last line"
             },
             {
               "label": "Cover",
               "kind": "text",
-              "text": "\"REVENUE IS NOT PROFIT\" in neon green, handwritten style"
+              "text": "\"MY CÉDULA / STARTED / IN THE US\" in navy or red, 3 short lines, clear of your eyes and mouth"
             },
             {
               "label": "Caption",
               "kind": "text",
-              "text": "Gross bookings are what guests paid, not what you keep. Before buying an existing Pocono Airbnb, ask for the actual operating expenses: cleaning, management, utilities, snow removal, repairs, insurance and permit fees. The $60K figure in this video is a hypothetical example."
+              "text": "How I got my Dominican cédula as a US-born Dominican: about 6 months and about $500, start to finish.\n\nIt started here, with my original birth certificate from vital records, a Spanish translation and an apostille. Then my appointment in Allentown, with my birth certificate and my parent's cédula. I had the card 30 days later.\n\nThis is my experience, not legal advice. Requirements can vary by case, so confirm yours with the Dominican consulate.\n\nSend this to someone who keeps putting theirs off."
             },
             {
               "label": "Hashtags",
               "kind": "text",
-              "text": "#PoconoAirbnb #STRInvesting #ShortTermRental #PoconoRealEstate #RealEstateInvesting"
+              "text": "#CedulaDominicana #DominicanAmerican #MyRoadToTheDR #DominicanosEnUSA #Apostille"
+            },
+            {
+              "label": "YouTube title",
+              "kind": "text",
+              "text": "Dominican Cédula if You Were Born in the US: 6 Months, About $500"
+            },
+            {
+              "label": "Pinned comment",
+              "kind": "text",
+              "text": "What step are you on? Birth certificate, translation, apostille or appointment?"
             },
             {
               "label": "Alt text",
               "kind": "text",
-              "text": "\"Alexa crosses out a $60,000 revenue figure on a whiteboard while listing short-term rental expenses.\""
+              "text": "Alexa Sanchez explains how she got her Dominican cédula, holding the card with her personal details covered."
             },
             {
               "label": "Keywords",
               "kind": "text",
-              "text": "buying an Airbnb in the Poconos, STR expenses, vacation rental income"
+              "text": "Dominican cédula born in US, cédula dominicana Allentown, apostille birth certificate Dominican Republic"
             },
             {
               "label": "CTA",
               "kind": "text",
-              "text": "follow"
+              "text": "Send this to someone (the ROAD keyword is not live yet)"
             },
             {
               "label": "Sources",
               "kind": "text",
-              "text": "hypothetical, labeled on screen; no data claims"
-            },
-            {
-              "label": "Production",
-              "kind": "text",
-              "text": "Session A. Bring a whiteboard and marker."
-            },
-            {
-              "label": "YouTube Short note",
-              "kind": "text",
-              "text": "Upload the same cut. Title: \"$60K Airbnb losing money? Revenue vs profit (Poconos) #shorts\""
+              "text": "Alexa's own timeline, total cost and documents"
             }
           ]
         },
         {
-          "t": "W51-42: Civic Watch December roundup",
+          "t": "W51-05: County budget result",
           "tag": "RE",
-          "when": "5:00 PM · YouTube long-form (local)",
+          "when": "On hold · X",
           "acct": "realtor",
           "platforms": [
-            "youtube"
+            "x"
           ],
           "blocks": [
             {
@@ -2075,44 +1878,19 @@ var WEEK = {
               "text": "Held"
             },
             {
-              "label": "Hold note",
+              "label": "Brief",
               "kind": "text",
-              "text": "HELD until you've watched the Dec 16 county recording. The budget segment depends on it. Everything else is final."
+              "text": "HELD until the county budget result is confirmed."
             },
             {
-              "label": "Title",
+              "label": "If adopted unchanged, post",
               "kind": "text",
-              "text": "Monroe County Reassessment Letters, the 2027 Budget & Jackson's Vote | Civic Watch, December 2026"
+              "text": "> Monroe County adopted its 2027 budget: $161.1M, county rate unchanged at 5.4773 mills. On a $200K assessment that's $1,095.46, same as 2026. Township and school bills are separate. Details in the Pocono Ledger."
             },
             {
-              "label": "Thumbnail text",
+              "label": "If anything changed",
               "kind": "text",
-              "text": "\"YOUR LETTER IS COMING\""
-            },
-            {
-              "label": "Playlist",
-              "kind": "text",
-              "text": "Civic Watch"
-            },
-            {
-              "label": "Description",
-              "kind": "text",
-              "text": "> What changed in Monroe County this month and what it means for your house: reassessment tentative value letters (around January 2027), the county's 2027 budget, Jackson Township's Dec 30 budget vote, the Dec 31 PTRR deadline, and what happened to the \"Golden Girls\" bill. Sources linked in the Pocono Ledger, from The Pocono Insider: poconoinsider.beehiiv.com\n  >\n  > Chapters:\n  > 0:00 The letter everyone's getting\n  > 2:30 Why a higher value doesn't mean a higher bill\n  > 4:30 County budget vote\n  > 6:00 Jackson Township\n  > 7:00 Rebate deadline\n  > 7:45 Harrisburg\n  > 8:30 Same name, different county\n- Talking-point outline (different angle from the Ledger: walk through it like a neighbor at the kitchen table, with a $200K worked example on screen):\n  1. Cold open: \"If you own property in Monroe County, a letter is coming around January, and half of what you'll hear about it is wrong.\"\n  2. Reassessment: Tyler; Jan–May informal reviews; what to check on the letter.\n  3. Anti-windfall: revenue-neutral first, then up to 10% by separate vote; schools separate. Use an on-screen two-house example with relative values only, no invented assessments.\n  4. County budget: results from the recording (HELD), plus the $200K example ($1,095.46 county; $37.18 library) if the rates held.\n  5. Jackson: Dec 3 presentation, Dec 30 4 PM adoption, PC Dec 17; Dec 10 not yet covered.\n  6. PTRR: eligibility and the Dec 31 deadline.\n  7. HB 2109: dead; reintroduction announced.\n  8. Close: Monroe NY headline confusion; subscribe to the Insider."
-            },
-            {
-              "label": "B-roll",
-              "kind": "text",
-              "text": "county administrative center exterior, Jackson municipal building exterior, a blank envelope"
-            },
-            {
-              "label": "CTA",
-              "kind": "text",
-              "text": "subscribe to The Pocono Insider (no sales CTA)"
-            },
-            {
-              "label": "Sources",
-              "kind": "text",
-              "text": "as in the Ledger story"
+              "text": "send me the figures."
             }
           ]
         }
@@ -2122,8 +1900,31 @@ var WEEK = {
       "id": "sat",
       "day": "Sat",
       "date": "Dec 19",
-      "sub": "Paperwork-before-listing Threads",
+      "sub": "Local find reel 7 PM · Paperwork Threads",
       "tasks": [
+        {
+          "t": "The Plate: El Cocinero, Stroudsburg",
+          "tag": "RE",
+          "when": "7:00 PM · Instagram Reel + YouTube Short + TikTok",
+          "acct": "realtor",
+          "platforms": [
+            "ig",
+            "youtube",
+            "tiktok"
+          ],
+          "blocks": [
+            {
+              "label": "Status",
+              "kind": "text",
+              "text": "Script written Dec 16 (Tuesday reels batch). Use that script; it is not copied here."
+            },
+            {
+              "label": "Format",
+              "kind": "text",
+              "text": "Local find, with the payoff in the first frame"
+            }
+          ]
+        },
         {
           "t": "W51-24b: The stuff that kills Pocono deals is paperwork",
           "tag": "RE",
@@ -2159,9 +1960,9 @@ var WEEK = {
     }
   ],
   "before": {
-    "verify": "<ul><li>Dec 16 county budget recording: vote, total, county and library mills. This releases the Ledger budget section, X-3 and YT-2.</li><li>IG-4, IG-5, YT-1: confirm your birthplace (the fees assume NYC: $15 + $3 + $10).</li><li>TT-4: ask a PHFA lender to confirm K-FIT's current VA closing-cost limit and that funds are available.</li><li>Pocono Local post: confirm Skytop's official account and holiday event dates before tagging or naming dates.</li><li>Blogs: confirm get.realtor supports FAQ schema before adding it.</li></ul>",
-    "monitor": "<ul><li>Smithfield Gateway next conditional-use hearing date (Development Watch lead candidate for W52).</li><li>Tobyhanna overlay ordinance text (releases optional TikTok W51-15).</li><li>HB 2109 and HB 2083 reintroduction in the 2027–28 session.</li><li>PMAR November Monthly Indicators (inventory story, unverified this week).</li><li>Westfield Commons (municipality unknown).</li></ul>",
-    "awaiting": "<ul><li>Jackson Dec 10 minutes → Civic Watch brief.</li><li>Jackson PC Dec 17 agenda → brief W51-09 or skip.</li><li>Kit setup for the DR list → ROAD keyword goes live.</li><li>90-day seller checklist PDF (lead magnet) → link from the blog once built.</li><li>DR receipts (birth certificate order) → Episode 3.</li></ul>",
-    "notes": "<ul><li>Slate approved Dec 12; Search Pulse reels merged into TT-1, IG-3 and TT-4.</li><li>Blog swap: 90-day seller checklist + reassessment guide this week; VA + K-FIT article moves to Dec 20–26 so December keeps its VA slot.</li><li>TH-1 replaced the inventory post (PMAR unverified); TH-4 is a new argument.</li><li>DR reels use \"follow the series\" until the Kit list is live.</li><li>Pocono Local group post and Ledger items are tagged \"insider\" (closest supported key).</li><li>Every FB Business post uses a real photo (personal-page data: photos drove 84% of views).</li></ul>"
+    "verify": "<ul><li>County budget result: passed or not, vote count, final total, county and library mills. This releases the Ledger story and the X post.</li><li>Pocono Local post: confirm Skytop's official account and holiday event dates before tagging or naming dates.</li><li>Blogs: confirm get.realtor supports FAQ schema before adding it.</li></ul>",
+    "monitor": "<ul><li>Smithfield Gateway next conditional-use hearing date (Development Watch lead candidate for W52).</li><li>Tobyhanna overlay ordinance text (releases optional TikTok W51-15).</li><li>HB 2109 and HB 2083 reintroduction in the 2027–28 session.</li><li>PMAR November Monthly Indicators (inventory story, unverified this week).</li><li>Westfield Commons (municipality unknown).</li><li>Skipped: Jackson Planning Commission brief (W51-09). The Dec 17 meeting was canceled; next is Jan 21, 2027.</li><li>Off the schedule: K-FIT TikTok (W51-34) until a PHFA lender confirms the terms; Revenue is not profit (W51-21) moves to the Content Bank.</li></ul>",
+    "awaiting": "<ul><li>Jackson Dec 10 minutes → Civic Watch brief.</li><li>Kit setup for the DR list → ROAD keyword goes live.</li><li>90-day seller checklist PDF (lead magnet) → link from the blog once built.</li></ul>",
+    "notes": "<ul><li>Updated Dec 16 for ROAST v14. Thu to Sat now follow the v14 post times.</li><li>The local long video is done for this week: the 11-minute reassessment video is already on YouTube, so the Friday roundup (W51-42) came off.</li><li>Slate approved Dec 12; Search Pulse reels merged into TT-1, IG-3 and TT-4.</li><li>Blog swap: 90-day seller checklist + reassessment guide this week; VA + K-FIT article moves to Dec 20–26 so December keeps its VA slot.</li><li>TH-1 replaced the inventory post (PMAR unverified); TH-4 is a new argument.</li><li>DR reels use the \"send this\" ask until the Kit list is live.</li><li>Pocono Local group post and Ledger items are tagged \"insider\" (closest supported key).</li><li>Every FB Business post uses a real photo (personal-page data: photos drove 84% of views).</li></ul>"
   }
 };
